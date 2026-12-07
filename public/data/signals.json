@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-07T04:44:24.935Z",
+  "generatedAt": "2026-12-07T17:44:30.290Z",
   "stats": {
     "feedsScanned": 10,
-    "feedsFailed": 0,
+    "feedsFailed": 1,
     "articlesFetched": 70,
-    "signalsProduced": 10,
-    "durationMs": 55087,
-    "model": "gemini-3.6-flash"
+    "signalsProduced": 12,
+    "durationMs": 436907,
+    "model": "gemini-2.5-flash"
   },
   "signals": [
     {
-      "id": "sig-1-mxcsd61y",
-      "title": "Investment-Led Economic Growth to Face K-Shaped Consumer Disparities",
-      "summary": "Thailand's 2027 economic forecasts point toward moderate growth driven by foreign investment and exports, though the domestic recovery remains uneven. Central bank officials and economists warn that broad consumer spending continues to lag behind headline growth metrics due to structural debt.",
-      "soWhat": "Consumer-facing corporate strategists must segment products for high-income resilience while offering lean value offerings to price-sensitive mass-market segments.",
-      "titleTh": "เศรษฐกิจไทยปี 70 ขับเคลื่อนด้วยการลงทุน แต่เผชิญความเหลื่อมล้ำแบบ K-Shape",
-      "summaryTh": "การคาดการณ์เศรษฐกิจไทยปี 2570 บ่งชี้การเติบโตระดับปานกลางโดยมีแรงหนุนจากการลงทุนภาคเอกชนและการส่งออก ทว่าการฟื้นตัวในประเทศยังคงไม่ทั่วถึง ผู้เชี่ยวชาญและแบงก์ชาติเตือนว่ากำลังซื้อภาคประชาชนยังคงฟื้นตัวช้าเนื่องจากปัญหาหนี้สินเชิงโครงสร้าง",
-      "soWhatTh": "ทีมกลยุทธ์องค์กรควรวางระบบแบ่งเซกเมนต์ลูกค้าอย่างชัดเจน โดยมุ่งเจาะกลุ่มกำลังซื้อสูงที่มีความยืดหยุ่น ควบคู่กับการเสนอสินค้าราคาคุ้มค่าเพื่อตอบโจทย์ผู้บริโภคระดับฐานราก",
+      "id": "sig-1-mxdk8dap",
+      "title": "Thailand 2027 Economic Outlook: Investment-Led Growth Amid K-Shaped Recovery Concerns",
+      "summary": "Economic forecasters project Thailand's GDP growth for 2027 to hover between 2.2% and 2.5%, driven primarily by private investment, exports, and government infrastructure push. However, policymakers and think tanks warn that growth remains uneven, with high household debt and regional geopolitical tensions posing significant downside risks to lower-income brackets.",
+      "soWhat": "Corporate strategy teams must decouple mass-market assumptions from high-end growth pockets, ensuring product portfolios cater to K-shaped divergence while hedging against supply chain and currency volatility.",
+      "titleTh": "ทิศทางเศรษฐกิจไทยปี 2570: โตด้วยการลงทุนแต่ยังเผชิญปัญหาการฟื้นตัวที่ไม่ทั่วถึง",
+      "summaryTh": "สำนักวิจัยคาดการณ์เศรษฐกิจไทยปี 2570 เติบโตราว 2.2-2.5% โดยมีแรงขับเคลื่อนหลักจากการลงทุนเอกชนและการส่งออก แต่ยังมีความกังวลเรื่องปัญหาหนี้ครัวเรือนและความเหลื่อมล้ำที่ทำให้การฟื้นตัวไม่ทั่วถึง",
+      "soWhatTh": "ทีมกลยุทธ์ควรเลิกมองตลาดแบบเนื้อเดียว (Mass Market) และต้องปรับพอร์ตสินค้าให้รองรับกำลังซื้อที่แยกตัวชัดเจนระหว่างกลุ่มบนกับกลุ่มล่าง พร้อมรับมือความเสี่ยงจากหนี้สะสม",
       "category": "Economic",
       "impact": 4,
-      "confidence": 0.95,
+      "confidence": 0.9,
       "timeHorizon": "1yr+",
       "tags": [
-        "Macroeconomy",
+        "Economic Outlook",
         "GDP Growth",
-        "Private Investment",
-        "K-Shaped Recovery"
+        "Household Debt",
+        "Investment"
       ],
       "sources": [
         {
@@ -59,22 +59,10 @@
           "publishedAt": "Wed, 02 Dec 2026 10:42:48 GMT"
         },
         {
-          "title": "เศรษฐกิจไทยป่วยหนัก? - ข่าวหุ้นธุรกิจออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fTGpuQ1BPYXVtT2JTc183dElQWHlSejR3VTNRUm04clZZTmtiWDh1TUV2WnYweEZpbjI0eExVcUlsYnFBcktzbC1BQmxCZw?oc=5",
-          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
-          "publishedAt": "Thu, 03 Dec 2026 00:00:55 GMT"
-        },
-        {
           "title": "KResearch มองเศรษฐกิจไทยปี 2570 จะชะลอลงมาอยู่ที่ 2.2% การส่งออกและลงทุนยังเป็นแรงขับเคลื่อนหลัก แต่การฟื้นตัวยังไม่ทั่วถึง - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01d3pzZE5tV0Z2S1pfSmN4RHowbWdfelhaTzdidW5HY0JrRXFNWm1uXzBNRmxjdk43SE5jMERuS1h1NEQ1NFBHek0taTA0andvMlhicFZn?oc=5",
           "publisher": "มิติหุ้น",
           "publishedAt": "Thu, 03 Dec 2026 08:18:35 GMT"
-        },
-        {
-          "title": "อนาคตเศรษฐกิจไทย: นักเศรษฐศาสตร์ชี้โอกาสพุ่งทะยานใน 3-5 ปี - salika.co",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mekdQUHBSNC1jM2hXbEZYbDFsdFQ4RUoxaTFTdHhjakowUFZ3UjlLNTllUDFZN0V3bUlKNXhvNGhZVTRYOTVoek14Z2RJYi12U0t1eWNwM2xlY1JJMllKb0dWUm5CdVdJSThkQk94NA?oc=5",
-          "publisher": "salika.co",
-          "publishedAt": "Sat, 05 Dec 2026 13:29:10 GMT"
         },
         {
           "title": "อนุทินคาดเศรษฐกิจไทยปี 2570 ดีกว่าปีนี้ อานิสงส์การลงทุน-จ้างงานเพิ่ม ยืนยันยังไม่มีมาตรการกระตุ้นใช้จ่ายเพิ่มเติม - thestandard.co",
@@ -83,49 +71,81 @@
           "publishedAt": "Sat, 05 Dec 2026 23:54:56 GMT"
         },
         {
-          "title": "THE STANDARD WEALTH. . AI แบกเศรษฐกิจไทย! ผู้ว่าฯ ธปท. เตือนพึ่งพาหนัก เสี่ยงสะดุดหากกระแสแผ่ว | Morning Wealth 3 ธ.ค. 69 . ส่องวัฏจักร AI หนุนเศรษฐกิจเอเชียปีนี้ ‘มากกว่าครึ่ง’ ด้าน ธปท. ห่วงภาวะโตกระจุก เตรียมออกมาตรการพยุง K ขาล่าง รายละเอียดเป็นอย่างไร . เจาะมาตรการซื้อขายใหม่ ของตลาดหลักทรัพย์ Short Selling - HFT เอาเปรียบรายย่อยจริงๆ หรือไม่ กระทบหุ้นไทยอย่างไร พูดคุยกับ ประกิต สิริวัฒนเกตุ กรรมการผู้จัดการ บลจ.เมอร์ชั่น พาร์ทเนอร์ . #AIแบกเศรษฐกิจไทย #มาตรการซื้อขายหุ้น #ShortSelling #TheStandardWealth - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi9wZBVV95cUxPNi1mZjdNeHlaSk9oODYwdl90SHY4am41a2ZPLXpWQkF6dTlNMTMxWTBIMW41TFFsd3ZQcUYtTGF4LTVoMmxpVXRzUW9ybG5GelFkQTBaNTNvSEpNTzJXVEF0bmowYkU2dWE4NE8tX244dUxNXzNrZGhBbTdvRG5fX040RUhhV0h2bzhkRjU5VkdYSmR6Um1oQ3drRUY1R1o5aXRwMndzenlBUWtaUTAwQ0dEUjExTGVCZVRDWXpaYm9rdGFRd1F5TG9WbWdOdkkwU2doZE9XanZMNXBNbk1xSmdzenRQVDdEOVNrRktjS0NQaUVEQlAtazFkaEsyOTRJMUdRZnF1MUxrcXU1MGJ0eEszVlNKMHMtZHhDVW42YVgza09NUkd4alczMlVKUGdHempHSFJrdXlnMWhPTmN2SktIQzhVYjN3TGk0ZTc3NmhreTgwRFNRYV92MmNra0p5YUJrbnUtUXVnNnZ4c29HOVhnVDlGelF1czhETzRxWTRpekNVVVNFLTIwWFhweFRrOXpaZk5hLVpTM0JRcGsyZllyNktPeVVURjM1djlVVzFnS0RzczR0N3JKU0Rjc1FSMzdwU2xXc2tlbHJrdEY4MXFIdVhBbVNwNk9xOHFhUXhkZk14NGxnVnZBSTJhTFNoa2xFU3A1czd6dE5lc0VrNHhmS05FWks2cElvVWs0OTVLcTFUa1FJQzR4YWZCYkpWZzNIZFdQRUxrSThXeGNudDRoX04xOVFlcU5pMnYzemNSaTA5eTg3NDFuOEdwdWtCcUFGbWhqbm1JSjhJN1RIZTA5NWNfUTJtNVdxRWVGTDZnNlpCVFVZOTBubVNLZktvTE1TaGVBTjdWVEZtdEczeDVIdDRYTDVTRGtrQ05yLTlkbWlPTV95Q1FUMkdNdERIVUh3WXZSZ3daU3RWcWcyenlMNGZyUl92RGVZOERUWlNQS01hc00tQUVSNmxsZnFrU01EdmZ0eVM1NGpsNVp1MGN2RFlxUUk1cUhPTGFMR1pXajVjVS1jbW4zb3doMEstb3gtdTZoS2I1aDB4YkpENndrZVdkeS1hUVA2Q3ZSU1JGTXFjLTFpNDFGS2gyQm1oeGNMNHZLU1hTWUxXLWR1LTgyRUpzaUo3R256X0hoODJlTm9MbUM2bC1oMHZKUnkxV3JCbENXdw?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Thu, 03 Dec 2026 00:02:22 GMT"
-        },
-        {
-          "title": "ถอดมุมมอง 4 โอกาสเศรษฐกิจไทย สู่การเติบโตข้ามพรมแดน ในวันที่การค้าโลกเปลี่ยนทิศ - Forbes Thailand",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHlYblllWkVDckhTRU5Sb0c0WXFsRUdpeXZWdVdUQkdjQy1jSGVRSmlGWG96REtBQmc5VE82U0FWMmJKc29IdEM5ckx2ZjhucHVMNTB4b3lra1Z4bmFPZGk0aXItUjdCNlk2Mmp3clFEWHY4V0F3UUhNcVRlZzJ0azlyZHphVm12VnE5U1NfRUNKRTU4R0NKNmhoMmw1VDlQTXoxUjdkM3ZrcFhjMHVz?oc=5",
-          "publisher": "Forbes Thailand",
-          "publishedAt": "Thu, 03 Dec 2026 08:01:19 GMT"
-        },
-        {
           "title": "วิจัยกรุงศรี คาดเศรษฐกิจไทยปี 70 โต 2.5% ชูลงทุนเอกชนขับเคลื่อน เตือนหนี้ครัวเรือน-ภูมิรัฐศาสตร์กดดัน - ข่าวสด",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOREZjNTVHQ0NrYmdyeGRLUlJWdWl4WUR4cDFIVHlYZmNBUG9CeWRWVEZYTFVvZE83RzVUQXQzZXc3QlBEenJBdjdqNV9qcnhGUDIzblAtbXVqSThtWGc?oc=5",
           "publisher": "ข่าวสด",
           "publishedAt": "Tue, 01 Dec 2026 06:38:00 GMT"
         },
         {
-          "title": "ธปท. หวังท่องเที่ยวหนุนเศรษฐกิจ Q4 ฟื้น หลังลงทุน–ส่งออก ต.ค. ขยายตัว | ข่าวหุ้นธุรกิจ - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fOVk3ZlhnYnVSak1HNndkUHdBWm5EY3Vlci1PellOeF8zaks2U05HNmphMVBxSDBfTWxMMlZUY2VyNFczLVJuVDZnMWZuQmZJWUVLblhORy11OWJPWWVieXBHcW85Zkp3SWVrV29XMlBBYjRDdC1tSHJpang4UQ?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Mon, 30 Nov 2026 10:41:11 GMT"
+          "title": "เศรษฐกิจไทยปี 69 วางรากฐานแล้ว ปี 70 ถึงเวลาส่งต่อโอกาสให้ทั่วถึง - กรมประชาสัมพันธ์",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DT1Z5TFg0OVI2VHZzdngzNUtxRDRqclRTd1NWZGlfeDJrMzljNTA4ZXRnRXF3dzhOZnppSjl4UW1ISHE1NkJxSXVqMk15VGVfQndSVjJHUEZRMGJCZWN2UXlmMGJIT3lwaUFTX3oteGVQd2VzZUE?oc=5",
+          "publisher": "กรมประชาสัมพันธ์",
+          "publishedAt": "Mon, 07 Dec 2026 10:35:19 GMT"
+        },
+        {
+          "title": "UPDATE: อนุทินคาดเศรษฐกิจไทยปี 2570 ดีกว่าปีนี้ อานิสงส์การลงทุน-จ้างงานเพิ่ม ยืนยันยังไม่มีมาตรการกระตุ้นใช้จ่ายเพิ่มเติม วานนี้ (1 ธันวาคม) ที่ทำเนียบรัฐบาล อนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ให้สัมภาษณ์ถึงผลสำรวจสวนดุสิตโพลที่ประชาชนชื่นชอบผลงานรัฐบาลด้านเศรษฐกิจ และจะมีมาตรการกระตุ้นเศรษฐกิจเพิ่มเติมเป็นของขวัญปีใหม่หรือไม่ว่า รัฐบาลทำงานตามภารกิจหน้าที่ หากได้รับกำลังใจจากประชาชนก็ถือเป็นเรื่องดี อนุทินกล่าวว่า ขณะนี้ราคาสินค้าเกษตรหลายชนิดปรับตัวดีขึ้น ทั้งข้าว มันสำปะหลัง อ้อย และยางพารา ขณะที่การส่งออกเพิ่มขึ้น 27% โดยยอดส่งออกในช่วง 10 เดือนแรกของปีสูงกว่ามูลค่าการส่งออกตลอดทั้งปีที่ผ่านมา ซึ่งเป็นผลจากการทำงานร่วมกันของคณะรัฐมนตรี (ครม.) ด้านการลงทุนจากต่างประเทศ มีนักลงทุนเข้ามาลงทุนตั้งแต่ระดับหลักหมื่นล้านถึงแสนล้านบาท ผู้ประกอบการต่างชาติหลายรายที่เข้าพบรัฐบาลยืนยันว่าจะลงทุนต่อในประเทศไทย รัฐบาลจึงพยายามสร้างความมั่นใจ พร้อมสนับสนุนให้นำเทคโนโลยีเข้ามาและพัฒนาทักษะแรงงานไทย นายกรัฐมนตรีกล่าวว่า การลงทุนเหล่านี้จะช่วยเพิ่มการจ้างงาน สร้างเม็ด - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMihgdBVV95cUxQRWdSeFJTRnFaQXJUQkcwY2RLMUZRbjduMGFkM1NQMVBNTUtGb3ZwcWhJaEZpa1VHc21UaHhuc3JJVEdSWHdCa3M0ZUhsT3A2YklMWVZjY2xQYnFuV2xTTWNvNlB0cmJRdzRSUF9DZl9ZaDMxRWJSa3VxSl9vQXh2aEJOekRmWUlIVlZtZFJQUGlNODRsU0ppWERpaFM3QWotc3FJVmk1d29XMDJjWk16cGk2UWFUSnI0M3RrcFA1ZFhmVTJlaFBMdjdOZWc3bDFCMmx0Z2JTMmtGcjhMMVJGay1DQ2VRRWd0bTB6Z3hXbGVOaDNJVFQtV2VSbjJfNGpORlJnc2Z5cDVnTWFHcDB6VVA4MVZHN180dElGbFI3Rld6LUlqQjJ5ek9qOTRzakdPSm1BZVl0QW5EWnkzMFl3aVdxNnBSR2hpVlpTaTVXakRjSVo5Q0RNM21xczFOWjdZaklaSl9qU1dXTUdYMUFial9tbTd2OFJKOTNrdVlrLVVDVjNHazFNVE5fSUl3a04zOWFBV0pFTnVlTlV3djdnbWNVZzVwa0YtNmZaczhEMEFiX2x1bDRYZDVDTEtOZWxZd3FQdUVlOTBnX0ctWFVEZkVNVl9uZE9ZUktJTGNieXJOWlpmU0xNQzRwNnlUelZUR3VLaktJNHNrU2ZEVTNxSnBCbHkyMzhHLW5qTFVzX1pKOU9zcmJXTS1YWmxSNTRNdVJtS2dNMy1OOUxxdURYSGJyUTBIdFo2Vk4wX3NHQVRaeU5SY0hvanFFRzNpbTFyQXk3TWhsbktTT0lRUG1fTFhvbENoZVJxbjZUU29BdnlRWVRvOXRNbDRlN2lXY1p3ZzhTX045TGZ2Q1pkUVY4OWxVbUxMWHlDTWNZQnYzMmhJcjR0MWJWUmhtSUtWSXFTakFMX1dBdENyTkZRcXZlLWYwT3U0MFJ2VzFYMEduUUdPQjZTLTMzVXRFNWszaXlaX2dqZkdyOFNPUnN0VjJLN2xpb2FDS1VXZzFuRjVGbGhMejF6anZkOF9YbFVBOXBNaExmWko5RjhTVC0ydl9YRXhmcmxVOU5PNnlDNXhlY1h3QTY3SmducnZ1cXp0RDhYSnc2N3FibVFURlFKYnk0bjgyUi1CVzJpYVFuVm0tSmJvQUhYNDdqdjRBRElUUk1OZGNXekVpbVN6S1BzbXo2dHdXZkw3QQ?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Wed, 02 Dec 2026 01:17:56 GMT"
         }
       ]
     },
     {
-      "id": "sig-2-mxcsd61y",
-      "title": "Rapid Enterprise AI Adoption Outpaces Internal Governance and Risk Controls",
-      "summary": "Over three-quarters of Thai businesses are accelerating advanced AI adoption to boost productivity and buffer against geopolitical uncertainties, paying high wage premiums for talent. However, less than half have established formal governance frameworks, creating vulnerability to security and compliance failures.",
-      "soWhat": "Tech strategy teams should prioritize establishing enterprise-wide AI governance and security frameworks to avoid regulatory non-compliance and operational disruptions as AI deployment scales.",
-      "titleTh": "ภาคธุรกิจไทยเร่งใช้ AI ขั้นสูง แต่ระบบกำกับดูแลและความปลอดภัยยังตามไม่ทัน",
-      "summaryTh": "ผลสำรวจชี้ว่าภาคธุรกิจไทยกว่า 76% เร่งนำเทคโนโลยี AI มาใช้เพื่อเพิ่มประสิทธิภาพและรับมือความเสี่ยงทางภูมิรัฐศาสตร์ พร้อมทุ่มงบดึงดูดบุคลากร แต่มีเพียงไม่ถึงครึ่งหนึ่งที่มีการจัดวางระบบกำกับดูแลและความเสี่ยงอย่างเป็นรูปธรรม",
-      "soWhatTh": "ฝ่ายกลยุทธ์และไอทีขององค์กรต้องเร่งสร้างกรอบกำกับดูแลการใช้ AI และระบบรักษาความปลอดภัยไซเบอร์เพื่อป้องกันความเสี่ยงด้านข้อมูลและอุปสรรคทางกฎหมาย",
+      "id": "sig-2-mxdk8dap",
+      "title": "Thailand Positions as Regional Data Center Hub Amid Multi-Billion Baht Inflows",
+      "summary": "Thailand is experiencing a surge in international capital inflows targeting digital infrastructure, highlighted by massive data center investments and server supply chain commitments. Industry leaders and policymakers are urging regulatory streamlining to solidify the country's position as Southeast Asia's primary cloud and AI computing hub.",
+      "soWhat": "Enterprise tech and infrastructure players should actively build partnerships around hyperscale data center ecosystems and B2B cloud integration to capture surging enterprise computing demand.",
+      "titleTh": "ไทยเร่งเครื่องสู่ศูนย์กลาง Data Center ภูมิภาค รับกระแสเม็ดเงินลงทุนดิจิทัลแสนล้าน",
+      "summaryTh": "ประเทศไทยกำลังดึงดูดเม็ดเงินลงทุนมหาศาลด้านโครงสร้างพื้นฐานดิจิทัลและ Data Center ระดับไฮเอนด์ ภาครัฐและเอกชนจึงต้องเร่งปลดล็อกอุปสรรคเพื่อรองรับคลื่นลงทุนนี้อย่างเต็มรูปแบบ",
+      "soWhatTh": "องค์กรด้านเทคโนโลยีและโครงสร้างพื้นฐานควรเร่งผูกพันธมิตรกับระบบนิเวศ Data Center และคลาวด์ระดับไฮเปอร์สเกล เพื่อชิงส่วนแบ่งจากความต้องการประมวลผลที่พุ่งสูง",
+      "category": "Industry",
+      "impact": 5,
+      "confidence": 0.8,
+      "timeHorizon": "3-6mo",
+      "tags": [
+        "Data Center",
+        "Cloud Computing",
+        "Infrastructure",
+        "Investment"
+      ],
+      "sources": [
+        {
+          "title": "UPDATE: เตือนไทยรับมือ 2 ความเสี่ยงใหญ่ ปี’ 70 ‘วิกรม’ แนะรัฐเร่งปรับโครงสร้างเศรษฐกิจ รับคลื่นทุน Data Center ‘วิกรม’ ประเมินเศรษฐกิจและการลงทุนโลกปี 2570 ยังคงเผชิญปัจจัยภายนอก สงครามภูมิรัฐศาสตร์-นโยบายภาษีสหรัฐฯ แนะไทยเร่งยกระดับโครงสร้างเศรษฐกิจสู่อุตสาหกรรมเทคโนโลยีขั้นสูง เพิ่มขีดความสามารถการแข่งขัน ชี้ AMATA พร้อมรับ คลื่นลงทุน Data Center วิกรม กรมดิษฐ์ ประธานเจ้าหน้าที่บริหาร บริษัท อมตะ คอร์ปอเรชัน จำกัด (มหาชน) หรือ AMATA เปิดเผยว่า ทิศทางเศรษฐกิจและการลงทุนโลกในปี 2570 ยังคงเผชิญความท้าทายจาก 2 ปัจจัยหลัก ทั้งสถานการณ์ความขัดแย้งในภูมิภาคตะวันออกกลาง ยูเครน และเอเชีย ยังเป็นอีกปัจจัยที่ต้องติดตาม หากสถานการณ์ขยายตัวอาจส่งผลต่อราคาน้ำมันดิบให้ปรับตัวสูงขึ้น และกลายเป็นแรงกดดันด้านต้นทุน ทั้งภาคการขนส่งและการผลิต ซึ่งจะส่งผลต่อความสามารถในการแข่งขันของภาคธุรกิจโดยรวม นอกจากนี้ยังมีปัจจัยลบที่เกิดจากนโยบายการปรับขึ้นภาษีนำเข้ารอบใหม่ของสหรัฐอเมริกา ที่ยังไม่มีความชัดเจน และต้องติดตามอัตราการเรียกเก็บภาษีนำเข้าของไทย ซึ่งมีผลต่อการตัดสินใจด้านการลงทุนและการประเมินความเสี - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxOWldtN1hpSXBFdllxV1I4VlpIS1pCWGNScmoxc3FvNnF3QTZocGNkWk5fWlItczZPblBrOGx1RDFYSlpRM3JfVGRXVGhLbWI0cDJEdzJPbTFuWTNQOWVtc1FzcXVUbkp3SzRuN3lHRmpPWGYxVDJMUnZlTWpzSWlmWkc5elQ0ckdhZnVBMnpsa0E5TlV4X0JWanVveTJHR3ZVRm1aNkUwYk5vNUhCdkJ6NnZMQlJEaU9vekVYVC1BaEVLRThvOXRzc0FVZHp4aFZzcTRQQlRBUlo5TVpVakQzTHR6UTRQejhybXQtOGIyV2h5ajBkckZwdVUyUFdwYVh0a2YzQmUxSGpIWTd4TXdaUW4tVzFtTGUtZUhDUHNEcE5uVDJpc1VuUktXS2hrMTE3dG5PMXBMVlFfX2k2VlJubVl5ZW1Jc0c5TjNRb05kWWtrWWJYZE1iMWlPX1h0N3M1UGpOTURuNzVFUmZfVVV3UEVfMkN4NjFHS3A4VDBrRHFUdzBRbnM2Z1Fhb2JpSDNLNGk1c2hpVWRlWk9QeVNiZHJiMU1SZDRKR3hqS2VucVVWNjd5TkhTcDltN25iZ0JPNTUwTXdXZzdiLUEzeTF2b0kxUnJoV01oZ2htcG0zSnoxMzBrU0g1b0ljT1ZOMGxIZlFrU25FLThJcmtfNDB4ajBSZGd6cERKNG9FTFhZakNOcXIwazBITFo1b2I0WmZXc2FUN2pIMjlJcEFsaXZpX18tVDlBQjlnUF9PaVNpd2pvOXZnQzlNcEpYc0w2ZnBES3VoTGRXaUg4ZGh2eVpTX1dlQXBSX2RjVlZQQVgzQUNGT1BqTEtpSTBScHdEVXE2ZkRjbWk0UUtWd2R0M0p5QTgybUVOdzkwM0ZvaU5xN2U3VFVDdTBfeVlDNVdFR1hmMzVGbzJRZ2ZHZTFaLVQ5cFYyWEZRUjdLTzh1SnAyeG9pcG5pOFByWXgybS1LWUQzR1ByeGljS0lqS0hvaDhmX0NkQXlfQ19GVE9vZDlwdWk2SVdoZUplZndZTmk4Wm9mSDN2V2RCcGMzbWU5Tks4NWoyWXNoaV9KWi0zbDVQcHhmc25RY1ZZUVdHWmtZMlJremdKWkNWazdpR2x4SVp5RVVXRUtYV2RnLWpfRmgzR1NZTVNjaVNEamJ3NE04R21aMmhmbGhNVWZsSVpVWF9hUnRmaWttc3h1UzFn?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Fri, 04 Dec 2026 06:30:44 GMT"
+        },
+        {
+          "title": "ณพลเดช จี้รบ.เดินหน้าดาต้า เซ็นเตอร์ ชงปลดล็อกด่วน 7 ข้อ ชี้โอกาสสร้างศก.ใหม่ไทย - มติชนออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzVDZqYWFPZjhiNGFKODM5aE80Q1AzYkpGNUZzMHVMN2Q2dkFwd1o5QTF3emFXejI0a0dteF84Y3ZZY2N4TkZjY2VhTVVIQUlXa1BReFIwai0xVEE?oc=5",
+          "publisher": "มติชนออนไลน์",
+          "publishedAt": "Sun, 06 Dec 2026 04:14:46 GMT"
+        },
+        {
+          "title": "กรุงเทพธุรกิจ. . แฉ 'เมกาสปีด' ดีล AI 4.32 แสนล้านบาท โยง Data Center ไทย | Highlights กรุงเทพธุรกิจ INSIGHT . ผลการตรวจสอบเอกสารภายในของ Megaspeed ได้เปิดโปงสัญญาและธุรกรรมจำนวน 110 รายการในช่วงปี 2024–2025 คิดเป็นมูลค่ารวมมหาศาลถึง 1.33 หมื่นล้านดอลลาร์สหรัฐ (ราว 4.32 แสนล้านบาท) ซึ่งครอบคลุม Data Center ในอาเซียน รวมถึงบริษัทในประเทศไทย ซึ่งสั่งซื้ออุปกรณ์มูลค่า 715 ล้านบาท เพื่อรองรับเซิร์ฟเวอร์ชิป NVIDIA GB200 จำนวน 85 แร็กในกรุงเทพฯ . Announcer | พิภู พุ่มแก้วกล้า และ วรัญสุดา การุณยธัช . #Megaspeed #Nvidia #DataCenter #กรุงเทพธุรกิจINSIGHT #กรุงเทพธุรกิจ #InsightforOpportunities - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxOT2tybmRIRDE0dHFWVzFUZW1IMHlXUnVLVjFLdkNrTGFscE1YS3ZXZGhCbVBpR0w1M1NNMWg0V0tRNkg4NUxsM2QwVVo5a0lPM19wUmQ0Snh0d05yTU9pR0c0ZVRIeGdFOGE4ajVkTi13U0VIWGw4bzdqbXl4RzBlS1RJM25nazdRZl9ZNTB1YUd4dXdYN25pQWZCNjhoY3YydWZlWFJILTZZMlpSVVFNMTJKblkxNi1jR0VNaURKTkRZTTdCZ2ZfaExzMlpkblJyTUFvQmhsSUQ1LWxiSEIzdFpNSnlWVTR1Z0hValdVMkJHUjlmaHdMQzlMbUNCRzh3OXU0UFJTb3A0Nks1QndRWm5GeDNmZEZVZndIMjdtTjZxVU8zdS1GdEw5Vm44bEdwNFJCcHZFZURkdFJrRmg5VExLck9kZHJxWjRadk9KUzBzRlVHMVRfS1hoVjJUVU5XRDFtNEtGeThsaDFTSG8tQkNENjhLdWJtVWRmR0d3aC0wYm1YN0VrQlIzLXRNRHpkQnV5VTlpZFVhbDRiQUI3RTF6ZE55dXdBTHlIdGdHcnFuOTJvZHhsZ0x3ZWkwQ2l4dmFuaWl6VURhaFZnTW44OWFscFcwWFhNTnVkeDI4ZXAxWUNFOGVaUDhCTkdTelBJa3VFWVprUjVsQ0F0Z2p6cVBZemdqaHhvVmM0dEpBQ2VFVHhDUkF4UzJmODhmSHNqbkswZVlyYlItbUZsMTRRdVZMU0w1TDBQd05tOUUtcTd6T3N2U0EwU2hiTlFCNHlYb1l5amxKUU1xQTRnQmhVMGZoaUlQc1VPVU1WSzJBcXphWTRxWmMxMWw1LUtVS2dkZ1R5RmlfbHNNczVQUHR0TzM4aFRoU3NBY20tTVF3?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Thu, 03 Dec 2026 01:05:56 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-3-mxdk8dap",
+      "title": "Thai Businesses Rapidly Scale Advanced AI Adoption Amid Governance Gaps",
+      "summary": "Over 76% of Thai businesses report improved business sentiment and are doubling down on advanced AI integration, with token consumption per capita placing Thais among ASEAN's top users. Despite high enthusiasm, corporate risk management lags, as less than half have established comprehensive enterprise-wide AI governance frameworks.",
+      "soWhat": "Strategy teams must institutionalize rigorous AI governance and human-in-the-loop validation frameworks immediately to prevent operational vulnerabilities and compliance failures.",
+      "titleTh": "ธุรกิจไทยเร่งใช้ AI ขั้นสูงก้าวกระโดด แต่ระบบธรรมาภิบาลและความปลอดภัยยังตามไม่ทัน",
+      "summaryTh": "ผลสำรวจระบุว่าธุรกิจไทยมีความเชื่อมั่นเพิ่มขึ้นและหันมาใช้ AI ขั้นสูงอย่างรวดเร็วติดอันดับท็อปของอาเซียน แต่ส่วนใหญ่ยังขาดระบบธรรมาภิบาลและการบริหารความเสี่ยงที่รัดกุม",
+      "soWhatTh": "ทีมยุทธศาสตร์องค์กรต้องเร่งสร้างกรอบควบคุมการใช้ AI และกำหนดผู้รับผิดชอบที่ชัดเจน (Human-in-the-loop) เพื่อป้องกันความเสี่ยงด้านข้อมูลรั่วไหลและความผิดพลาดทางกฎหมาย",
       "category": "Technology",
       "impact": 4,
       "confidence": 0.9,
       "timeHorizon": "Now",
       "tags": [
-        "AI Adoption",
-        "Enterprise AI",
+        "Artificial Intelligence",
         "AI Governance",
-        "Cybersecurity",
-        "Talent"
+        "Enterprise Tech",
+        "UOB Survey"
       ],
       "sources": [
         {
@@ -141,100 +161,55 @@
           "publishedAt": "Wed, 02 Dec 2026 08:48:58 GMT"
         },
         {
-          "title": "NTT DATA ปักหมุดไทยฐานยุทธศาสตร์ AIยกระดับธุรกิจไทยสู่ World-class - bangkokbiznews",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85ckdRa21kWDVhaWlWOE1NeU1ydFRRUEs3djcwQnZwQjBha3puMTFJdk9XT3A2dGdVQmpNQkloUGpQT21ZaTNvVzItY0VnazlxOXVwZHlyTVlwNnVY?oc=5",
-          "publisher": "bangkokbiznews",
-          "publishedAt": "Mon, 30 Nov 2026 11:33:29 GMT"
-        },
-        {
-          "title": "Beyond the AI boom: How Thailand can turn technology investment into national value - Bangkok Post",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDAxLTQ1WlRwVlpqTUlhbFlYWUpiWkNaMHZiaWltV2puenNTdkRodmtNSmtMY1VLc295M1NKUHctOVVrWkppd0czRl9qY3BFUXEwSjZyNEd0TVBDb0FiMlFaSG5LaUUyTVRIOUs4S3VBU084TjJUV1JDNkQwUy1kcDkxREdDU2NHQkJjcFdyOTQ2ZDMwWHJhY1NQV2ZhSzFoTDdTVHIxNF9sRGpQN0N1bXNRQTZRdVlqWmhOcHY2bmdqYjdVbGJxbjln?oc=5",
-          "publisher": "Bangkok Post",
-          "publishedAt": "Fri, 04 Dec 2026 08:46:00 GMT"
-        },
-        {
-          "title": "รายงาน AWS เรื่องทักษะ AI ในอาเซียน ธุรกิจยอมเพิ่มเงินเดือนเฉลี่ย 37% - readthecloud.co",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVYxNnl5aHI4SDNTVGFmbVlEZzJWR0xGVWpWaVlRa3dya2dzQTBEVG9CMDJtR2lXTmU3SEVWZXhsQzMtaEhuLUFzRGVmZWVJYm01b0VMZUZmTXM3Y2QyOGpJcnhCV29uZEZWeXZZbU91aDdzQUxzdlA2OTloNEdtQ3ViUjg3UlMyWFhJ?oc=5",
-          "publisher": "readthecloud.co",
-          "publishedAt": "Thu, 03 Dec 2026 04:09:00 GMT"
-        },
-        {
           "title": "ยูโอบีเผยธุรกิจไทยมองบวกพุ่ง 76% เร่งใช้ AI ขั้นสูงแตะ 36% - TheReporterAsia",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MMTZHM0JHZXExRGxJWVRrQW1sSTdiUXFISjVzNV9WVE9YNEwzU3pfNk1CRlZoU0xaQ0Jqd1JkZjZzdWJwUU1FTmlrV0wwTWJmNTBlNVBKOGtaNndFRktxUnNnbE9wVTNmQVp6eVVyelY2aEhRaWc?oc=5",
           "publisher": "TheReporterAsia",
           "publishedAt": "Wed, 02 Dec 2026 07:32:25 GMT"
         },
         {
-          "title": "ชีวิตติด TECH-ไทยต้องก้าวข้ามยุค“เสพดาต้า” สร้างมูลค่าเศรษฐกิจที่ขับเคลื่อนด้วยAI - เดลินิวส์",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBISGhONXU0QTZIdDI5Wkp0VzhJWUtKT0dxYlpObUxmVXRyZHJ2T0RRTlh1b3FMT2x0LVA0bTBQMkN4SjRZYWhtNHp3SDIyQk1HX0VJ?oc=5",
-          "publisher": "เดลินิวส์",
-          "publishedAt": "Sun, 06 Dec 2026 03:47:00 GMT"
-        },
-        {
-          "title": "True Digital x CrowdStrike ใช้ AI ป้องกันภัยไซเบอร์ให้ธุรกิจไทย - ผู้จัดการออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ucjEzQjRqYzItTldKQTBIci00bEI4eC1ySG9LSTNDUlgwUXdBNVUzTHE5TXhOeGx2cnNaUmVlNEQ0WkZvaFd2cS1jSElScXFFeXF4RlJZaTdiMGdybW5qTg?oc=5",
-          "publisher": "ผู้จัดการออนไลน์",
-          "publishedAt": "Mon, 30 Nov 2026 07:39:00 GMT"
+          "title": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้",
+          "url": "https://techsauce.co/ai/bret-taylor-ai-accountability-banks",
+          "publisher": "Techsauce",
+          "publishedAt": "Fri, 04 Dec 2026 19:00:15 +0700"
         },
         {
           "title": "ธุรกิจไทยมองภาวะธุรกิจดีขึ้น แม้ยังกังวลสถานการณ์โลก เร่งใช้ AI มากขึ้น พร้อมขยายตลาดต่างประเทศ - THE BETTER",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2NnhmSGVTSWpIamxPWEM3VW1uWkRLa2hOZTBJMEg2Q0VsNWdIWXNJYTRvSjVnTndzQnhNWDR6YXF4bEtnQlVkTjZqd0hnanJoZjhTWkxfWGpmR3M?oc=5",
           "publisher": "THE BETTER",
           "publishedAt": "Wed, 02 Dec 2026 09:35:17 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-3-mxcsd61y",
-      "title": "Thailand Pushes Regulatory Unlocks to Capture Global Data Center Investments",
-      "summary": "Global tech players are increasing capital allocation into Thai data center infrastructure, positioning the country as a regional digital hub. Business leaders urge prompt government intervention to address electricity structural costs and policy bottlenecks to unlock full economic value.",
-      "soWhat": "Energy and infrastructure operators should proactively partner with data center investors to offer high-reliability green energy solutions and site location services.",
-      "titleTh": "ไทยเร่งปลดล็อกกฎระเบียบและโครงสร้างพื้นฐาน รับคลื่นการลงทุน Data Center ระดับโลก",
-      "summaryTh": "ภาคเอกชนและผู้เชี่ยวชาญแนะรัฐบาลเร่งปรับโครงสร้างราคาไฟฟ้าและกฎระเบียบเพื่อรองรับคลื่นการลงทุน Data Center จากต่างประเทศ การผลักดันไทยสู่การเป็นศูนย์กลางดิจิทัลภูมิภาคจะช่วยสร้างมูลค่าเศรษฐกิจใหม่หากแก้ปัญหาอุปสรรคเชิงโครงสร้างได้ทันเวลา",
-      "soWhatTh": "องค์กรในกลุ่มพลังงานและอสังหาริมทรัพย์เพื่อการอุตสาหกรรมควรรีบพัฒนาโซลูชันพลังงานสะอาดและพื้นที่รองรับ เพื่อคว้าโอกาสจากความต้องการสร้าง Data Center ที่เพิ่มขึ้น",
-      "category": "Business",
-      "impact": 4,
-      "confidence": 0.8,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Data Center",
-        "Digital Infrastructure",
-        "Foreign Direct Investment",
-        "Energy Transition"
-      ],
-      "sources": [
-        {
-          "title": "UPDATE: เตือนไทยรับมือ 2 ความเสี่ยงใหญ่ ปี’ 70 ‘วิกรม’ แนะรัฐเร่งปรับโครงสร้างเศรษฐกิจ รับคลื่นทุน Data Center ‘วิกรม’ ประเมินเศรษฐกิจและการลงทุนโลกปี 2570 ยังคงเผชิญปัจจัยภายนอก สงครามภูมิรัฐศาสตร์-นโยบายภาษีสหรัฐฯ แนะไทยเร่งยกระดับโครงสร้างเศรษฐกิจสู่อุตสาหกรรมเ - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxOWldtN1hpSXBFdllxV1I4VlpIS1pCWGNScmoxc3FvNnF3QTZocGNkWk5fWlItczZPblBrOGx1RDFYSlpRM3JfVGRXVGhLbWI0cDJEdzJPbTFuWTNQOWVtc1FzcXVUbkp3SzRuN3lHRmpPWGYxVDJMUnZlTWpzSWlmWkc5elQ0ckdhZnVBMnpsa0E5TlV4X0JWanVveTJHR3ZVRm1aNkUwYk5vNUhCdkJ6NnZMQlJEaU9vekVYVC1BaEVLRThvOXRzc0FVZHp4aFZzcTRQQlRBUlo5TVpVakQzTHR6UTRQejhybXQtOGIyV2h5ajBkckZwdVUyUFdwYVh0a2YzQmUxSGpIWTd4TXdaUW4tVzFtTGUtZUhDUHNEcE5uVDJpc1VuUktXS2hrMTE3dG5PMXBMVlFfX2k2VlJubVl5ZW1Jc0c5TjNRb05kWWtrWWJYZE1iMWlPX1h0N3M1UGpOTURuNzVFUmZfVVV3UEVfMkN4NjFHS3A4VDBrRHFUdzBRbnM2Z1Fhb2JpSDNLNGk1c2hpVWRlWk9QeVNiZHJiMU1SZDRKR3hqS2VucVVWNjd5TkhTcDltN25iZ0JPNTUwTXdXZzdiLUEzeTF2b0kxUnJoV01oZ2htcG0zSnoxMzBrU0g1b0ljT1ZOMGxIZlFrU25FLThJcmtfNDB4ajBSZGd6cERKNG9FTFhZakNOcXIwazBITFo1b2I0WmZXc2FUN2pIMjlJcEFsaXZpX18tVDlBQjlnUF9PaVNpd2pvOXZnQzlNcEpYc0w2ZnBES3VoTGRXaUg4ZGh2eVpTX1dlQXBSX2RjVlZQQVgzQUNGT1BqTEtpSTBScHdEVXE2ZkRjbWk0UUtWd2R0M0p5QTgybUVOdzkwM0ZvaU5xN2U3VFVDdTBfeVlDNVdFR1hmMzVGbzJRZ2ZHZTFaLVQ5cFYyWEZRUjdLTzh1SnAyeG9pcG5pOFByWXgybS1LWUQzR1ByeGljS0lqS0hvaDhmX0NkQXlfQ19GVE9vZDlwdWk2SVdoZUplZndZTmk4Wm9mSDN2V2RCcGMzbWU5Tks4NWoyWXNoaV9KWi0zbDVQcHhmc25RY1ZZUVdHWmtZMlJremdKWkNWazdpR2x4SVp5RVVXRUtYV2RnLWpfRmgzR1NZTVNjaVNEamJ3NE04R21aMmhmbGhNVWZsSVpVWF9hUnRmaWttc3h1UzFn?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Fri, 04 Dec 2026 06:30:44 GMT"
         },
         {
-          "title": "ณพลเดช จี้รบ.เดินหน้าดาต้า เซ็นเตอร์ ชงปลดล็อกด่วน 7 ข้อ ชี้โอกาสสร้างศก.ใหม่ไทย - มติชนออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzVDZqYWFPZjhiNGFKODM5aE80Q1AzYkpGNUZzMHVMN2Q2dkFwd1o5QTF3emFXejI0a0dteF84Y3ZZY2N4TkZjY2VhTVVIQUlXa1BReFIwai0xVEE?oc=5",
-          "publisher": "มติชนออนไลน์",
-          "publishedAt": "Sun, 06 Dec 2026 04:14:46 GMT"
+          "title": "‘คนไทย’ ติด Top 3 นักใช้ AI ของอาเซียน เฉลี่ย 15 ล้านโทเค็นต่อคน - ประชาชาติธุรกิจ",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XNlZzU09TTmxBdnpXTmp5ZXVKV19kMHI5Sy1xS3FNd09DcHdOaVBmbHhXbTNSWVUyc0MyYTF6NEhsT0pSZE14SDhacHc5NmNmZWlKc29Gbw?oc=5",
+          "publisher": "ประชาชาติธุรกิจ",
+          "publishedAt": "Mon, 07 Dec 2026 10:29:40 GMT"
+        },
+        {
+          "title": "UOBมองภาวะธุรกิจไทยดีขึ้นพร้อมเร่งใช้ AI ขั้นสูงแตะ 36% - thaipost.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14YnZRN1lBNjZVZ1NuZmp6cGlDZmVkR0tMUlNJVzV3WURNSTRseTlWeTdUQUhfYkd0MmltVVNBbVBSTkJiaW5DM0JUZDdObDZobjdRUDhxTE9XZw?oc=5",
+          "publisher": "thaipost.net",
+          "publishedAt": "Wed, 02 Dec 2026 06:18:00 GMT"
         }
       ]
     },
     {
-      "id": "sig-4-mxcsd61y",
-      "title": "Thai E-Commerce Market Shifts with Social Shopping Growth and Tariff Reforms",
-      "summary": "TikTok Shop has rapidly overtaken Lazada in Thai revenue while Shopee maintains overall leadership despite margin compression. Concurrently, government proposals to impose up to 30% tariffs on cheap online imports threaten to alter cross-border retail dynamics.",
-      "soWhat": "E-commerce and retail brands must pivot toward live social commerce channels while re-evaluating cross-border supply chain structures ahead of expected import tax changes.",
-      "titleTh": "ตลาดอีคอมเมิร์ซไทยสับเปลี่ยนขั้ว พร้อมรับมือมาตรการภาษีนำเข้าสินค้าออนไลน์ 30%",
-      "summaryTh": "รายได้ของ TikTok Shop ในไทยเติบโตแซงหน้า Lazada ขณะที่ภาครัฐเตรียมพิจารณาจัดเก็บภาษีนำเข้าสินค้าออนไลน์ 30% เพื่อปกป้องผู้ประกอบการในประเทศ การเปลี่ยนแปลงนี้กำลังปรับเปลี่ยนภูมิทัศน์การแข่งขันของตลาดค้าปลีกออนไลน์อย่างมีนัยสำคัญ",
-      "soWhatTh": "แบรนด์สินค้าและผู้ค้าปลีกต้องเร่งกระจายช่องทางการขายไปยัง Social Commerce พร้อมปรับโครงสร้างต้นทุนและห่วงโซ่อุปทานเพื่อรับมือการปรับขึ้นภาษีนำเข้าสินค้าต่างประเทศ",
+      "id": "sig-4-mxdk8dap",
+      "title": "E-Commerce Market Dynamics Shift as TikTok Shop Rivals Traditional Giants",
+      "summary": "TikTok Shop has rapidly surged past competitors like Lazada in revenue terms within just three years of entering Thailand, while Shopee maintains its top position despite profit pressures. Meanwhile, the Thai retail landscape faces imminent disruption from incoming regulations, such as a planned 30% online import tax starting in 2027.",
+      "soWhat": "E-commerce and retail players must pivot toward live-commerce capabilities and optimize unit economics to survive margin compression and a shifting import-tax regime.",
+      "titleTh": "สมรภูมิอีคอมเมิร์ซไทยเดือด TikTok Shop รายได้แซงคู่แข่ง พร้อมรับมือภาษีนำเข้าออนไลน์ปี 70",
+      "summaryTh": "TikTok Shop โตทะยานแซงลาซาด้าได้สำเร็จในเวลาเพียง 3 ปี ขณะที่ตลาดกำลังเผชิญจุดเปลี่ยนครั้งใหญ่จากนโยบายภาษีนำเข้าสินค้าออนไลน์ 30% ที่จะเริ่มบังคับใช้ในปี 2570",
+      "soWhatTh": "ผู้เล่นในตลาดรีเทลและอีคอมเมิร์ซต้องเร่งปรับตัวไปสู่ไลฟ์คอมเมิร์ซและทบทวนโครงสร้างต้นทุนเพื่อรับมือกับมาตรการภาษีใหม่ที่จะทำลายความได้เปรียบเรื่องสินค้าราคาถูก",
       "category": "Industry",
       "impact": 5,
-      "confidence": 0.85,
-      "timeHorizon": "3-6mo",
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
       "tags": [
         "E-Commerce",
         "TikTok Shop",
-        "Import Tax",
-        "Social Commerce",
-        "Retail"
+        "Shopee",
+        "Retail",
+        "Tax Policy"
       ],
       "sources": [
         {
@@ -242,12 +217,6 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXV4a3Y3TjlTX2xpamZxWTlhYzVmTy1Xcm5CLUhYb1pxYnJZb0J5aDNIa2FZOWFWemlEYjI1ZllySGNjc0ZCdExfeWhfaURHRmg0WEllaFhxb0d5QVJXdjFNWkd4djJPTjBuMGRETFdEa2tsZFBRVklwN3NMZkJpSEp2LTNEdHdHRzhOSjdCTkd3MlZGTkhqeA?oc=5",
           "publisher": "Brand Inside",
           "publishedAt": "Fri, 04 Dec 2026 11:19:12 GMT"
-        },
-        {
-          "title": "รอบรั้วการตลาด : Amaze Super App อีคอมเมิร์ซสัญชาติไทย ฉลองสมาชิกครบ 5 ล้านราย - thairath.co.th",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NRnktNDhFZUZDX1E1c1NsaWdJRk9MTW9KanNHUWNmWi1DMmNzdWRPdGFETElEVDNTLWdYZ1lXNDBJeHl1M09vYXF2OE1nTmJKSE5BNnBERDdCZU9wUWw4THU5cFQwb2xXX1R5cDZFSzNpUW1x?oc=5",
-          "publisher": "thairath.co.th",
-          "publishedAt": "Tue, 01 Dec 2026 00:40:00 GMT"
         },
         {
           "title": "รายงานพิเศษ - ปี70เก็บภาษีนำเข้าออนไลน์30% อวสานของถูก!จุดเปลี่ยนค้าปลีกไทย? - ข่าวสด",
@@ -260,23 +229,207 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44bWhkY2lxbEFWUS03ZkFpMjJvZ3pLS244Z0t4Wi1XX1BrNUZXU1lPWTdWamY2RXg2dE4tNXVGYjVweDNYN1UxX3ZTNnNsTVRCWkpV?oc=5",
           "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
           "publishedAt": "Wed, 02 Dec 2026 10:02:43 GMT"
-        },
-        {
-          "title": "เมื่อ ‘Social-Creator-AI’ เข้ามามีบทบาทต่อการซื้อ สร้างโจทย์ใหม่ร้านค้าปลีก - แนวหน้า",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YWGhNbHVzNEhxdE1EWkFsbm5qNkpYMnhFX0pPVWNqbUV4Ty1TM2l1OUktbmFOejdlazltZThJRXFnWmVJdXQwZ1FtcDByRXRabzFfcHB5TnhHNlU?oc=5",
-          "publisher": "แนวหน้า",
-          "publishedAt": "Tue, 01 Dec 2026 23:14:18 GMT"
         }
       ]
     },
     {
-      "id": "sig-5-mxcsd61y",
-      "title": "Regulatory Debate Intensifies Around Digital Platform Competition Rules",
-      "summary": "Thai regulatory bodies and academics are debating rules to establish fair digital platform competition without hurting SMEs or consumers. Discussions focus on platform pricing, anti-competitive practices, and balancing innovation against market dominance.",
-      "soWhat": "Digital platforms and online ecosystem players must engage early with policymakers to help shape platform standards and prevent restrictive operational constraints.",
-      "titleTh": "รัฐ-วิชาการเร่งถกกติกาคุมแพลตฟอร์มดิจิทัล หวังสร้างการแข่งขันที่เป็นธรรม",
-      "summaryTh": "กระทรวงดีอีร่วมกับองค์กรวิชาการและภาคธุรกิจเปิดเวทีร่างกฎระเบียบควบคุมแพลตฟอร์มดิจิทัล เพื่อป้องกันการผูกขาดและการแข่งขันที่ไม่เป็นธรรม อย่างไรก็ดีมีข้อห่วงใยว่าการคุมราคาหรือออกมาตรการตึงตัวเกินไปอาจส่งผลกระทบต่อ SME และผู้บริโภค",
-      "soWhatTh": "ผู้พัฒนาแพลตฟอร์มและธุรกิจดิจิทัลควรเตรียมความพร้อมด้านการปฏิบัติตามกฎระเบียบและเข้าร่วมกำหนดมาตรฐานอุตสาหกรรมเพื่อลดผลกระทบต่อโมเดลธุรกิจ",
+      "id": "sig-5-mxdk8dap",
+      "title": "Intense Competition and Cost Pressures Squeeze Mid-Tier Thai Food Service Operators",
+      "summary": "The Thai restaurant industry is projected to grow modestly by around 3% in 2027 amid severe competition across all segments. Mid-tier operators are particularly squeezed by rising operating costs and static consumer purchasing power, necessitating strong brand differentiation to survive.",
+      "soWhat": "F&B corporate investors should focus heavily on operational efficiency, tech-enabled cost control, and hyper-targeted value propositions rather than broad expansion.",
+      "titleTh": "ธุรกิจร้านอาหารปี 70 โตต่ำและแข่งขันดุเดือด ร้านขนาดกลางถูกบีบด้วยต้นทุนและกำลังซื้อ",
+      "summaryTh": "แนวโน้มธุรกิจร้านอาหารไทยปี 2570 เติบโตเพียง 3% ท่ามกลางการแข่งขันที่รุนแรงรอบด้าน โดยเฉพาะร้านอาหารขนาดกลางที่ต้องเผชิญภาวะต้นทุนสูงและถูกบีบจากกำไรที่หดตัว",
+      "soWhatTh": "กลุ่มทุนและผู้ประกอบการร้านอาหารควรเน้นการควบคุมต้นทุนด้วยเทคโนโลยีและการสร้างจุดยืนของแบรนด์ให้ชัดเจน แทนที่จะเน้นการขยายสาขาแบบหว่านแห",
+      "category": "Consumer",
+      "impact": 3,
+      "confidence": 0.9,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "Food Service",
+        "Restaurant Industry",
+        "Cost Control",
+        "Consumer Spending"
+      ],
+      "sources": [
+        {
+          "title": "SCB EIC : ธุรกิจร้านอาหารไทยปี 2570 ยังเติบโตท่ามกลางการแข่งขันที่รุนแรงขึ้นผู้ประกอบการต้องสร้างจุดยืนที่ชัดเจน ควบคู่กับการบริหารต้นทุนและรักษาความสามารถในการทำกำไร - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LY2VjcEM3N29zZ2VzUTNkbHhNOFhZOTY5alpOYmVQWktLZXkzdl9IT01wckZ0Q0dlYl9jSXdmdEVFZ2RyajY2OEZnYVpvQmtTNHhmTllB?oc=5",
+          "publisher": "มิติหุ้น",
+          "publishedAt": "Wed, 02 Dec 2026 04:20:06 GMT"
+        },
+        {
+          "title": "ร้านอาหารปี 70 โตต่ำ แข่งเดือดทุกเซกเมนต์ ร้านกลางถูกบีบ ไม่ปรับตัว รอดยาก - posttoday",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zdjMzOGUxM2VkODJHUGNjcVpCTVhxN1hQT0w4SHg1MWZTOFNHc29KckNEVXhLWHBHVGFiaV8tQ3FCNGNDQkM1X1JxRl95T1lkM0hkYQ?oc=5",
+          "publisher": "posttoday",
+          "publishedAt": "Mon, 30 Nov 2026 23:30:00 GMT"
+        },
+        {
+          "title": "ธุรกิจร้านอาหารไทยปี 70 โต 3% เปิดทางรอดยุคแข่งขันเดือดต้องสร้างจุดยืน-คุมต้นทุน - Smart SME",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNbldNSU9KUzF2eFVYenlac2NFbHVfLVg0Qmc1YVhGdHR5czJTdV9UVThLREtKNzRpOXViU0YwVUpYdkp1OWdWLTllcDZDaExzZjZXbHYwSzcwOUZFSnFIZ1N2RDJKVGRNS3pZcnZ4anFIUlhCclFDR25UWHVZZ3VnRU1pbGxmN3EySzlPd1ZFME9VNnM5c1ZZRUVOVlpianlMZmU3aVBlTnZvUjVpR3V6M0J6M21PanJDUF96NTFoUGMwUGpqaUhYUG1xbUhkVFh2Mm1qQzBQcThleW44Q0l6VmVFZllONUcxeGF6Mml3UHdsMHRJLVFoeXBVZ0w2eC1EQmtNcjZXek5FZExQTExLcXYtY0dFcDZJNURxZVVDaW5SOHBRVkRIR3oxSnRhOS1tdWdjX0YwQzdTVlU?oc=5",
+          "publisher": "Smart SME",
+          "publishedAt": "Fri, 04 Dec 2026 08:48:11 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-6-mxdk8dap",
+      "title": "SET and Regulators Push for 'Trusted Connector' Strategy and Capital Market Reform",
+      "summary": "The Stock Exchange of Thailand (SET) and the SEC are aggressively driving the 'Trusted Connector' initiative alongside a 3-year strategic roadmap to attract global capital and boost investment-led growth. These regulatory overhauls aim to facilitate SME fundraising, promote digital token ecosystems, and restore investor confidence.",
+      "soWhat": "Corporate finance teams should prepare to leverage new fundraising mechanisms, digital asset frameworks, and VC-matching platforms to optimize capital structure.",
+      "titleTh": "ตลาดทุนไทยเดินหน้ายุทธศาสตร์ 'Trusted Connector' และปฏิรูปกฎเกณฑ์ดึงดูดทุนโลกรับยุคดิจิทัล",
+      "summaryTh": "ตลาดหลักทรัพย์และ ก.ล.ต. เดินหน้าแผนยุทธศาสตร์ 3 ปี ปฏิรูปตลาดทุนเพื่อเชื่อมโยงเงินลงทุนระดับโลก ดันเป้าหมายระดมทุนและสนับสนุน SME พร้อมยกระดับความเชื่อมั่น",
+      "soWhatTh": "ทีมการเงินองค์กรควรติดตามและเตรียมใช้ประโยชน์จากเครื่องมือระดมทุนรูปแบบใหม่ๆ และมาตรการสนับสนุน SME ของตลาดทุนเพื่อเสริมความคล่องตัวทางธุรกิจ",
+      "category": "Business",
+      "impact": 4,
+      "confidence": 0.8,
+      "timeHorizon": "3-6mo",
+      "tags": [
+        "Stock Exchange of Thailand",
+        "SEC",
+        "Capital Markets",
+        "Fundraising"
+      ],
+      "sources": [
+        {
+          "title": "ตลท. เดินหน้า “Trusted Connector” เชื่อมทุนโลกสู่ไทย ดัน Investment-Led Growth ระดมทุน 6.5 ล้านล้านบาทต่อปี - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uVGlsQXdEZlNtVHp4SC1hR2xuV2hva084SmxHWndNV0dScGdxZWJVYVNoWU5zR2ZqZFJ6S0c4cW9kUzNCZVdjT09OZ09yODhjNmlRWW93?oc=5",
+          "publisher": "LINE TODAY",
+          "publishedAt": "Tue, 01 Dec 2026 09:43:38 GMT"
+        },
+        {
+          "title": "‘TED Fund’ รุกปลดล็อกทุนธุรกิจนวัตกรรม ดึง VC-CVC ออกแบบกลไก Matching Fund - Thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Pd2pNcDI3bGd5eTkzRmVudTFFYWVubk5QVFg1NlBnWi1wQjlZLXRMUGctTG9RQms4WXE1QVJTTjU3VDhxZ3dzM1FaVFo2UGREbHJJN0tn?oc=5",
+          "publisher": "Thansettakij",
+          "publishedAt": "Thu, 03 Dec 2026 11:01:00 GMT"
+        },
+        {
+          "title": "ก.ล.ต. เปิดยุทธศาสตร์ 3 ปี ลุย 27 โครงการใหญ่ ปฏิรูปตลาดทุนไทย ดัน IPO-SME สร้างความเชื่อมั่นรับเศรษฐกิจดิจิทัล - posttoday",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVHA0QTVvX1ZHMTRuRzhISTE3bkx2OXd6WjlxUXhnWVlMMEJKYkUzaUxpSmtDclNraWk1RF9DWl9ZQll6aUwxWjN5eHU5THFIems5SG9lRUtqdWkyV2lkNkJrOA?oc=5",
+          "publisher": "posttoday",
+          "publishedAt": "Thu, 03 Dec 2026 10:15:00 GMT"
+        },
+        {
+          "title": "“อัสสเดช” ชูบทบาทเชื่อมเม็ดเงินโลก หนุนเป้าลงทุนไทย 6.5 ล้านล้านบาทต่อปี - ข่าวหุ้นธุรกิจออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jYnRnX1poWE0tSW5HOV9QbW8xaFFvYjNONWlFeXllYXNDNDBxRkQ1Q1dPWlJ2dXdqdENXbHVxdjRMUHVWak10dmVvVDFVaHhfUGVZ?oc=5",
+          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
+          "publishedAt": "Tue, 01 Dec 2026 10:57:07 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-7-mxdk8daq",
+      "title": "Thai Financial Sector Expands Digital Trust Solutions and Virtual Account Services",
+      "summary": "Financial institutions and venture builders in Thailand are heavily prioritizing the creation of a 'Trust Layer' and advanced AI-driven verification tools like AINU to secure online transactions. Simultaneously, corporate banking is upgrading cash management offerings with virtual account innovations to streamline B2B operations.",
+      "soWhat": "Financial service strategists must embed robust digital trust and biometric verification layers into their core architectures to mitigate rising cyber fraud and win enterprise client loyalty.",
+      "titleTh": "ภาคการเงินไทยยกระดับความปลอดภัยด้วยระบบ Digital Trust และ Virtual Account รับมือภัยไซเบอร์",
+      "summaryTh": "สถาบันการเงินและ VC ในไทยเร่งพัฒนาโครงสร้างพื้นฐาน 'Trust Layer' และโซลูชันยืนยันตัวตนด้วย AI พร้อมเปิดบริการ Virtual Account เพื่อเพิ่มประสิทธิภาพการบริหารเงินให้ภาคธุรกิจ",
+      "soWhatTh": "ผู้ให้บริการทางการเงินต้องเร่งผสานเทคโนโลยีความปลอดภัยขั้นสูงและเครื่องมือจัดการเงินสดดิจิทัลเข้ากับบริการลูกค้าองค์กรเพื่อรักษาความสามารถในการแข่งขัน",
+      "category": "Business",
+      "impact": 4,
+      "confidence": 0.8,
+      "timeHorizon": "Now",
+      "tags": [
+        "Digital Trust",
+        "Fintech",
+        "Virtual Account",
+        "Cybersecurity",
+        "Banking"
+      ],
+      "sources": [
+        {
+          "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
+          "url": "https://www.blognone.com/node/152250",
+          "publisher": "Blognone",
+          "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
+        },
+        {
+          "title": "เจาะลึกการลงทุนปี 2569 ของ Beacon VC ที่ขอสร้าง Trust Layer รับยุค AI ครองเมือง พร้อมปักหมุดทั้งสหรัฐฯ-จีน ก่อนปิดดีล Exit สร้างผลตอบแทนจริง - Brand Inside",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iektlZDZlbXk5b2RUdDdCTXVJc3pIbmQ3cENiUmlsbGpkZWxycVZORUprU0ZfT2hmc3FnWC15UE55aGt0Z1dOX2hrZExDdk1nTzhsTTVHWlIxVkt4RGtrbFZR?oc=5",
+          "publisher": "Brand Inside",
+          "publishedAt": "Tue, 01 Dec 2026 11:30:15 GMT"
+        },
+        {
+          "title": "ซีไอเอ็มบี ไทย เดินหน้ายกระดับบริการบริหารเงินลูกค้าธุรกิจ เปิดตัว CIMB THAI Virtual Account - ThaiPublica",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lbmhoTW1vVFFEQl9XbHFkcUptc0MybVRoZlJGbGxUNXdvMXdKV05BMHVQX2FDcnE0LV9mUnBHbm1VVGJpWlpVeWkzSjVCNVJRXy1vRGRpbDI4eG1Gd2VqQVM1bTh0Y09BWVE?oc=5",
+          "publisher": "ThaiPublica",
+          "publishedAt": "Sun, 06 Dec 2026 02:43:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-8-mxdk8daq",
+      "title": "Cross-Border Trade and Regional Partnerships Target Chinese and US Markets",
+      "summary": "The Thai government and private sector are actively pushing international trade initiatives, dispatching delegations to deepen ties with major Chinese importers and explore high-potential export corridors like T-Beauty in the US. These efforts seek to mitigate geopolitical risks and capture emerging overseas demand for Thai lifestyle and food products.",
+      "soWhat": "Exporters and brand owners should leverage government-backed trade channels and regional soft-power trends to accelerate direct international expansion.",
+      "titleTh": "ภาครัฐและเอกชนเร่งรุกตลาดต่างประเทศ ทั้งจีนและสหรัฐฯ ดันสินค้าไทยและกระแส T-Beauty",
+      "summaryTh": "กระทรวงพาณิชย์และภาคเอกชนเดินหน้าเจาะตลาดจีนเพื่อขยายฐานผู้นำเข้าสินค้ารายใหญ่ พร้อมผลักดันสินค้าความงามและซอฟต์พาวเวอร์ไทยรุกตลาดสหรัฐฯ เพื่อกระจายความเสี่ยง",
+      "soWhatTh": "แบรนด์ไทยและผู้ส่งออกควรเกาะติดนโยบายสนับสนุนการส่งออกและใช้ประโยชน์จากช่องทางค้าปลีกต่างประเทศเพื่อผลักดันแบรนด์โกอินเตอร์อย่างเป็นระบบ",
+      "category": "Industry",
+      "impact": 3,
+      "confidence": 0.8,
+      "timeHorizon": "3-6mo",
+      "tags": [
+        "Export",
+        "Cross-Border Trade",
+        "T-Beauty",
+        "China Market"
+      ],
+      "sources": [
+        {
+          "title": "กระแส T-Beauty มาแรง ดันตลาดความงามไทยโต ชิงโอกาสบุกสหรัฐฯ | การเงินธนาคาร - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NWptZEV0a0F1QURrSmU5eXdPNUpRQTFobEJTRmZRSFNvTDRqVFlVR1lUTEpVc1FuZmR6bGRfX3NZYW02NGxhUl9qQUw1RzNXMmY0TFlR?oc=5",
+          "publisher": "LINE TODAY",
+          "publishedAt": "Wed, 02 Dec 2026 05:23:59 GMT"
+        },
+        {
+          "title": "POLITICS: ‘ศุภจี’ เยือนเซี่ยเหมิน ดันสินค้าไทยเจาะตลาดจีน หารือผู้นำเข้าข้าวหอมมะลิรายใหญ่ มอบตรา Thai SELECT ร้านอาหารไทย นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ พร้อมด้วยนายวราวุฒิ สมหวังประเสริฐ อธิบดีกรมส่งเสริมการค้าระหว่างประเทศ และคณะ ได้เดินทางเยี่ยมชมศูนย์จำหน่ายสินค้ากลุ่มประเทศ BRICS และนิทรรศการผลิตภัณฑ์จากประเทศสมาชิก บริเวณถนนจงซาน เมืองเซี่ยเหมิน มณฑลฝูเจี้ยน สาธารณรัฐประชาชนจีน เพื่อรับฟังแนวคิดความเป็นมาของร้านค้า รูปแบบการคัดเลือกและนำเข้าสินค้า รวมถึงเยี่ยมชมสินค้าไทยและหารือผู้บริหารถึงแนวทางขยายการรับรู้สู่ผู้บริโภคและนักท่องเที่ยวให้มากขึ้น โดยศูนย์จำหน่ายสินค้าดังกล่าวตั้งอยู่ถนนจงซานลู่ ย่านการค้าใจกลางเมืองเซี่ยเหมิน ที่เปิดให้บริการมาตั้งแต่วันที่ 1 พฤษภาคม 2569 ในโอกาสเดียวกัน นางศุภจี ยังได้พบปะหารือกับนายกัว เสี่ยวฮุย ผู้จัดการใหญ่ บริษัท หมี่เฟิง จำกัด ผู้นำเข้าข้าวหอมมะลิไทยรายใหญ่ที่สุดของมณฑลฝูเจี้ยน และเจ้าของแบรนด์ “จินทู่” (กระต่ายทอง) แบรนด์ข้าวหอมมะลิไทยอันดับหนึ่งของมณฑล ซึ่งนำเข้าข้าวหอมมะลิไทยต่อเนื่องกว่า 33 ปี ปร - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxOYi1EbWkxZkxtZjh1QUtSOUJ1YmY0eXlHdVNDUUdGSlRVMjlGWTVaMm53NFZpZ05XLVBIUmJ6RG5Rc0NjOWJyU2d5dlhtTldFRTdtOE16SldqTkpUakdSSDRaQ2V1SnRlMnZKaTQ3WU5BYmdMeVdUOW01bEItdUdOYXBvUXExYnFxR2k3UERwNk5wc09YdEFqX0J2N296ZEwxSEZiOXlNLVpXNzdPOVRYaU5rRjNOTGZtWWdhYldLcGNKOEQyNXFwZWxfSjNtUXF3Z09WVUNReEFGY1lwVlM2bllXeWZnamxvRmQzdE13cmc3dDQ4RDJ4RXdnX2lNRTF6NFQyTGVJTEpQZXJtbGU0WGptMVp1RG84U285TUZ5M3hTb1k5TTlzaVU4U05TbXdPc3hGNGpyQlVVSXBaZjNjNWk1VG5ya1ZsSGVwZjRxZUtaSmllQTdVendZdkFIS0R1Q2RYM0NWY2JjeW1hdUxGNW5NZWprUDd1S3J5MEV0azFQeEJLZG5VVEdScE9vU2ZBTTUyTm12YTdGRDlIMHpnMmJTTGdrZmV4ZzdNQzBOS0FyWWtfdUhCUi1pT3BwVlFBTjRkUHFRQkFrNVFlaDJXeEhaUm5PbTJrZHJGZ21wMW5hVUxZd19jaG1MSThxZTBTUTBPYkhZaHVmUVlzZ2NleGh0ZF9zbmluNHUwUno1REpadDFSNXJzOGxzOUgxV01CdHBuOUNXaDE4RlUzendVelhFcHhZelVRZVRHT2o3MUxGaktERDVRNzhCZTVCb3o3RWV6eUVVQ0pPVDdYWGMwaEpNMEFjUnlScGx0dUNhRl81U05mSG51ZElFMVVRX0Z6cUZGa3Zlc1dtcGVBN3owbTRRX25ueFZwNzNoVnNZTGQ4TjBEbEpFN2VsUThrSjJlR3c1MEI1bFVwWDRReElEY3NXdXBaQVNscUV4bUtDRzJ1UjdSaHVJd1FJTzd5RXZ2dGZab3JvamxPTEI3cFd5c0VEcVB6ZlNFWXZVejZrbmFveGRrSktSLWFIeXRyMEoxa1ppWHBQZjRFeTM1R2lPdlhZeUNqUjd2QWFDXzVCX2FGS2NTa04zVjhvZmd1UENnYVd6Y1QzeFdpRVh3UjN4aWhlWEFDcTBDaUFFYUlfSm8yVTU3TUdsR1dfYWdCRFliWGFkVVgyYnk5bmJzMDdxaEF5ejQ5MGRLSmZteDdXamFRY3QxMEptR3ZDeVMwZVliVjExeWxnYl9kX1RpX0VHSEZ3?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Fri, 04 Dec 2026 08:29:31 GMT"
+        },
+        {
+          "title": "HOUSE OF LITTLEBUNNY เร่งขยายแฟลกชิปสโตร์ ดันแบรนด์ไทยสู่ตลาดสากล - Sanook",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lVnp5bmxrck1XbG1oNW5mRkpKeXZ5OUs0bHJrY0ZhX1lyLWdqSWJWZFNLbVBnQjdPRDlXQVczNXhQZDk0ZmpaR1Y2QjE?oc=5",
+          "publisher": "Sanook",
+          "publishedAt": "Fri, 04 Dec 2026 11:07:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-9-mxdk8daq",
+      "title": "Green Transition Gains Momentum as Thai Banks Push Sustainable Finance",
+      "summary": "Major Thai financial institutions are shifting corporate sustainability from a mere compliance pressure to a commercial 'attraction' force, aligning with global frameworks discussed at COP31. This involves channeling transition finance and advisory services to help both large conglomerates and SMEs pivot toward green business models.",
+      "soWhat": "Corporate strategy and ESG teams should leverage bank-backed green transition funds to upgrade operational sustainability before supply-chain penalties catch up.",
+      "titleTh": "ภาคธนาคารรุกขับเคลื่อน Green Transition ดึงดูดธุรกิจขนาดใหญ่และ SME สู่ความยั่งยืน",
+      "summaryTh": "สถาบันการเงินรายใหญ่ปรับกลยุทธ์ผลักดันเรื่อง Green Transition ให้เป็นแรงดึงดูดทางธุรกิจ พร้อมสนับสนุนเงินทุนและองค์ความรู้ให้ทั้งองค์กรใหญ่และ SME ปรับตัวรับกติกาโลก",
+      "soWhatTh": "ทีมกลยุทธ์องค์กรควรใช้ประโยชน์จากเครื่องมือการเงินสีเขียวของธนาคารเพื่อเร่งปรับโครงสร้างธุรกิจให้สอดคล้องกับมาตรฐานความยั่งยืนสากล",
+      "category": "Business",
+      "impact": 4,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "Green Transition",
+        "Sustainable Finance",
+        "ESG",
+        "COP31"
+      ],
+      "sources": [
+        {
+          "title": "“กสิกรไทย” เปิดทิศทาง Green Transition เปลี่ยนจาก “แรงกดดัน” เป็น “แรงดึงดูด” บนเวที COP31 ดันทั้งองค์กรใหญ่และ SME เติบโตอย่างยั่งยืน - Positioningmag",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10cWp3NmFUUkZWbnM0Mkt2QlVWWDc2SXVkSzFma0todDFFY21VQ2dMM0J1em1jVElSVFhYdUtQUFVac2dxWVNhSFRaaXdSTUJuYmNRbGxHZk4?oc=5",
+          "publisher": "Positioningmag",
+          "publishedAt": "Thu, 03 Dec 2026 10:32:41 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-10-mxdk8daq",
+      "title": "Digital Platform Regulations and Fair Competition Debates Heat Up in Thailand",
+      "summary": "Academic institutions, regulatory bodies, and industry associations are actively debating new regulatory frameworks for digital platforms to ensure fair competition and protect domestic SMEs. Stakeholders caution that blanket price controls or overly restrictive rules could inadvertently harm small businesses and consumer choice.",
+      "soWhat": "Platform operators and digital businesses must actively participate in policy dialogues and prepare compliance mechanisms for upcoming digital market laws.",
+      "titleTh": "ภาครัฐและนักวิชาการถกเดือดกติกาควบคุมแพลตฟอร์มดิจิทัล เพื่อความเป็นธรรมไม่ให้กระทบ SME",
+      "summaryTh": "หน่วยงานภาครัฐและสถาบันการศึกษาเปิดเวทีหารือกฎเกณฑ์การแข่งขันสำหรับแพลตฟอร์มดิจิทัล โดยมีการเตือนว่าการควบคุมที่เข้มงวดเกินไปอาจส่งผลกระทบย้อนกลับต่อ SME และผู้บริโภค",
+      "soWhatTh": "ธุรกิจแพลตฟอร์มและอีคอมเมิร์ซควรติดตามร่างกฎหมายแข่งขันทางการค้าอย่างใกล้ชิด และเตรียมพร้อมปรับโมเดลธุรกิจให้โปร่งใสเพื่อรับมือมาตรการกำกับดูแล",
       "category": "Business",
       "impact": 4,
       "confidence": 0.8,
@@ -285,7 +438,7 @@
         "Digital Platform",
         "Regulation",
         "Fair Competition",
-        "SME Policy"
+        "SME Protection"
       ],
       "sources": [
         {
@@ -309,22 +462,61 @@
       ]
     },
     {
-      "id": "sig-6-mxcsd61y",
-      "title": "Strained Household Budgets Drive Reliance on BNPL and Alternative Financing",
-      "summary": "Research reveals that Thai wage growth is failing to keep pace with living expenses, impairing debt repayment capability for lower-income households. Consequently, consumers are turning to Buy Now Pay Later services and cross-sector financing initiatives to maintain essential purchasing power.",
-      "soWhat": "Consumer lenders and fintechs must tighten credit risk controls and monitor multi-platform BNPL debt aggregation to prevent rising non-performing loans.",
-      "titleTh": "รายได้โตไม่ทันรายจ่าย ดันผู้บริโภคพึ่งพาสินเชื่อ BNPL และทางเลือกการเงินใหม่",
-      "summaryTh": "ผลสำรวจระบุว่าคนไทยเผชิญภาวะรายได้เติบโตไม่ทันรายจ่าย ส่งผลให้การฟื้นตัวของหนี้สินเป็นไปอย่างยากลำบาก ผู้บริโภคจึงหันมาพึ่งพาสินเชื่อผ่อนชำระ BNPL และบริการทางการเงินทางเลือกเพื่อพยุงสภาพคล่องในชีวิตประจำวัน",
-      "soWhatTh": "สถาบันการเงินและผู้ให้บริการสินเชื่อต้องยกระดับการประเมินความเสี่ยงเครดิตอย่างเข้มงวด และติดตามการสะสมหนี้เสียจากการผ่อนชำระหลายช่องทางอย่างใกล้ชิด",
+      "id": "sig-11-mxdk8daq",
+      "title": "Tech Talent Upskilling and Engineering Collaborations Aim to Reduce Foreign Reliance",
+      "summary": "Educational institutions and tech agencies are forging international partnerships, such as semiconductor research collaborations with UK universities, to build domestic high-tech manufacturing capabilities. Concurrently, enterprises are investing heavily in AI and tech skills upskilling, with studies showing readiness to increase salaries for proficient talent.",
+      "soWhat": "HR and technology strategy leads should invest in structured AI and advanced engineering upskilling programs to secure scarce digital talent internally.",
+      "titleTh": "ไทยเร่งพัฒนาทักษะเทคโนโลยีขั้นสูงและสร้างความร่วมมือผลิตวิศวกรชิปในประเทศ",
+      "summaryTh": "สถาบันการศึกษาและภาครัฐจับมือมหาวิทยาลัยต่างประเทศเพื่อพัฒนาหลักสูตรวิจัยเซมิคอนดักเตอร์และอิเล็กทรอนิกส์ขั้นสูง ขณะที่ภาคเอกชนพร้อมเพิ่มค่าตอบแทนให้บุคลากรที่มีทักษะ AI",
+      "soWhatTh": "ฝ่ายทรัพยากรบุคคลและผู้บริหารเทคโนโลยีควรเร่งจัดโปรแกรมยกระดับทักษะ (Upskilling) ด้าน AI และวิศวกรรมขั้นสูงภายในองค์กรเพื่อรับมือปัญหาขาดแคลนบุคลากร",
+      "category": "Technology",
+      "impact": 3,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "Tech Talent",
+        "Upskilling",
+        "Semiconductor",
+        "Education"
+      ],
+      "sources": [
+        {
+          "title": "รายงาน AWS เรื่องทักษะ AI ในอาเซียน ธุรกิจยอมเพิ่มเงินเดือนเฉลี่ย 37% - readthecloud.co",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVYxNnl5aHI4SDNTVGFmbVlEZzJWR0xGVWpWaVlRa3dya2dzQTBEVG9CMDJtR2lXTmU3SEVWZXhsQzMtaEhuLUFzRGVmZWVJYm01b0VMZUZmTXM3Y2QyOGpJcnhCV29uZEZWeXZZbU91aDdzQUxzdlA2OTloNEdtQ3ViUjg3UlMyWFhJ?oc=5",
+          "publisher": "readthecloud.co",
+          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "กรมพัฒนาธุรกิจฯ จับมือ Meta ติวเข้ม SMEs ใช้ AI ปั้นแบรนด์ไทยโกอินเตอร์ - thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwOWpaZUVqcGpGMVBneDZ2SFROTkNxdHdkREFiT1dkTDJLRjhIcVNMY2RDYndDcVJvMUxIeXhfV0JsNVJPUTA3M2pjVnR2Q0dBeGFwNFl3?oc=5",
+          "publisher": "thansettakij",
+          "publishedAt": "Wed, 02 Dec 2026 10:42:00 GMT"
+        },
+        {
+          "title": "ไทย จับมือ Southampton ส่งคนไทย ‘ศึกษาและวิจัยชิป’ เรียน 2+2 ปูทางพัฒนาอุตสาหกรรม การผลิตชิปในประเทศ ไม่ให้ไทยเป็นแค่ผู้ซื้อ",
+          "url": "https://techsauce.co/news/siam-silica-thailand-university-of-southampton",
+          "publisher": "Techsauce",
+          "publishedAt": "Fri, 04 Dec 2026 12:09:28 +0700"
+        }
+      ]
+    },
+    {
+      "id": "sig-12-mxdk8daq",
+      "title": "Consumer Financial Strain Persists as BNPL Adoption Masks Underlying Debt Issues",
+      "summary": "SCB EIC surveys reveal that Thai consumer income growth continues to lag behind living expenses, locking many households in persistent debt traps. While Buy Now, Pay Later (BNPL) services help cushion short-term purchasing power, analysts warn of cumulative risks from overlapping installment obligations.",
+      "soWhat": "Consumer-facing brands should design flexible yet responsible payment structures while carefully assessing consumer default risks in lower-income segments.",
+      "titleTh": "คนไทยรายได้โตไม่ทันรายจ่าย ภาระหนี้เรื้อรังดันการใช้ BNPL ประคองตัวแต่เพิ่มความเสี่ยงสะสม",
+      "summaryTh": "ผลสำรวจระบุคนไทยเผชิญปัญหาหนี้สินเรื้อรังเพราะรายได้โตไม่ทันค่าครองชีพ โดยบริการ Buy Now, Pay Later (BNPL) ช่วยประคองกำลังซื้อระยะสั้นแต่สร้างความเสี่ยงหนี้ทับซ้อน",
+      "soWhatTh": "แบรนด์ที่เจาะกลุ่มลูกค้ารายย่อยต้องระมัดระวังความเสี่ยงด้านกำลังซื้อฝืดเคือง และควรนำเสนอทางเลือกทางการเงินที่ยืดหยุ่นแต่รัดกุมเพื่อป้องกันหนี้เสีย",
       "category": "Consumer",
       "impact": 4,
-      "confidence": 0.85,
+      "confidence": 0.8,
       "timeHorizon": "Now",
       "tags": [
-        "Household Debt",
+        "Consumer Debt",
         "BNPL",
-        "Consumer Finance",
-        "Financial Health"
+        "Household Debt",
+        "Purchasing Power"
       ],
       "sources": [
         {
@@ -332,182 +524,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3ZC15ZGVBUkcwb01fWlBiblVrRERPdDRBenlmWE15NEgtNGVlWm9rSUhqb1dSNWlYT3YtS3ZWbHlxMGMwYnBOeTlaSkY0VXJUTy1ZOFFEYmlFX2V3bmw3SFJRUFVENmFxUzlyOG1n?oc=5",
           "publisher": "ThaiPublica",
           "publishedAt": "Sun, 06 Dec 2026 02:30:22 GMT"
-        },
-        {
-          "title": "FINNIX เปิดแคมเปญ “นักสู้ติดไฟ ไปต่อแบบฟินๆ” รวมพลัง ไปรษณีย์ไทย JobSync และ Tellscore เชื่อม 4 มิติแห่งโอกาส - ThaiPublica",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBVm9RTVNoeTRXMXlGenZQSUh4Q0FtN0xXYnBua2VIbzNBemRMTmtBeG1zTEJwcXZIV2RrdW52TmdDaVFIYUhaemJsYld3NnVCX0xBQm9xRFpZdjg0SVFmSmE1R295M1VEN0RxNDdlbEt2OGVRZFc2ZU16OWlpNFU?oc=5",
-          "publisher": "ThaiPublica",
-          "publishedAt": "Sun, 06 Dec 2026 03:00:20 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-7-mxcsd61z",
-      "title": "Capital Market Reform Focuses on Investment-Led Growth and Early-Stage Funding",
-      "summary": "The Stock Exchange of Thailand and the SEC are implementing multi-year strategic plans to boost market confidence, SME IPOs, and international capital flows. Concurrently, government matching funds and corporate VCs are structuring frameworks to catalyze early-stage deeptech and healthtech startups.",
-      "soWhat": "Growth-stage startups and enterprise ventures should leverage public matching funds and capital market reforms to secure scale-up funding.",
-      "titleTh": "ปฏิรูปตลาดทุนไทยเพิ่มความเชื่อมั่น พร้อมอัดฉีดกลไก Matching Fund หนุนสตาร์ทอัพ",
-      "summaryTh": "ก.ล.ต. และ ตลท. เดินหน้าแผนยุทธศาสตร์เพื่อดึงดูดเงินทุนต่างชาติและดัน SME เข้าจดทะเบียน IPO ขณะเดียวกันภาครัฐร่วมกับ VC และ CVC วางกลไกจัดตั้ง Matching Fund เพื่อปลดล็อกเงินทุนให้แก่ธุรกิจนวัตกรรมและเทคโนโลยีขั้นสูง",
-      "soWhatTh": "บริษัทเทคโนโลยีและธุรกิจนวัตกรรมควรรีบเตรียมความพร้อมทางบัญชีและโครงสร้างองค์กร เพื่อเข้าถึงแหล่งทุนใหม่ทั้งจาก Matching Fund ของรัฐและการระดมทุนในตลาดทุน",
-      "category": "Business",
-      "impact": 3,
-      "confidence": 0.85,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Capital Markets",
-        "IPO",
-        "Venture Capital",
-        "Startup Funding",
-        "SEC"
-      ],
-      "sources": [
-        {
-          "title": "ตลท. เดินหน้า “Trusted Connector” เชื่อมทุนโลกสู่ไทย ดัน Investment-Led Growth ระดมทุน 6.5 ล้านล้านบาทต่อปี - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uVGlsQXdEZlNtVHp4SC1hR2xuV2hva084SmxHWndNV0dScGdxZWJVYVNoWU5zR2ZqZFJ6S0c4cW9kUzNCZVdjT09OZ09yODhjNmlRWW93?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Tue, 01 Dec 2026 09:43:38 GMT"
-        },
-        {
-          "title": "‘TED Fund’ รุกปลดล็อกทุนธุรกิจนวัตกรรม ดึง VC-CVC ออกแบบกลไก Matching Fund - Thansettakij",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Pd2pNcDI3bGd5eTkzRmVudTFFYWVubk5QVFg1NlBnWi1wQjlZLXRMUGctTG9RQms4WXE1QVJTTjU3VDhxZ3dzM1FaVFo2UGREbHJJN0tn?oc=5",
-          "publisher": "Thansettakij",
-          "publishedAt": "Thu, 03 Dec 2026 11:01:00 GMT"
-        },
-        {
-          "title": "เจาะลึกการลงทุนปี 2569 ของ Beacon VC ที่ขอสร้าง Trust Layer รับยุค AI ครองเมือง พร้อมปักหมุดทั้งสหรัฐฯ-จีน ก่อนปิดดีล Exit สร้างผลตอบแทนจริง - Brand Inside",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iektlZDZlbXk5b2RUdDdCTXVJc3pIbmQ3cENiUmlsbGpkZWxycVZORUprU0ZfT2hmc3FnWC15UE55aGt0Z1dOX2hrZExDdk1nTzhsTTVHWlIxVkt4RGtrbFZR?oc=5",
-          "publisher": "Brand Inside",
-          "publishedAt": "Tue, 01 Dec 2026 11:30:15 GMT"
-        },
-        {
-          "title": "ก.ล.ต. เปิดยุทธศาสตร์ 3 ปี ลุย 27 โครงการใหญ่ ปฏิรูปตลาดทุนไทย ดัน IPO-SME สร้างความเชื่อมั่นรับเศรษฐกิจดิจิทัล - posttoday",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVHA0QTVvX1ZHMTRuRzhISTE3bkx2OXd6WjlxUXhnWVlMMEJKYkUzaUxpSmtDclNraWk1RF9DWl9ZQll6aUwxWjN5eHU5THFIems5SG9lRUtqdWkyV2lkNkJrOA?oc=5",
-          "publisher": "posttoday",
-          "publishedAt": "Thu, 03 Dec 2026 10:15:00 GMT"
-        },
-        {
-          "title": "Disrupt Health Impact Fund รุกตลาด HealthTech โลก 65 - thestandard.co",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pTjNQRHZFOTFpWmJrTnVtQldIeVhHaWZ3RWZxbkZDcmcwNXA0V3BrRUEzNGhPRVpHWGxJYzNPY0xGaUdkamhqUlQ4ZmZFS1A3NmxlZ3oxd0ZNb21sbDg3aV93STk2RVJUbkpfNlJya1NLNmpmQXhwUDA1a2VGZw?oc=5",
-          "publisher": "thestandard.co",
-          "publishedAt": "Sat, 05 Dec 2026 15:51:47 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-8-mxcsd61z",
-      "title": "Thai Restaurant Sector Faces Margin Compression Amid Modest 3% Growth",
-      "summary": "The Thai restaurant market is projected to expand at a modest 3% rate into 2027 while confronting fierce price competition and rising operational input costs. Analysts stress that long-term survival hinges on strict cost containment, digital menu optimization, and clear brand positioning.",
-      "soWhat": "Food services and consumer brand strategy teams must re-evaluate menu pricing strategies and implement lean operations to protect gross margins.",
-      "titleTh": "ธุรกิจร้านอาหารไทยปี 70 โตชะลอตัวที่ 3% เผชิญแข่งขันดุเดือดและต้นทุนพุ่ง",
-      "summaryTh": "ศูนย์วิจัยประเมินธุรกิจร้านอาหารไทยปี 2570 เติบโตเพียง 3% ท่ามกลางการแข่งขันที่รุนแรงและการปรับตัวขึ้นของต้นทุนวัตถุดิบและค่าแรง ผู้ประกอบการจำเป็นต้องสร้างจุดขายที่แตกต่างและบริหารจัดการต้นทุนอย่างเข้มงวดเพื่อรักษาความสามารถในการทำกำไร",
-      "soWhatTh": "ผู้ประกอบการร้านอาหารและแบรนด์ F&B ต้องเร่งปรับเมนู เพิ่มประสิทธิภาพการจัดการวัตถุดิบ และนำเทคโนโลยีมาลดต้นทุนหน้าร้านเพื่อรักษาอัตรากำไร",
-      "category": "Consumer",
-      "impact": 3,
-      "confidence": 0.85,
-      "timeHorizon": "1yr+",
-      "tags": [
-        "Restaurant Industry",
-        "F&B",
-        "Cost Management",
-        "Consumer Spending"
-      ],
-      "sources": [
-        {
-          "title": "SCB EIC : ธุรกิจร้านอาหารไทยปี 2570 ยังเติบโตท่ามกลางการแข่งขันที่รุนแรงขึ้นผู้ประกอบการต้องสร้างจุดยืนที่ชัดเจน ควบคู่กับการบริหารต้นทุนและรักษาความสามารถในการทำกำไร - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LY2VjcEM3N29zZ2VzUTNkbHhNOFhZOTY5alpOYmVQWktLZXkzdl9IT01wckZ0Q0dlYl9jSXdmdEVFZ2RyajY2OEZnYVpvQmtTNHhmTllB?oc=5",
-          "publisher": "มิติหุ้น",
-          "publishedAt": "Wed, 02 Dec 2026 04:20:06 GMT"
-        },
-        {
-          "title": "ธุรกิจร้านอาหารไทยปี 70 โต 3% เปิดทางรอดยุคแข่งขันเดือดต้องสร้างจุดยืน-คุมต้นทุน - Smart SME",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNbldNSU9KUzF2eFVYenlac2NFbHVfLVg0Qmc1YVhGdHR5czJTdV9UVThLREtKNzRpOXViU0YwVUpYdkp1OWdWLTllcDZDaExzZjZXbHYwSzcwOUZFSnFIZ1N2RDJKVGRNS3pZcnZ4anFIUlhCclFDR25UWHVZZ3VnRU1pbGxmN3EySzlPd1ZFME9VNnM5c1ZZRUVOVlpianlMZmU3aVBlTnZvUjVpR3V6M0J6M21PanJDUF96NTFoUGMwUGpqaUhYUG1xbUhkVFh2Mm1qQzBQcThleW44Q0l6VmVFZllONUcxeGF6Mml3UHdsMHRJLVFoeXBVZ0w2eC1EQmtNcjZXek5FZExQTExLcXYtY0dFcDZJNURxZVVDaW5SOHBRVkRIR3oxSnRhOS1tdWdjX0YwQzdTVlU?oc=5",
-          "publisher": "Smart SME",
-          "publishedAt": "Fri, 04 Dec 2026 08:48:11 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-9-mxcsd61z",
-      "title": "Government and Tech Partnerships Empower Thai SMEs to Expand Cross-Border Exports",
-      "summary": "Thai trade agencies are forging alliances with global digital giants like Meta and showcasing local innovators at events such as Slush to boost cross-border commerce. Focus areas include T-Beauty, traditional food condiments, and green-tech startups targeting US, European, and Asian markets.",
-      "soWhat": "Consumer product manufacturers and digital startups should actively join government cross-border enablement programs to expand international revenue.",
-      "titleTh": "ภาครัฐผนึกบิ๊กเทคหนุน SME และสตาร์ทอัพไทย ลุยตลาดส่งออกออนไลน์ข้ามพรมแดน",
-      "summaryTh": "กรมส่งเสริมการค้าระหว่างประเทศและกรมพัฒนาธุรกิจการค้าจับมือกับ Meta และแพลตฟอร์มระดับโลกเพื่ออัปสกิลผู้ประกอบการไทย ส่งออกสินค้ากลุ่ม T-Beauty อาหาร และนวัตกรรมรักษ์โลกสู่ตลาดสหรัฐฯ ยุโรป และเอเชีย",
-      "soWhatTh": "ผู้ผลิตสินค้าอุปโภคบริโภคและสตาร์ทอัพไทยควรสปีดการใช้ประโยชน์จากแพลตฟอร์มข้ามพรมแดนและโครงการสนับสนุนจากรัฐ เพื่อสร้างรายได้ใหม่ในต่างประเทศ",
-      "category": "Industry",
-      "impact": 3,
-      "confidence": 0.8,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Cross-Border E-Commerce",
-        "SME Export",
-        "T-Beauty",
-        "Global Expansion"
-      ],
-      "sources": [
-        {
-          "title": "DITP บุกตลาดอิตาลีเปิดโอกาสอาหารไทย ซอสและเครื่องปรุงไทยมาแรง รับเทรนด์ชาวอิตาเลียนหันทำอาหารกินเอง - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdXBwZWhIUEt6T3l0aXNHLVdza0QxRGdic1ZzS2YxdFJCVm9fd2dveUVPU1JOLWh5eGhhNzNLTVNRZ2NZTFFPR0xIM2NDaGdaSkN0RndSY3ZLSmlIUFhyZTd5SFNHejdHcUJqNQ?oc=5",
-          "publisher": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-          "publishedAt": "Sun, 06 Dec 2026 02:53:00 GMT"
-        },
-        {
-          "title": "Thailand Brings 8 Digital Innovators to Slush 2026: From AI to Green Technology, Thai Startups Seek Global - ArcticStartup",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyONIBgwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyOA?oc=5",
-          "publisher": "ArcticStartup",
-          "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "กรมพัฒนาธุรกิจฯ จับมือ Meta อัพสกิลผู้ประกอบการไทยบุกตลาดออนไลน์ ข้ามพรมแดน ปั้นแบรนด์ไทยโกอินเตอร์ รับเทรนด์ธุรกิจดิจิทัลปี 70 - Positioningmag",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vY1hLMjF4cW1BbjJYWTI0Ml9fQVdNTHljZDREUWt3STNXcTJneUI3TTkzdlVoRmV4RE5LUUdzbVdFMW1NSEZXazFwTkZ1LWFaQkI0?oc=5",
-          "publisher": "Positioningmag",
-          "publishedAt": "Thu, 03 Dec 2026 03:06:58 GMT"
-        },
-        {
-          "title": "กระแส T-Beauty มาแรง ดันตลาดความงามไทยโต ชิงโอกาสบุกสหรัฐฯ | การเงินธนาคาร - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NWptZEV0a0F1QURrSmU5eXdPNUpRQTFobEJTRmZRSFNvTDRqVFlVR1lUTEpVc1FuZmR6bGRfX3NZYW02NGxhUl9qQUw1RzNXMmY0TFlR?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Wed, 02 Dec 2026 05:23:59 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-10-mxcsd61z",
-      "title": "Corporate Financial Services Innovate with Virtual Accounts and Local AI Trust Layers",
-      "summary": "Thai commercial banks and tech providers are launching new transaction solutions, such as virtual account management systems and domestic AI identity authentication. These offerings address corporate demand for efficient cash management and secure digital transactions.",
-      "soWhat": "Enterprise CFOs and IT directors should evaluate virtual account architectures and localized identity verification tools to reduce fraud risks and operational costs.",
-      "titleTh": "สถาบันการเงินและเทคไทยยกระดับบริการการเงินองค์กร ดันบัญชีเสมือนและระบบ Digital Trust",
-      "summaryTh": "สถาบันการเงินและผู้พัฒนาเทคโนโลยีในไทยเปิดตัวโซลูชันการเงินองค์กรยุคใหม่ ทั้งระบบบัญชีเสมือนและ AI ยืนยันตัวตน AINU เพื่อเพิ่มประสิทธิภาพการบริหารเงินสดและความปลอดภัยในการทำธุรกรรมออนไลน์",
-      "soWhatTh": "ผู้บริหารฝ่ายการเงินและไอทีขององค์กรควรพิจารณานำระบบ Virtual Account และโซลูชันยืนยันตัวตนด้วย AI มาใช้ เพื่อลดต้นทุนดำเนินงานและป้องกันภัยคุกคามทางการเงิน",
-      "category": "Technology",
-      "impact": 3,
-      "confidence": 0.75,
-      "timeHorizon": "Now",
-      "tags": [
-        "Fintech",
-        "Virtual Account",
-        "Digital Trust",
-        "Corporate Banking",
-        "Identity Verification"
-      ],
-      "sources": [
-        {
-          "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
-          "url": "https://www.blognone.com/node/152250",
-          "publisher": "Blognone",
-          "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
-        },
-        {
-          "title": "ซีไอเอ็มบี ไทย เดินหน้ายกระดับบริการบริหารเงินลูกค้าธุรกิจ เปิดตัว CIMB THAI Virtual Account - ThaiPublica",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lbmhoTW1vVFFEQl9XbHFkcUptc0MybVRoZlJGbGxUNXdvMXdKV05BMHVQX2FDcnE0LV9mUnBHbm1VVGJpWlpVeWkzSjVCNVJRXy1vRGRpbDI4eG1Gd2VqQVM1bTh0Y09BWVE?oc=5",
-          "publisher": "ThaiPublica",
-          "publishedAt": "Sun, 06 Dec 2026 02:43:02 GMT"
-        },
-        {
-          "title": "SS&C Expands Unit Registry and Transfer Agency Business in Thailand - Medianet News Hub",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVQ5WEMtcXhyMHNLSTlidFhubmt4RnlMbkZjSW5JaWZ6SllkRENGNDVCSGhna3lhOEdfUlhNSF9DRXNBWk1OSi1PLUJkVm82NUhEMU9GZmhnWG40VmZtX2otaDlfRXQ3YUp1V2kzejhmcG5waWxYTlBHMlJjR2NBZEpJZXpTb0w5RDR3V2lTM1NKcERmazV0YThndDJ6MmZRcEpzOWlCRm9ZWTE5TTlhbXI2LVc?oc=5",
-          "publisher": "Medianet News Hub",
-          "publishedAt": "Thu, 03 Dec 2026 01:05:43 GMT"
         }
       ]
     }
