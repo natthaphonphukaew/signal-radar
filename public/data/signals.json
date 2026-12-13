@@ -1,39 +1,33 @@
 {
-  "generatedAt": "2026-12-12T12:32:29.084Z",
+  "generatedAt": "2026-12-13T07:13:03.624Z",
   "stats": {
     "feedsScanned": 10,
-    "feedsFailed": 2,
+    "feedsFailed": 1,
     "articlesFetched": 70,
-    "signalsProduced": 11,
-    "durationMs": 68410,
-    "model": "gemini-3.6-flash"
+    "signalsProduced": 12,
+    "durationMs": 427714,
+    "model": "gemini-2.5-flash"
   },
   "signals": [
     {
-      "id": "sig-1-mxkead98",
-      "title": "K-Shaped Recovery Deepens as Investment Outpaces Household Consumption Growth",
-      "summary": "SCB EIC and World Bank project Thailand's economy to grow moderately around 2.4% with strong K-shaped divergence. Growth is heavily concentrated in foreign direct investment and large industrial projects while private consumption lags due to debt.",
-      "soWhat": "Corporate strategists should segment product portfolios to target resilient high-income tiers and B2B industrial demand while adjusting mass-market offerings for price sensitivity.",
-      "titleTh": "เศรษฐกิจไทยฟื้นตัวแบบ K-Shape ชัดเจน ทุนใหญ่ดันการลงทุนแต่กำลังซื้อครัวเรือนยังชะลอตัว",
-      "summaryTh": "SCB EIC และเวิลด์แบงก์คาดการณ์เศรษฐกิจไทยปี 2570 ขยายตัวราว 2.4% ในลักษณะ K-shaped อย่างชัดเจน การเติบโตได้รับแรงส่งหลักจากการลงทุนภาคเอกชนและต่างชาติ ขณะที่การบริโภคภาคครัวเรือนยังถูกกดดันจากปัญหาหนี้สิน",
-      "soWhatTh": "ทีมกลยุทธ์องค์กรควรปรับพอร์ตสินค้าโดยมุ่งเจาะกลุ่มผู้บริโภคระดับบนและตลาด B2B ที่ยังขยายตัว พร้อมปรับโมเดลสินค้าสำหรับตลาดมวลชนให้เน้นความคุ้มค่าสูงสุด",
+      "id": "sig-1-mxlibfrb",
+      "title": "K-Shaped Economic Recovery and 2027 Outlook",
+      "summary": "Major economic forecasters project Thailand's 2027 GDP growth around 2.4%, characterized by a distinct K-shaped recovery where vulnerable SMEs and consumer purchasing power lag behind investment-driven sectors. While government engines and private investments show expansion, economic disparities and structural debt remain critical monitoring points.",
+      "soWhat": "Corporate strategy teams must segment their portfolios to hedge against weak mass-market purchasing power while capitalizing on high-end growth pockets.",
+      "titleTh": "ทิศทางเศรษฐกิจไทยปี 2570 โตแบบ K-Shaped และความเปราะบางของกำลังซื้อ",
+      "summaryTh": "สถาบันการเงินคาดการณ์ GDP ไทยปี 2570 โตราว 2.4% แบบ K-shaped โดยกลุ่มกำลังซื้อล่างและ SME ยังคงเผชิญความเปราะบางสวนทางกับภาคการลงทุน ถึงแม้ภาครัฐจะพยายามขับเคลื่อนเศรษฐกิจผ่านหลายเครื่องยนต์ แต่ความเหลื่อมล้ำยังคงเป็นความเสี่ยงหลัก",
+      "soWhatTh": "ทีมกลยุทธ์ควรแบ่งกลุ่มลูกค้าและปรับพอร์ตสินค้าให้ยืดหยุ่น เพื่อรับมือกับกำลังซื้อฐานรากที่ยังไม่ฟื้นตัวเต็มที่",
       "category": "Economic",
       "impact": 4,
       "confidence": 0.9,
       "timeHorizon": "1yr+",
       "tags": [
-        "Macroeconomics",
-        "K-Shaped Growth",
-        "Thailand Economy",
-        "FDI"
+        "Economy",
+        "GDP",
+        "K-Shape",
+        "Thailand2027"
       ],
       "sources": [
-        {
-          "title": "รัฐบาลชู 3 เครื่องยนต์เศรษฐกิจ เกษตร-ส่งออก-ลงทุน ขยายตัว - Thai PBS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iaENDQzh4cGFjLWN2Y2xpb2JWdmozWmxVQTM2VXg3a2x0aktYUExNeGZ5SUlxTHZFYnBiaklqRVRDR3d2WGZFWktaUnJHS0FPRm1MUUZ6WGE?oc=5",
-          "publisher": "Thai PBS",
-          "publishedAt": "Sun, 06 Dec 2026 09:02:54 GMT"
-        },
         {
           "title": "SCB EIC คาดเศรษฐกิจไทยปี 2570 โต 2.4% ยังขยายตัวแบบ K-shaped เปิด 7 ประเด็นที่ต้องจับตา - ThaiPublica",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zWjk3dnBFYmxjM0xLRXpTZnFuaFBtOEotV1ZWX05HLVA4VlM4V0tQVEw0Y2Utb0NxVmg0N19PbVlYQjVVdjVKdUlEaGVVTlozdzdmQzlteXZrbEUteENXNVZ1SQ?oc=5",
@@ -47,54 +41,36 @@
           "publishedAt": "Wed, 09 Dec 2026 02:04:00 GMT"
         },
         {
-          "title": "“เอกนิติ” โชว์สภา เอกชนลงทุน Q3 โต 16.2% ชูแผน STI ฟื้นเศรษฐกิจไทย - ข่าวหุ้นธุรกิจออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kdUo3N2lXZGtfUVVJU1J3dGxlQTVSVlZSeTduWHM4VDh1QlZxVXh4ekhCUG9wM2JKNXplVVJScTZGcHpqTEw4YTlsVQ?oc=5",
-          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
-          "publishedAt": "Wed, 09 Dec 2026 14:18:38 GMT"
+          "title": "SCB EIC คาดเศรษฐกิจไทยปี 70 โต 2.4% เตือนโตแบบ K-Shape กำลังซื้อ–SME ยังเปราะบาง - Businesstoday",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYQktPMG8xTERPcDJ5OUduWjFWMkdvdzJrTFNkVkxpT1hheElHb2p5MnZiWnR4TzdXRGk3R3VMZWc1SkJOWFRvaFBucVRZZVJ1NHB3ZlVRaUZCdUN0T1ZtaG4yX21xWnc?oc=5",
+          "publisher": "Businesstoday",
+          "publishedAt": "Wed, 09 Dec 2026 11:08:42 GMT"
         },
         {
-          "title": "อนุทินคาดเศรษฐกิจไทยปี 2570 ดีกว่าปีนี้ อานิสงส์การลงทุน-จ้างงานเพิ่ม ยืนยันยังไม่มีมาตรการกระตุ้นใช้จ่ายเพิ่มเติม - thestandard.co",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXUFF0eDJiT3BDdko2RHBFQ053ZktlanhJd3c2MjNuV1M5OTZna3dfcFNxNG5aSFUyZEV3My13MERTYXk5ZmZOc0RmcUZfM1dHT3BSOEd5UElfY09SVEdvR05VRFU4dGV2WGE0?oc=5",
-          "publisher": "thestandard.co",
-          "publishedAt": "Sat, 05 Dec 2026 23:54:56 GMT"
-        },
-        {
-          "title": "SCB EIC สแกน 7 โจทย์ใหญ่เศรษฐกิจไทยปี 70 แนะจับตาแรงขับเคลื่อน AI-สงครามการค้ายกระดับ-หนี้ครัวเรือน : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXczI3QVhjUHp4VEdxMmlRZElKTXItbk5qSXI3OHRDeUpxb0lKbTRSRXVwLXAxVUlUblZuTlFldEkybUp0RVQ4SWhOU2duUDNB?oc=5",
-          "publisher": "สำนักข่าวอินโฟเควสท์",
-          "publishedAt": "Wed, 09 Dec 2026 03:27:14 GMT"
-        },
-        {
-          "title": "“เวิลด์แบงก์” ชู 3 ยุทธศาสตร์แก้เศรษฐกิจไทยโตแบบ K-Curve มุ่งสร้างการเติบโตทั่วถึงปี 70 - ข่าวหุ้นธุรกิจออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nSEtNVW0wZkdsNUtkZUFOd2R6THpvWTZkeUJEVGM5MURObm51M3U1cnVGaHYxam01YmVURGxoVVRIQzF3Nm9PbnhWT2t6Sm1YNjBR?oc=5",
-          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
-          "publishedAt": "Tue, 08 Dec 2026 08:38:17 GMT"
-        },
-        {
-          "title": "นายกฯยัน 4 ค่ายรถดังไม่ย้ายฐานจากไทย กางตัวเลข BOI คำขอลงทุน 9 เดือน 1.7 ล้านล้าน - salika.co",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUkRqSjh2YTB2d2laWEIzOUNJZldlS3F2VmF4OEtTbXh3cDA3Z1hMVFZJdC1RZXlyWl82WjRJUUxCbW1QSG41RkFSNU5SME5hS1AyNVZwM1pqZnlhOVE3SXJvelB5d2VNbTlJUnltZ1VMQmEyTENHNQ?oc=5",
-          "publisher": "salika.co",
-          "publishedAt": "Tue, 08 Dec 2026 07:24:05 GMT"
+          "title": "World Bank แนะ 3 ทางรอดเศรษฐกิจไทย ปี 70 แก้ปัญหา K-Shaped - thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZXFSdnZmcU4wRk00dXBvM2VzbUtJRTdQQU9ual9JQTMxd2VHcnZtOHNTWWg1aERnSTNpMExnMmJzQWJxOU5CSjI1MEJkMWdoMDhyaEJB?oc=5",
+          "publisher": "thansettakij",
+          "publishedAt": "Tue, 08 Dec 2026 08:45:00 GMT"
         }
       ]
     },
     {
-      "id": "sig-2-mxkead98",
-      "title": "Generative AI Escalates Cybersecurity Vulnerabilities and Fraud Risks Across Corporate Sectors",
-      "summary": "Cyberattacks in Thailand reached over 3,500 major incidents within ten months, accelerated by AI tools that dramatically shorten vulnerability exploitation timelines. Regulators and cybersecurity agencies are urging enterprises to treat digital threats as direct operational costs rather than IT issues.",
-      "soWhat": "Technology and financial firms must immediately integrate AI-driven automated defense platforms and elevate cybersecurity governance to board-level risk management.",
-      "titleTh": "AI เร่งความเสี่ยงภัยไซเบอร์และการหลอกลวงดิจิทัล ยกระดับเป็นต้นทุนใหม่ของธุรกิจ",
-      "summaryTh": "การโจมตีทางไซเบอร์ในไทยพุ่งสูงกว่า 3,520 เคส โดยมี AI เป็นตัวเร่งให้แฮกเกอร์พัฒนาวิธีโจมตีช่องโหว่ได้รวดเร็วขึ้นอย่างมาก หน่วยงานภาครัฐเตือนเอกชนให้เร่งยกระดับมาตรการความปลอดภัยไซเบอร์เนื่องจากกลายเป็นความเสี่ยงและต้นทุนดำเนินงานโดยตรง",
-      "soWhatTh": "องค์กรธุรกิจต้องเร่งลงทุนในระบบรักษาความปลอดภัยดิจิทัลที่ใช้ AI ในการป้องกันเชิงรุก และยกระดับการบริหารความเสี่ยงไซเบอร์เข้าสู่วาระระดับคณะกรรมการบริหาร",
+      "id": "sig-2-mxlibfrb",
+      "title": "Surge in Advanced Cyber Threats Driven by AI",
+      "summary": "Artificial intelligence is supercharging cyberattacks and fraud schemes, turning previously unviable targets into high-risk vectors for Thai enterprises. Government and regulatory bodies are urging organizations to urgently fortify their security infrastructure against sophisticated AI-enabled threats.",
+      "soWhat": "CISOs and strategy teams need to elevate cybersecurity from an IT issue to an enterprise-wide risk management priority with dedicated AI defense budgets.",
+      "titleTh": "ภัยคุกคามไซเบอร์ยุค AI ที่ทวีความรุนแรงและสร้างความเสี่ยงให้องค์กรไทย",
+      "summaryTh": "เทคโนโลยี AI กลายเป็นตัวเร่งให้แฮ็กเกอร์สามารถเจาะระบบและสร้างกลโกงที่ซับซ้อนขึ้น จนสร้างความเสียหายมหาศาลต่อระบบเศรษฐกิจ หน่วยงานภาครัฐและเอกชนจึงต้องเร่งยกระดับมาตรการป้องกันเชิงรุก",
+      "soWhatTh": "ผู้บริหารและทีมวางแผนต้องยกระดับความปลอดภัยทางไซเบอร์เป็นวาระเร่งด่วน พร้อมจัดสรรงบประมาณป้องกันความเสี่ยงจาก AI",
       "category": "Technology",
-      "impact": 5,
+      "impact": 4,
       "confidence": 0.9,
       "timeHorizon": "Now",
       "tags": [
         "Cybersecurity",
-        "AI Threats",
-        "Digital Trust",
-        "Enterprise Risk"
+        "AI",
+        "RiskManagement",
+        "Fraud"
       ],
       "sources": [
         {
@@ -104,10 +80,10 @@
           "publishedAt": "Sat, 12 Dec 2026 01:00:00 GMT"
         },
         {
-          "title": "กรุงเทพธุรกิจ. . ภัยไซเบอร์ถล่มไทย 9 เดือน เจอหนัก 3,520 เคส ผวา AI เร่งวิกฤติปี 2570 | Highlights กรุงเทพธุรกิจ INSIGHT . ประเทศไทยกำลังเผชิญภัยคุกคามทางไซเบอร์ที่รุนแรงและซับซ้อนขึ้น หลังพบเหตุการณ์ภัยไซเบอร์กว่า 3,520 เหตุการณ์ในช่วง 10 เดือนแรกของปี 2569 ขณะที่การโจมตีและการเข้าถึงข้อมูลโดยไม่ได้รับอนุญาตลุกลามไปยังองค์กรขนาดใหญ่ในหลายอุตสาหกรรม ตั้งแต่โรงพยาบาล การบิน พลังงาน ไปจนถึงตลาดทุน ท่ามกลางความกังวลว่าความก้าวหน้าของ AI จะยิ่งเพิ่มความเร็วและขนาดของการโจมตี โดยระยะเวลาเฉลี่ยในการพัฒนาวิธีโจมตีช่องโหว่ลดลงจาก 1.3 ปี เหลือเพียง 1.6 วัน ขณะที่ความเสียหายจากการหลอกลวงในไทยสูงถึง 65,860 ล้านบาทในรอบ 12 เดือน สำหรับปี 2570 ผู้เชี่ยวชาญเตือนให้จับตาความขัดแย้งทางภูมิรัฐศาสตร์ที่จะเข้ามาซ้ำเติมความเสี่ยง โดยเฉพาะการจารกรรมทางไซเบอร์และการโจมตีผ่านห่วงโซ่อุปทานของอุตสาหกรรมยุทธศาสตร์ไทย ทำให้ความมั่นคงทางไซเบอร์กลายเป็นโจทย์สำคัญต่อเสถียรภาพเศรษฐกิจและความเชื่อมั่นของนักลงทุน . Announcer | พิภู พุ่มแก้วกล้า และ ไอลดา พิศสุวรรณ . #ภัยไซเบอร์ #CyberAttack #CyberSecurity #AI #Agentic - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gVBVV95cUxOTC1zbzNtVnByMGNwTG91dVVELVVzWTVtNTBtVlo4UlVTWTBDU0Zkd2tjRVhvVlp4aWJNUzEtcmc1ekN6azQyemdnMVRCU1JSMzRncllvd3QzSTlEdmVTcVJEeXp6QzVDNHpnT2pRMTlWUzVSXzFZcjlOZWk1NUJySk95QW1LWWNGbWt5Nkx2bGtXTjRsWngzM2pTbmlnZjMzQXJqNHd4bUVSMEJ3Z1ZJY3JPTlZGU3l2SmhlZ1lIVkVPZGF1cTRvbkpOY0lqOXU3di1Rb1RnS01VWFR3SXg2T0t1dWp0dEozNm1ZU1h5S0hIVGwzOWNYcloyV1NpdXRORHd1R25yMlFfLTRVRDZtZ1Z1UHFaZ3pqbWlDY29WMFE3cmxybVk1QlZLS1I1QnZnTl8zNW53MEdUT0tmb21kWGRqSHloZngzWFEzRFJsc3hEY3Z1Z2t2N2RScmJramFyRUlqSDBwZm5TUk1ZekJxLUFVVUdhcDdhTjh0ai1xTnlNNVp5aWlLN3lKZEZYbWlKV2FpVXN1UE5ST2hTbUdIZXJJNTJjZUJ3RmF5dzEtaE1IQTZqd2hMX25Yb01XbWJudUM5MmFBR25Pa0dlbXJNSzlUckttaDZ3aE5FQklrSG9OTThMVFhiVUZTd1dqbHUtVUQtWko3RGVGYzdVa1hneE9pZjJQdTBjNnVNNUh6dW1nWTdtZjBpUnNQbjlNQ2NreWpfZElMUjlkT1JyX1FndDRMQ1dyUkI5RkVSZ19Ja19fRmZNXzRwVXdNc3A5LU5ZZVRyY1FRUGNRWjhMVTd2bUNHRlo3WV9mb1p1elQxY01iUS1wbnlQRmZsRkd3aUcxTHZ4TVA1SU9seHRTU2UxdUlWZkl1cVE2cXp5Y01waUVNaXV1NExwR3d1SzBnZ1BWampfUnFYcmtFU3JYZ1ZCNDFRMXJoeFpLWThDcUI5NC1DNEd3NVFDak1XeXpuUQ?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Thu, 10 Dec 2026 06:00:01 GMT"
+          "title": "AI and geopolitical tensions raise cybersecurity risks for Thailand in 2027 - Asia News Network",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTdmRmhSSnVjbU9waHZuMU5LNnJUXzkyOWQ2djVVczhkWDJiTFdtNVJNSjliX3FYWlU3R09pc0xYRkdMRXYwbVJKR3oxWGZuNWdVUjZxNGRpZE92SGhVMFQtX0VCcHJwaUtsT3RGWUs2YU5RMVNPMnQtTURZVE5OYXVLeENSSS1ncDFqT1hIXzBQZVljRUZYNFowRV9xMExhdlpv?oc=5",
+          "publisher": "Asia News Network",
+          "publishedAt": "Fri, 11 Dec 2026 02:39:05 GMT"
         },
         {
           "title": "ภัยไซเบอร์ยุคหลัง AI เมื่อแฮ็กเกอร์สั่ง “หยุด” ธุรกิจโลก . เทคโนโลยี AI กลายเป็นตัวเร่งให้การโจมตีทางไซเบอร์รวดเร็ว และซับซ้อนขึ้น นำไปสู่ภัยฉ้อโกง และเครือข่ายหลอกลวงที่สร้างความเสียหายต่อระบบเศรษฐกิจไทยมหาศาล . โดยเมื่อช่วงปีที่ผ่านมา ได้มีการโจรกรรมทางไซเบอร์หลายครั้งในหลากหลายธุรกิจทั่วโลก ภาครัฐเร่งยกระดับความมั่นคงปลอดภัยเพื่อปกป้องโครงสร้างพื้นฐานสำคัญ โดยเร่งอุดช่องโหว่ระบบ ตั้งศูนย์เฝ้าระวังเฉพาะด้าน และผนึกกำลังรับมือภัยคุกคามจาก AI เชิงรุก . . อ่านข่าวเพิ่มเติม: - ภัยไซเบอร์เขย่าเศรษฐกิจไทย 'AI-ภูมิรัฐศาสตร์' โจทย์ใหญ่ความมั่นคง https://www.bangkokbiznews.com/tech/ai/1264083 - ภัยไซเบอร์ยกระดับความเสี่ยงธุรกิจ เปิดโอกาสเติบโต 8 หุ้นเทคโนโลยี https://www.bangkokbiznews.com/finance/stock/1264282 . กราฟิก: วิชัย นาคสุวรรณ . #กรุงเทพธุรกิจ #InsightForOpportunities #กรุงเทพธุรกิจInfo #กรุงเทพธุรกิจTech #กรุงเทพธุรกิจAI - Facebook",
@@ -124,22 +100,22 @@
       ]
     },
     {
-      "id": "sig-3-mxkead98",
-      "title": "Widespread Employee AI Adoption Collides with Corporate Strategic Alignment Deficit",
-      "summary": "Surveys reveal that 81% of Thai office workers actively use AI tools in their daily workflows to boost productivity. However, only 18% of employees understand their organization's overarching AI strategy, highlighting a critical ROI measurement gap.",
-      "soWhat": "Enterprise leaders must rapidly bridge shadow-AI usage with formal governance frameworks and clear KPI metrics to capture real business value.",
-      "titleTh": "พนักงานไทยใช้ AI สูงถึง 81% แต่เผชิญช่องว่างด้านกลยุทธ์และการวัดผลขององค์กร",
-      "summaryTh": "ผลสำรวจระบุว่าบุคลากรในองค์กรไทยใช้ AI ในการทำงานสูงถึง 81% ช่วยประหยัดเวลาเฉลี่ยกว่า 8 ชั่วโมงต่อสัปดาห์ แต่มีพนักงานเพียง 18% เท่านั้นที่เข้าใจทิศทางกลยุทธ์ AI ขององค์กรอย่างชัดเจน และส่วนใหญ่ยังไม่สามารถวัดผล ROI ได้",
-      "soWhatTh": "ผู้บริหารต้องเร่งเปลี่ยนการใช้ AI แบบกระจัดกระจายให้เข้าสู่กรอบกลยุทธ์องค์กรที่ชัดเจน พร้อมกำหนด KPI การวัดผลตอบแทนการลงทุนอย่างเป็นรูปธรรม",
+      "id": "sig-3-mxlibfrb",
+      "title": "Massive Corporate Adoption of AI with Measurement Gaps",
+      "summary": "While over 80% of Thai employees regularly use AI to save time at work, a vast majority of local organizations still struggle to measure clear ROI or align usage with corporate strategy. Large enterprises are leading this wave, leaving SMEs trailing behind in systematic AI deployment.",
+      "soWhat": "Enterprises must transition from ad-hoc employee AI usage to centralized governance and structured training programs to capture measurable productivity gains.",
+      "titleTh": "พนักงานไทยตื่นตัวใช้ AI สูงแต่ภาคองค์กรยังขาดการวัดผลที่ชัดเจน",
+      "summaryTh": "พนักงานไทยกว่า 81% หันมาใช้ AI ในการทำงานประจำเพื่อเพิ่มความเร็ว แต่ส่วนใหญ่ยังขาดความเข้าใจในทิศทางองค์กรและวัดผลตอบแทนการลงทุนไม่ได้ ทุนใหญ่เริ่มนำร่องขณะที่ SME ยังตามหลัง",
+      "soWhatTh": "องค์กรควรเร่งวางโครงสร้างธรรมาภิบาลและตัวชี้วัดการใช้ AI ให้ชัดเจน เพื่อเปลี่ยนพฤติกรรมการใช้ของพนักงานให้เกิดมูลค่าทางธุรกิจที่วัดผลได้",
       "category": "Technology",
       "impact": 4,
-      "confidence": 0.85,
+      "confidence": 1,
       "timeHorizon": "Now",
       "tags": [
-        "AI Adoption",
-        "Workforce Productivity",
-        "Corporate Strategy",
-        "Enterprise AI"
+        "AI",
+        "Productivity",
+        "Workforce",
+        "EnterpriseTech"
       ],
       "sources": [
         {
@@ -155,140 +131,38 @@
           "publishedAt": "Thu, 10 Dec 2026 04:58:35 GMT"
         },
         {
-          "title": "‘คนไทย’ ติด Top 3 นักใช้ AI ของอาเซียน เฉลี่ย 15 ล้านโทเค็นต่อคน - ประชาชาติธุรกิจ",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XNlZzU09TTmxBdnpXTmp5ZXVKV19kMHI5Sy1xS3FNd09DcHdOaVBmbHhXbTNSWVUyc0MyYTF6NEhsT0pSZE14SDhacHc5NmNmZWlKc29Gbw?oc=5",
-          "publisher": "ประชาชาติธุรกิจ",
-          "publishedAt": "Mon, 07 Dec 2026 10:29:40 GMT"
+          "title": "BCG เปิดสถิติ พนักงานไทย 81% ใช้ AI ทำงานแล้ว ประหยัดเวลา 8.1 ชม./สัปดาห์ - Brand Buffet",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BbG50dkl3b3NLMWpMWHc1SFAtcld4dDFkTktYSm5lX1F3Tk5HLWVqWHIwejNtWW1TYWJGekluWGN6WlZxYmEzSTN6YVRuSlc1Z2h1SDdBc3RkLTRfUF9GQmNWSVNVbU1WNzljVGltMy0wcG5aX3c?oc=5",
+          "publisher": "Brand Buffet",
+          "publishedAt": "Wed, 09 Dec 2026 08:21:05 GMT"
         },
         {
           "title": "BCG ชี้คนไทยใช้ AI 81% รู้กลยุทธ์องค์กรแค่ 18% - spacebar.th",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORTRrT05CYk1ub0tlOWxuS0JGR24zdHh5Vi1FYXpycDNWejlQb0RiWFFoR0c1bFpkTDJnUXRsZlBQMk9XVmdrMjg3dXJ4ZWl5N1dUM213MW01dFMwZlpBNEZhMDh4cHFKWUk1XzhNR3ZZMkVMdG1xWXFibW92M3gtODFlaHk?oc=5",
           "publisher": "spacebar.th",
           "publishedAt": "Thu, 10 Dec 2026 08:30:00 GMT"
-        },
-        {
-          "title": "BCG เปิดสถิติ พนักงานไทย 81% ใช้ AI ทำงานแล้ว ประหยัดเวลา 8.1 ชม./สัปดาห์ - Brand Buffet",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BbG50dkl3b3NLMWpMWHc1SFAtcld4dDFkTktYSm5lX1F3Tk5HLWVqWHIwejNtWW1TYWJGekluWGN6WlZxYmEzSTN6YVRuSlc1Z2h1SDdBc3RkLTRfUF9GQmNWSVNVbU1WNzljVGltMy0wcG5aX3c?oc=5",
-          "publisher": "Brand Buffet",
-          "publishedAt": "Wed, 09 Dec 2026 08:21:05 GMT"
         }
       ]
     },
     {
-      "id": "sig-4-mxkead98",
-      "title": "Mega Investment Surge Positions Thailand as Regional Data Center and Infrastructure Hub",
-      "summary": "Heavy investment flows backed by BOI incentives and major corporate initiatives are transforming Thailand into an Asia-Pacific data center and AI hub. This ecosystem buildout is triggering demand for specialized digital talent programs and specialized power infrastructure.",
-      "soWhat": "Energy, telecom, and tech companies must aggressively expand cloud infrastructure services and workforce upskilling to capture high-value infrastructure contracts.",
-      "titleTh": "เงินลงทุนมหาศาลไหลเข้าปั้นไทยเป็นศูนย์กลาง Data Center และโครงสร้างพื้นฐาน AI",
-      "summaryTh": "แรงหนุนจากมาตรการ BOI และการลงทุนของทุนใหญ่ดันให้ไทยก้าวสู่การเป็นฮับ Data Center และ AI ในภูมิภาคเอเชียแปซิฟิก การเติบโตนี้ส่งผลให้เกิดความต้องการพลังงานสะอาดและหลักสูตรสร้างบุคลากรสายดิจิทัลเฉพาะทางอย่างเร่งด่วน",
-      "soWhatTh": "ธุรกิจพลังงาน โทรคมนาคม และเทคโนโลยี ต้องเร่งขยายศักยภาพโครงสร้างพื้นฐานและพัฒนาทักษะบุคลากรเพื่อรองรับห่วงโซ่อุปทานการลงทุนเทคโนโลยีระลอกใหม่",
-      "category": "Technology",
-      "impact": 5,
+      "id": "sig-4-mxlibfrb",
+      "title": "Maturing Thai E-Commerce and Everyday Digital Spending",
+      "summary": "Thailand's e-commerce landscape is transitioning into a quality-focused era where consumers shop more frequently for daily essentials. Financial institutions and ecosystem players are partnering to capture this steady online transaction growth amidst shifting consumer habits.",
+      "soWhat": "Retail and e-commerce players should optimize their platforms for high-frequency, smaller-basket transactions rather than relying solely on large promotional events.",
+      "titleTh": "อีคอมเมิร์ซไทยเข้าสู่ยุคคุณภาพเน้นความถี่ในการซื้อสินค้าในชีวิตประจำวัน",
+      "summaryTh": "ตลาดซื้อขายออนไลน์ของไทยเติบโตสู่อีกขั้นโดยผู้บริโภคมีความถี่ในการจับจ่ายสินค้าบ่อยขึ้น ดันยอดใช้จ่ายผ่านช่องทางดิจิทัลให้ขยายตัวอย่างต่อเนื่องท่ามกลางการแข่งขันที่เข้มข้น",
+      "soWhatTh": "ผู้ประกอบการค้าปลีกต้องปรับกลยุทธ์เน้นรักษากลุ่มลูกค้าที่ซื้อซ้ำบ่อยๆ แทนการพึ่งพาแคมเปญลดราคาใหญ่เพียงอย่างเดียว",
+      "category": "Industry",
+      "impact": 3,
       "confidence": 0.9,
       "timeHorizon": "3-6mo",
       "tags": [
-        "Data Center",
-        "Cloud Infrastructure",
-        "FDI",
-        "AI Infrastructure"
-      ],
-      "sources": [
-        {
-          "title": "บีโอไอชู “Made with Thailand” บนเวที OECD โลกเปิดศึกชิงทุนเทคโนโลยี 20 ล้านล้านบาท",
-          "url": "https://techsauce.co/news/boi-oecd-thailand-top-10-strategic-industry-investment",
-          "publisher": "Techsauce",
-          "publishedAt": "Fri, 11 Dec 2026 19:27:19 +0700"
-        },
-        {
-          "title": "โอกาสเด็กไทยสู่สายอาชีพดิจิทัล หลักสูตร Data Center แห่งแรกในเอเชียแปซิฟิก - Thai PBS",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTNndkRNQy1EQ2VkbGtONjVHcXpPQzNvckhET2RjbnRaVHA1U3FiTHFOZ3hoZl8ydGRFLXBrWUUyN0pGZG42V0kyRmZzMmVZcnMyNEZ2Ym9ZUEo0ZUtzYWVrdXkxYTlIenR0LWhqdGI2N25vbW9uenJvQTdiVUs1bw?oc=5",
-          "publisher": "Thai PBS",
-          "publishedAt": "Tue, 08 Dec 2026 10:43:22 GMT"
-        },
-        {
-          "title": "“สมิทธ์” ชูกลยุทธ์ GULF รุก Data Center-AI ปลดล็อก K-Shaped ยกระดับเศรษฐกิจไทย | ข่าวหุ้นธุรกิจ - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03UWZ1ZndZSW9VMTBTZjNUeWFRY0o2TmwwOGlhTVR4dldia0t5M0trZG9DZm52aUlXVzVhblNaQmtDc3c1NzU5UkRLakF3R2xFWlhnY1R3?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Tue, 08 Dec 2026 10:21:22 GMT"
-        },
-        {
-          "title": "เปิด 3 ปัจจัยชี้ชะตาเศรษฐกิจไทย! ลุ้น Data Center ดันเป้าลงทุนปีหน้า - bangkokbiznews",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMlhrVW9lU0Y3c3A2N19jczYyQkQzblNpV3hRN0VTckpTaWw1NzQ5bWFWaGRjdVNmWHhoRndnS20xd3FHWHJRWURma2hEZFUtSWdUaFVkTzljZVVj?oc=5",
-          "publisher": "bangkokbiznews",
-          "publishedAt": "Sat, 12 Dec 2026 00:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-5-mxkead98",
-      "title": "Tech Platforms and VCs Consolidate Ecosystems via Telemedicine Acquisitions",
-      "summary": "Major Thai digital platforms like LINE MAN Wongnai are acquiring healthcare pioneers like Health at Work to launch integrated telemedicine and drug delivery services. Venture capital funds are simultaneously pooling resources to establish Thailand as a regional health-tech innovation hub.",
-      "soWhat": "Consumer platforms should consider cross-industry M&A to secure healthcare touchpoints and tap into high-margin digital health services.",
-      "titleTh": "บิ๊กแพลตฟอร์ม-VC เร่งควบรวมกิจการเทเลเมดิซีน ดันไทยสู่ฮับนวัตกรรมสุขภาพ",
-      "summaryTh": "บิ๊กเทคอย่าง LINE MAN Wongnai เข้าซื้อกิจการ Health at Work เพื่อเปิดบริการปรึกษาแพทย์และจัดส่งยาออนไลน์เต็มรูปแบบ ขณะที่กองทุน VC เร่งเชื่อมโยงเครือข่ายโรงพยาบาลและสถาบันการแพทย์เพื่อผลักดันไทยเป็นศูนย์กลาง HealthTech",
-      "soWhatTh": "ผู้ให้บริการแพลตฟอร์มดิจิทัลควรพิจารณาขยายอีโคซิสเต็มผ่านการทำ M&A ในธุรกิจสุขภาพเพื่อสร้างความถี่ในการใช้งานและแหล่งรายได้ใหม่ที่มีอัตรากำไรสูง",
-      "category": "Business",
-      "impact": 4,
-      "confidence": 0.85,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Telemedicine",
-        "HealthTech",
-        "M&A",
-        "Platform Ecosystem"
-      ],
-      "sources": [
-        {
-          "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
-          "url": "https://www.blognone.com/node/152398",
-          "publisher": "Blognone",
-          "publishedAt": "Sat, 12 Dec 2026 09:55:50 +0000"
-        },
-        {
-          "title": "LINE MAN Wongnai เข้าซื้อกิจการ ‘Health at Work’ เตรียมเปิด LINE MAN Health ปรึกษาหมอและสั่งยาส่งถึงบ้านในแอปเดียว",
-          "url": "https://techsauce.co/news/line-man-wongnai-acquires-health-at-work-line-man-health-telemedicine",
-          "publisher": "Techsauce",
-          "publishedAt": "Fri, 11 Dec 2026 16:37:36 +0700"
-        },
-        {
-          "title": "SeaX Ventures ดันไทยสู่ศูนย์กลางนวัตกรรมสุขภาพโลก - วารสารการเงินธนาคาร",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sLUJJRlJ6aVNWQmNVSUpaUG1uVUpoaVdIZXowLTJDLWFHRGxFQkM0Y0RCbVJpR2pFLWtzcm4tVmpFRFNqM1dXd0xycmFiM3NISzY5SQ?oc=5",
-          "publisher": "วารสารการเงินธนาคาร",
-          "publishedAt": "Fri, 11 Dec 2026 19:14:36 GMT"
-        },
-        {
-          "title": "SeaX Ventures ชู ‘SEA HI Hub’ เชื่อมโรงพยาบาล-โรงเรียนแพทย์ ดึงเทคโนโลยีระดับโลกสู่ไทย - ประชาชาติธุรกิจ",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qRXl5WDkxbmNnV1JCbWFCMEtkOU5zaS1CeGpaYWIzZm1ZVHdBYldNNjVLSXZ0MTRPZ2hfWTdaVzF2RWFxUVI3aVR0S3l2WFpaSnA3T3lYUQ?oc=5",
-          "publisher": "ประชาชาติธุรกิจ",
-          "publishedAt": "Fri, 11 Dec 2026 02:20:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-6-mxkead98",
-      "title": "Thai E-Commerce Shifts to High-Frequency Quality Purchases Amid Regulatory Scrutiny",
-      "summary": "The domestic online shopping market is maturing toward everyday, high-frequency consumer spending rather than one-off discount hunting. Meanwhile, merchants face rising platform fee burdens prompting calls for government oversight and fair platform competition laws.",
-      "soWhat": "Retailers must optimize repeat-purchase loyalty mechanics while preparing for upcoming platform rules that could alter fee structures and vendor relationships.",
-      "titleTh": "อีคอมเมิร์ซไทยเข้าสู่ยุคเน้นคุณภาพและความถี่ พร้อมแรงกดดันด้านกฎระเบียบแพลตฟอร์ม",
-      "summaryTh": "ตลาดช้อปปิ้งออนไลน์ของไทยกำลังเปลี่ยนผ่านสู่การซื้อสินค้าใช้ประจำวันที่มีความถี่สูงขึ้น ขณะที่ผู้ขายต้องแบกรับภาระต้นทุนค่าธรรมเนียมแพลตฟอร์มที่สูงขึ้น ส่งผลให้ภาครัฐเร่งพิจารณากฎหมายการแข่งขันที่เป็นธรรมบนแพลตฟอร์มดิจิทัล",
-      "soWhatTh": "แบรนด์สินค้าและผู้ค้าออนไลน์ต้องปรับกลยุทธ์มุ่งสร้างความภักดีเพื่อเพิ่มการซื้อซ้ำ พร้อมตั้งรับกฎระเบียบใหม่ของรัฐที่อาจส่งผลกระทบต่อโครงสร้างค่าธรรมเนียมแพลตฟอร์ม",
-      "category": "Industry",
-      "impact": 3,
-      "confidence": 0.85,
-      "timeHorizon": "Now",
-      "tags": [
         "E-Commerce",
-        "Consumer Spending",
-        "Platform Economy",
-        "Digital Regulation"
+        "Retail",
+        "ConsumerSpending",
+        "DigitalEconomy"
       ],
       "sources": [
-        {
-          "title": "\"ดีอี\"ย้ำก.ม.เศรษฐกิจแพลตฟอร์มต้องวางกติกาแข่งขันที่เป็นธรรม - เดลินิวส์",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfVy1IZGZhTlZhTGpEOFNXbkJ2MXRURjNOUlA1WXJ5aDBUR3hVSDl0aFpFTkpCQTRVVEpYeWUtZ0xqX0pySlJSLUxjOVZzWE1EcXZj?oc=5",
-          "publisher": "เดลินิวส์",
-          "publishedAt": "Sun, 06 Dec 2026 06:19:00 GMT"
-        },
         {
           "title": "เคทีซีมองอีคอมเมิร์ซไทยเข้าสู่ยุคคุณภาพ ผู้บริโภคซื้อบ่อยขึ้น ดันใช้จ่ายออนไลน์โต - RYT9",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51TjRhQTZZek1qVVM3aGVkY3FuTjNETkZ0ZHdILVV0MV9KU3ZmTUVldkZ4aEJXd0lfejZxZjNSdkZtaEtaWWFOUE4wUQ?oc=5",
@@ -306,40 +180,145 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaMFRXUU03SkdIR2xpbmM5eHBxd1VYeDhPZEhkZ2dzV19OV1cyb3pTNXRGelR6blJMelBUTWZYQ2JnU05hdzJPSTlnZHZ2WHBFczJWWHZB?oc=5",
           "publisher": "มิติหุ้น",
           "publishedAt": "Fri, 11 Dec 2026 03:33:50 GMT"
-        },
-        {
-          "title": "‘ภาวุธ’ จี้รัฐบาล เจรจาแพลตฟอร์มใหม่ หลังแม่ค้าออนไลน์ต้นทุนอ่วม - spacebar.th",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUxEMXNNcXZDT2dHZkp5UmR3SVYxeWYxQWN1R2RnT2MyU1ZQcG5TcUhyRGU2MFBMa1ctV2NTZDQ1ZHBOYXVwY3ZJcHY2RGhtYmZtU2pQUFNXOHRnR0RDYWQwdk1tSTZDelJCVnJWT25ZZExjZ3JVakpKMEhRcUJfVkxB?oc=5",
-          "publisher": "spacebar.th",
-          "publishedAt": "Fri, 11 Dec 2026 09:33:00 GMT"
         }
       ]
     },
     {
-      "id": "sig-7-mxkead98",
-      "title": "Household Stagnation and Debt Pressure Drive Consumer Shift to BNPL and Value Retrenchment",
-      "summary": "Elevated household debt levels and slow income recovery are squeezing mass-market purchasing power, driving consumers toward Buy-Now-Pay-Later payment options. Consumer behavior projections for 2027 indicate heightened cost sensitivity, prioritizing essential wellness and high-utility spending.",
-      "soWhat": "Consumer-facing businesses must offer flexible financing structures like BNPL and reprioritize value-for-money product lines to maintain conversion rates.",
-      "titleTh": "หนี้ครัวเรือนกดดันกำลังซื้อดันยอด BNPL พุ่ง ผู้บริโภคปรับพฤติกรรมเน้นความคุ้มค่า",
-      "summaryTh": "ปัญหาหนี้สินครัวเรือนและรายได้ที่โตไม่ทันรายจ่ายส่งผลให้ผู้บริโภคชาวไทยหันไปใช้บริการ Buy Now Pay Later (BNPL) เพื่อบริหารสภาพคล่อง โดยแนวโน้มการใช้จ่ายเน้นความคุ้มค่าสูงสุด สุขภาพ และสินค้าที่จำเป็น",
-      "soWhatTh": "ธุรกิจ B2C ต้องเพิ่มตัวเลือกการชำระเงินที่ยืดหยุ่นและปรับโครงสร้างราคาสินค้าให้จับต้องได้ง่ายเพื่อรักษาอัตราการตัดสินใจซื้อของผู้บริโภค",
-      "category": "Consumer",
-      "impact": 4,
-      "confidence": 0.9,
-      "timeHorizon": "Now",
+      "id": "sig-5-mxlibfrb",
+      "title": "Mega Mixed-Use Projects Reshaping Thailand's Retail Hub",
+      "summary": "Real estate and retail giants are pouring hundreds of billions of baht into mega mixed-use developments and smart city projects over the next few years. This massive capital injection aims to transform Bangkok into a premier global lifestyle and tourism hub.",
+      "soWhat": "Real estate, hospitality, and retail strategists must prepare for shifting foot traffic patterns and intensified competition for prime physical space.",
+      "titleTh": "เมกะโปรเจกต์มิกซ์ยูสหลายแสนล้านบาทพลิกโฉมค้าปลีกและฮับท่องเที่ยวไทย",
+      "summaryTh": "กลุ่มทุนค้าปลีกและอสังหาริมทรัพย์ทุ่มงบลงทุนรวมกว่า 3 แสนล้านบาทในการพัฒนาโครงการมิกซ์ยูสขนาดใหญ่เพื่อสร้างแลนด์มาร์กระดับโลก ตอบรับพฤติกรรมผู้บริโภคและดึงดูดนักท่องเที่ยว",
+      "soWhatTh": "ผู้เล่นในธุรกิจอสังหาฯ และรีเทลต้องประเมินทำเลและเตรียมโมเดลธุรกิจใหม่เพื่อรองรับการแข่งขันในพื้นที่เชิงพาณิชย์ขนาดใหญ่",
+      "category": "Industry",
+      "impact": 5,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
       "tags": [
-        "Household Debt",
-        "BNPL",
-        "Consumer Behavior",
-        "Retail Strategy"
+        "RealEstate",
+        "Retail",
+        "MixedUse",
+        "Tourism"
       ],
       "sources": [
         {
-          "title": "แนวโน้มธุรกิจรุ่ง–ร่วง ปี 2570 - kasikornbank.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHNvS3pnMDR1czZYUmd3MFotOC14OVpBWC1rbWY5dGZDa3k4UzZpMDhTUzhNTWlRQlNpY2tneUpZLWs1TGM5OHMwV29la3pCX0d1TEhieU1CTF9YN25CRGhQdWM5cVg0dXp6c1d4YVRLeGhzZHhjM2p1Z0o2djFBMXNEU3FHUjJZNjdMeWFKdVljSWJxbkhwV3dIWUhGeDhuX2JuTjAzMllFTFdVYXZ3?oc=5",
-          "publisher": "kasikornbank.com",
-          "publishedAt": "Tue, 08 Dec 2026 02:59:20 GMT"
+          "title": "เปิด 3 ปัจจัยชี้ชะตาเศรษฐกิจไทย! ลุ้น Data Center ดันเป้าลงทุนปีหน้า - bangkokbiznews",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMlhrVW9lU0Y3c3A2N19jczYyQkQzblNpV3hRN0VTckpTaWw1NzQ5bWFWaGRjdVNmWHhoRndnS20xd3FHWHJRWURma2hEZFUtSWdUaFVkTzljZVVj?oc=5",
+          "publisher": "bangkokbiznews",
+          "publishedAt": "Sat, 12 Dec 2026 00:30:00 GMT"
         },
+        {
+          "title": "กรุงเทพธุรกิจ. . ‘เมกะมิกซ์ยูส’ ศึกครองเมือง ลงทุนสะพัด 3 แสนล้าน จุดเปลี่ยนไทยสู่ฮับท่องเที่ยว | Highlights กรุงเทพธุรกิจ INSIGHT . อุตสาหกรรมค้าปลีกไทยกำลังเข้าสู่จุดเปลี่ยนครั้งใหญ่ เมื่อการแข่งขันไม่ได้จำกัดอยู่เพียงการสร้างศูนย์การค้าเพื่อแย่งชิงกำลังซื้อ แต่กำลังยกระดับสู่การสร้างเมืองและแลนด์มาร์กระดับโลก โดยในช่วง 5 ปีข้างหน้า (2570-2574) ประเมินว่าจะมีเม็ดเงินลงทุนโครงการสำคัญสูงถึง 3 แสนล้านบาท พร้อมซัปพลายใหม่กว่า 3 ล้านตารางเมตร นำโดยกลุ่มเดอะมอลล์ที่ทุ่มกว่า 50,000 ล้านบาท พัฒนา Bangkok Mall ขนาด 1.5 ล้านตารางเมตร ขณะที่เซ็นทรัลพัฒนาวางแผนลงทุน 110,000 ล้านบาทในช่วง 5 ปี พร้อมปั้นเมืองแห่งอนาคตบนพื้นที่ 750 ไร่ ย่านรังสิต ส่วนทุนยักษ์ใหญ่ระดับโลกอย่าง Eagle Hills เตรียมลงทุนกว่า 170,000 ล้านบาท พัฒนา TEN Bangkok มิกซ์ยูสระดับลักชัวรีใจกลางกรุงเทพฯ การลงทุนระลอกใหญ่นี้ไม่เพียงสะท้อนความเชื่อมั่นต่อศักยภาพระยะยาวของประเทศไทย แต่ยังเป็นการปรับเกมรับมืออีคอมเมิร์ซและพฤติกรรมผู้บริโภคที่เปลี่ยนไป โดยสมรภูมิใหม่ของค้าปลีกไทยกำลังเปลี่ยนจากการแข่งขันขายสินค้า สู่การแข่งขันสร้างปร - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiyAdBVV95cUxQTWZzTXFNWTNwZlRKZml0Q1lEelFJNmwyVTRlWVk5bGYzSEthR2JLbWdrYV9NS3ljMG1LUkZHY182RFBNUGJ2WF91NndpR3BOLUFOeWp3MEZ6MkhjME9qaUx6S0EtQ2VVT0RFNGxaZldyOVE2NVh0bi1SUHAtWkYtak9iTFVWLUc3Ukg4endab2dBbTY2cXltbjYtSm5nbldXRmFIeTEzS3BRUm9rbTBnUTBjTkRmMkJqcHpZUGFaN1I3T01QRW5STkFZdFJvNEN1d2FfbnBTSlVLYnEtQlI1QUVKYy00V09aZ1BKR055d3NJLTFBMlhIV2NLRnRqQUIzUHg0anh3dnJrQm5QbUtnTXgtNUdCd3dfdTltRHdBT1dDbElLcG8yU092YUtaU2ZvbnBIQWo3YnY0WE1Ec0RSUUFZMjBnMU9tWWdGVjd3TzNZa3pzS1NVQ3RZN1JzeHhCTTNDUjE0eHJ6SmVUUXRpU0g4SWl6OEJqVFVNZU9Wdk5SZHEzR0ZTczNCMkRDSzRsR1hWZFlwSnFtLXU4RVNURVN0elVWeWpaUE45dlZvRnZJY3ZBeWg0cjRCb2NPVFB1cnJadWZZSlZyZWJwai13RENxMXp2Ty1XVmp3R1VHR1Qyb3BpRzB2a0UyNm4yOHA4M0lmd3BFeG9yVDdkTkVmZDNwOTY5eVRpbWltT1B6VWs4RXphcTRreXYyNUtzem1JeGFfNnJ6Wm1zWFEtN2tHYmg4LU1sS0ZudDF6QnlnWU5ZR0hvWTRHYUJlYV9WSHRENXRsSmpKSjhKZTdscGNqZWliTzQ0bVdlclRwNGJGcEpoY29iUDhfQ1A1OVJkSHhpNUxLYmxCVlVfV0tIcEY2MHFWd0F1RVNOMkZoOXBXdGRPZEJORnVkaVZIRjBHYkhOWlhralVJeDJRVTZHclAwbkVwOE44SUNTYzE1dkh5bG8yTnhIUlFwQUdOVG1fYmo0WFE2cTV6WnU1djZiczVLb2xHTTVhelA2RTRBOFNvNG9kc2xhSUktM2h1dmNubVlQWmtTZG9kYTkxbnQ0VjRaMUJjLXBvTTl3NXVNa3ZubktpWU5vejJqbk1PT2VfTEVtX2dLMEJvam9laXFhV1JNS0lpQWJMODgzSVUzZjNjbGZ6cHFpV2V0d21mdDNGM2NZRDVpemc0dW1QWmZ0RjhNTzhTb2s4aVdHU3BKclIydWUtY183TjFmN1VLS0k0S3Y0QWI0b0hXLTM5WWZvRlRpbmtBVF9FRlFNcmpoUWxYWGJjc2JXMEZrNw?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Sat, 12 Dec 2026 07:01:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-6-mxlibfrb",
+      "title": "Data Center Infrastructure Expansion and Tech Investment",
+      "summary": "Thailand is emerging as a regional hub for data center investments and advanced digital infrastructure, backed by major corporate strategies and government promotion policies. These infrastructure plays are critical to unlocking higher-value economic growth and bridging digital divides.",
+      "soWhat": "Firms in energy, telecom, and tech services should align their infrastructure capacity plans with the massive power and connectivity demands of incoming data centers.",
+      "titleTh": "การลงทุน Data Center และโครงสร้างพื้นฐานดิจิทัลขยายตัวรับเศรษฐกิจดิจิทัล",
+      "summaryTh": "ประเทศไทยดึงดูดเม็ดเงินลงทุนก้อนใหญ่ในกลุ่ม Data Center และเทคโนโลยีขั้นสูง ซึ่งได้รับการสนับสนุนจากภาครัฐและยุทธศาสตร์ของกลุ่มทุนใหญ่เพื่อยกระดับขีดความสามารถทางการแข่งขัน",
+      "soWhatTh": "บริษัทพลังงานและโทรคมนาคมควรเตรียมพร้อมด้านโครงสร้างพื้นฐานและพลังงานสะอาด เพื่อรองรับความต้องการมหาศาลจากดาต้าเซ็นเตอร์ระดับภูมิภาค",
+      "category": "Technology",
+      "impact": 4,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "DataCenter",
+        "Infrastructure",
+        "Investment",
+        "Technology"
+      ],
+      "sources": [
+        {
+          "title": "“สมิทธ์” ชูกลยุทธ์ GULF รุก Data Center-AI ปลดล็อก K-Shaped ยกระดับเศรษฐกิจไทย - ข่าวหุ้นธุรกิจออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UNThXNFRpRmM1Qm94c3dCeWowT0RwWmlfdnpOTlBPdlZNdXd2OGgwTVNNdzBVZWs4NHo3RnFKMzBqWmhfeFpBdkc3VQ?oc=5",
+          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
+          "publishedAt": "Tue, 08 Dec 2026 09:57:03 GMT"
+        },
+        {
+          "title": "เปิด 3 ปัจจัยชี้ชะตาเศรษฐกิจไทย! ลุ้น Data Center ดันเป้าลงทุนปีหน้า - bangkokbiznews",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMlhrVW9lU0Y3c3A2N19jczYyQkQzblNpV3hRN0VTckpTaWw1NzQ5bWFWaGRjdVNmWHhoRndnS20xd3FHWHJRWURma2hEZFUtSWdUaFVkTzljZVVj?oc=5",
+          "publisher": "bangkokbiznews",
+          "publishedAt": "Sat, 12 Dec 2026 00:30:00 GMT"
+        },
+        {
+          "title": "โอกาสเด็กไทยสู่สายอาชีพดิจิทัล หลักสูตร Data Center แห่งแรกในเอเชียแปซิฟิก - Thai PBS",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTNndkRNQy1EQ2VkbGtONjVHcXpPQzNvckhET2RjbnRaVHA1U3FiTHFOZ3hoZl8ydGRFLXBrWUUyN0pGZG42V0kyRmZzMmVZcnMyNEZ2Ym9ZUEo0ZUtzYWVrdXkxYTlIenR0LWhqdGI2N25vbW9uenJvQTdiVUs1bw?oc=5",
+          "publisher": "Thai PBS",
+          "publishedAt": "Tue, 08 Dec 2026 10:43:22 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-7-mxlibfrb",
+      "title": "Fintech Innovation and Cross-Border Digital Banking Evolution",
+      "summary": "Thai financial institutions are aggressively adopting blockchain and AI to modernize cross-border remittances, debt management, and digital wealth services. Major IPOs and strategic fintech acquisitions further signal a maturation of Thailand's digital finance sector.",
+      "soWhat": "Traditional banks and financial service providers must accelerate API integration and blockchain capabilities to prevent cross-border friction loss to agile competitors.",
+      "titleTh": "นวัตกรรมฟินเทคและการโอนเงินข้ามประเทศด้วยบล็อกเชนเติบโตต่อเนื่อง",
+      "summaryTh": "สถาบันการเงินไทยร่วมมือกับพันธมิตรระดับโลกนำเทคโนโลยีบล็อกเชนและปัญญาประดิษฐ์มาเพิ่มประสิทธิภาพบริการโอนเงินข้ามแดนและการบริหารจัดการหนี้ พร้อมความเคลื่อนไหวระดมทุนในตลาดทุน",
+      "soWhatTh": "ธนาคารและผู้ให้บริการทางการเงินต้องเร่งพัฒนาบริการดิจิทัลไร้รอยต่อเพื่อรักษาฐานลูกค้าธุรกิจที่ต้องการความรวดเร็วแบบเรียลไทม์",
+      "category": "Business",
+      "impact": 4,
+      "confidence": 0.9,
+      "timeHorizon": "3-6mo",
+      "tags": [
+        "Fintech",
+        "Blockchain",
+        "Banking",
+        "IPO"
+      ],
+      "sources": [
+        {
+          "title": "FINNO เคาะราคาไอพีโอ 22 บาท เปิดจอง 14-17 ธ.ค.นี้ | ข่าวหุ้นธุรกิจ - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNEpLRzU0RGU5VTE1MU9nS1N2N0lUNGRIRTZqODdvWFZYX3lrZEh6V0J5WmJzZDE1WkNkd25BZ2JtUzdCZkU4U2xrdXZVSkFJNXJOWEtR?oc=5",
+          "publisher": "LINE TODAY",
+          "publishedAt": "Sun, 13 Dec 2026 01:53:55 GMT"
+        },
+        {
+          "title": "โอนเงินข้ามประเทศไม่ต้องรอธนาคารเปิด กสิกรไทยจับมือ Ant International ใช้บล็อกเชนโอนได้ 24 ชม.",
+          "url": "https://techsauce.co/news/kbank-ant-international-blockchain-24-hour-transfer",
+          "publisher": "Techsauce",
+          "publishedAt": "Fri, 11 Dec 2026 17:29:23 +0700"
+        },
+        {
+          "title": "กรุงไทย กางยุทธศาสตร์ปี 70 ใช้ AI หนุนธุรกิจ ตั้ง ANANT ลุยบริหารหนี้เสีย - thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RLVFRQXpIbERIVG81Vk9qSGF2clFGcTFOaUhnU1ZmT2pVanpuMXltYVJ0RGcxNEJXU1dEd190TFVpRVNuMjQwdTlZTTF2ck1QSEp0Yjdn?oc=5",
+          "publisher": "thansettakij",
+          "publishedAt": "Fri, 11 Dec 2026 10:35:00 GMT"
+        },
+        {
+          "title": "‘ฟินโนมีนา’ สตาร์ตอัปไทยรายแรก จ่อขายหุ้นไอพีโอและเริ่มเทรด 23 ธ.ค. นี้ เคาะราคาขาย 22 บาท ผู้ร่วมก่อตั้งยันมุ่งทำธุรกิจระยะยาว - thestandard.co",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9icVRSMTJUaUFydGM2eDJ6RDBNNDVkd19jQVVlRDBEdm1PbXh0RmdEYUMxZU9QbExDNjQ4RUFtT3VDcGt0akNXc1FkRXJjcnlhTHhzb1djazNoaDJ6WUpRbDNCcw?oc=5",
+          "publisher": "thestandard.co",
+          "publishedAt": "Fri, 11 Dec 2026 08:54:59 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-8-mxlibfrb",
+      "title": "Consumer Caution and Health-Conscious Spending Trends",
+      "summary": "Thai consumers are adopting highly value-driven and health-focused purchasing behaviors amidst ongoing macroeconomic uncertainties. Businesses across food, beverage, and retail are recalibrating portfolios to cater to wellness demands and cautious budgeting.",
+      "soWhat": "Consumer goods companies must restructure product tiers to offer proven functional health benefits alongside strict price-to-value propositions.",
+      "titleTh": "พฤติกรรมผู้บริโภคไทยเน้นความคุ้มค่าและใส่ใจสุขภาพท่ามกลางความไม่แน่นอน",
+      "summaryTh": "ผู้บริโภคปรับเปลี่ยนพฤติกรรมการใช้จ่ายโดยเน้นความคุ้มค่าสูงสุดและให้ความสำคัญกับสุขภาพ ส่งผลให้แบรนด์สินค้าอุปโภคบริโภคต้องปรับแผนรุกตลาดผลิตภัณฑ์สุขภาพและเครื่องดื่มทางเลือก",
+      "soWhatTh": "แบรนด์สินค้าคอนซูเมอร์ต้องชูจุดขายด้านสุขภาพที่พิสูจน์ได้พร้อมทำราคาให้เข้าถึงง่าย เพื่อดึงดูดใจผู้บริโภคที่รัดเข็มขัด",
+      "category": "Consumer",
+      "impact": 3,
+      "confidence": 0.9,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "ConsumerTrends",
+        "Health",
+        "ValueSpending",
+        "Retail"
+      ],
+      "sources": [
         {
           "title": "ส่องธุรกิจรุ่ง-ร่วงปี 70 เมื่อผู้บริโภคไทยรัดเข็มขัด ปีหน้าจะยังยอมควักเงินซื้ออะไร? - อมรินทร์ทีวี ช่อง 34",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PTXBwM2psLWpnNTJhQUZEd1M5S2xIQy1DTlRjR2VlemhiWXFCaEFkTkdESjQ1ZEdhYVBZSGh4OUxBZElNTndadGd3RlpBeDE2amVOX3A3OUQwUXRnX0E?oc=5",
@@ -353,115 +332,10 @@
           "publishedAt": "Sat, 12 Dec 2026 09:50:00 GMT"
         },
         {
-          "title": "แนวโน้มธุรกิจรุ่ง–ร่วง ปี 2570 เมื่อผู้บริโภคเน้นคุ้มค่า–ห่วงสุขภาพ–พึ่ง AI - Thairath.co.th",
+          "title": "แนวโน้มธุรกิจรุ่ง–ร่วง ปี 2570 เมื่อผู้บริโภคเน้นคุ้มค่า–ห่วงสุขภาพ–พึ่ง AI - www.thairath.co.th",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LazJPbVZIYjhWc0VjbE5yeF9iODc3c1lXcHVaQUkyb1pOeWZLVk5LVm4xN1JneC04TWdVaG9yd3lUeWhyU2laVlg4aEpfVGpIVTlYT3psZ3M5RFdoNnc?oc=5",
-          "publisher": "Thairath.co.th",
+          "publisher": "www.thairath.co.th",
           "publishedAt": "Tue, 08 Dec 2026 08:20:46 GMT"
-        },
-        {
-          "title": "ผลสำรวจ SCB EIC คนไทยรายได้โตไม่ทันรายจ่าย เป็นหนี้ฟื้นยาก ชี้ BNPL ช่วยประคอง จับตาหนี้สะสมจากผ่อนหลายทาง - ThaiPublica",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3ZC15ZGVBUkcwb01fWlBiblVrRERPdDRBenlmWE15NEgtNGVlWm9rSUhqb1dSNWlYT3YtS3ZWbHlxMGMwYnBOeTlaSkY0VXJUTy1ZOFFEYmlFX2V3bmw3SFJRUFVENmFxUzlyOG1n?oc=5",
-          "publisher": "ThaiPublica",
-          "publishedAt": "Sun, 06 Dec 2026 02:30:22 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-8-mxkead98",
-      "title": "Pioneer Startup Exits Signal Maturity and Capital Restructuring in Thai Tech Sector",
-      "summary": "Finnomena's upcoming public listing marks a major milestone as one of Thailand's first homegrown fintech startups to achieve an IPO exit. This comes as early tech venture ecosystem leaders highlight a transition toward Wave 2 startup models amidst challenging IPO conditions.",
-      "soWhat": "Corporate venture capital arms should pivot focus toward revenue-proven Wave 2 startups with clear profitability paths rather than pure growth valuation bets.",
-      "titleTh": "สตาร์ทอัพรุ่นบุกเบิกแต่งตัวเข้าตลาดยื่น IPO สะท้อนการเติบโตสู่ Wave 2 ของเทคไทย",
-      "summaryTh": "การประกาศเคาะราคา IPO ของ Finnomena ถือเป็นจุดเปลี่ยนสำคัญของสตาร์ทอัพฟินเทคไทยในการเข้าสู่ตลาดทุน ขณะที่ผู้เชี่ยวชาญชี้ว่าระบบนิเวศสตาร์ทอัพไทยกำลังก้าวสู่ Wave 2 ที่เน้นโมเดลธุรกิจที่ยั่งยืนท่ามกลางสภาวะตลาดทุนที่ท้าทาย",
-      "soWhatTh": "สายงานการลงทุนองค์กร (CVC) ควรปรับกลยุทธ์จากการลงในสตาร์ทอัพเน้นการเติบโตเชิงปริมาณ ไปสู่กลุ่มสตาร์ทอัพ Wave 2 ที่มีรายได้ชัดเจนและมีเส้นทางสู่กำไรที่มั่นคง",
-      "category": "Business",
-      "impact": 3,
-      "confidence": 0.8,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Startups",
-        "Fintech",
-        "IPO",
-        "Venture Capital"
-      ],
-      "sources": [
-        {
-          "title": "จาก 108 Startups สู่ 21 Exits \"กระทิง เรืองโรจน์\" ถอดบทเรียน 15 ปี วางรากฐานสตาร์ทอัพไทย Wave 2 - Brand Buffet",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXVuUmgyVWlMR0FyZFFRN1Nra2RCZnF5eDlvc2toREV4X0doWkFuNnI4dU1yZHpoWHhHdTRaMWs1Qjd2dXNEVHR1ZG11TVQ1dDAyNWtQal9heTNvMHp2dGRxbFZJN2ZjdWNSRUFaSFhScGpJcVhWV0JPbTRMd2VLSE1ZbGtUV1E?oc=5",
-          "publisher": "Brand Buffet",
-          "publishedAt": "Fri, 11 Dec 2026 01:38:37 GMT"
-        },
-        {
-          "title": "FINNO เคาะราคาไอพีโอ 22 บาท เปิดจอง 14-17 ธ.ค.นี้ | ข่าวหุ้นธุรกิจ - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wNEpLRzU0RGU5VTE1MU9nS1N2N0lUNGRIRTZqODdvWFZYX3lrZEh6V0J5WmJzZDE1WkNkd25BZ2JtUzdCZkU4U2xrdXZVSkFJNXJOWEtR?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Fri, 11 Dec 2026 07:41:41 GMT"
-        },
-        {
-          "title": "‘ฟินโนมีนา’ สตาร์ตอัปไทยรายแรก จ่อขายหุ้นไอพีโอและเริ่มเทรด 23 ธ.ค. นี้ เคาะราคาขาย 22 บาท ผู้ร่วมก่อตั้งยันมุ่งทำธุรกิจระยะยาว - thestandard.co",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9icVRSMTJUaUFydGM2eDJ6RDBNNDVkd19jQVVlRDBEdm1PbXh0RmdEYUMxZU9QbExDNjQ4RUFtT3VDcGt0akNXc1FkRXJjcnlhTHhzb1djazNoaDJ6WUpRbDNCcw?oc=5",
-          "publisher": "thestandard.co",
-          "publishedAt": "Fri, 11 Dec 2026 08:54:59 GMT"
-        },
-        {
-          "title": "หุ้น IPO น้อย เทรดต่ำจอง ไม่ใช่แค่ไทย ญี่ปุ่น-สิงคโปร์ก็เจอ เพราะอะไร? - อมรินทร์ทีวี ช่อง 34",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tZVdEOExHXzlUakxKcUcxZlpsbWNzbV9uUmxWeEg0ZVJ1dE54X3pQN1J3NmZUUHZmMzJzWms2X0dvcUF5SHVEWlo0eHBDV1h0T0F4ZHdkMW1NcmhkdGc?oc=5",
-          "publisher": "อมรินทร์ทีวี ช่อง 34",
-          "publishedAt": "Wed, 09 Dec 2026 06:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-9-mxkead98",
-      "title": "Mega Mixed-Use Retail Developments Reshape Commercial Real Estate and Urban Retail",
-      "summary": "Leading Thai retail giants are committing over 300 billion THB to construct mega mixed-use projects through 2031, adding over 3 million square meters of premium retail space. This investment wave aims to transform physical retail into immersive experiential lifestyle hubs to counter e-commerce.",
-      "soWhat": "Retailers and experiential brands must secure strategic footprints in landmark developments to capture international tourist spending and high-density urban traffic.",
-      "titleTh": "ทุนยักษ์ทุ่ม 3 แสนล้านปักหมุดเมกะมิกซ์ยูส ยกระดับค้าปลีกไทยรับท่องเที่ยว-สู้ดิจิทัล",
-      "summaryTh": "กลุ่มค้าปลีกยักษ์ใหญ่เดินหน้าลงทุนโครงการเมกะมิกซ์ยูสรวมกว่า 3 แสนล้านบาท เพิ่มพื้นที่ค้าปลีกใหม่กว่า 3 ล้าน ตร.ม. เพื่อสร้างจุดหมายปลายทางระดับโลก มุ่งดึงดูดนักท่องเที่ยวต่างชาติและรับมือกับการเติบโตของอีคอมเมิร์ซ",
-      "soWhatTh": "แบรนด์สินค้าและธุรกิจบริการต้องเร่งวางแผนจองพื้นที่ในโครงการมิกซ์ยูสระดับแลนด์มาร์กเพื่อสร้างประสบการณ์ลูกค้ารูปแบบใหม่และเข้าถึงกำลังซื้อระดับบน",
-      "category": "Industry",
-      "impact": 4,
-      "confidence": 0.85,
-      "timeHorizon": "1yr+",
-      "tags": [
-        "Retail",
-        "Commercial Real Estate",
-        "Mixed-Use",
-        "Tourism"
-      ],
-      "sources": [
-        {
-          "title": "กรุงเทพธุรกิจ. . ‘เมกะมิกซ์ยูส’ ศึกครองเมือง ลงทุนสะพัด 3 แสนล้าน จุดเปลี่ยนไทยสู่ฮับท่องเที่ยว | Highlights กรุงเทพธุรกิจ INSIGHT . อุตสาหกรรมค้าปลีกไทยกำลังเข้าสู่จุดเปลี่ยนครั้งใหญ่ เมื่อการแข่งขันไม่ได้จำกัดอยู่เพียงการสร้างศูนย์การค้าเพื่อแย่งชิงกำลังซื้อ แต่กำลังยกระดับสู่การสร้างเมืองและแลนด์มาร์กระดับโลก โดยในช่วง 5 ปีข้างหน้า (2570-2574) ประเมินว่าจะมีเม็ดเงินลงทุนโครงการสำคัญสูงถึง 3 แสนล้านบาท พร้อมซัปพลายใหม่กว่า 3 ล้านตารางเมตร นำโดยกลุ่มเดอะมอลล์ที่ทุ่มกว่า 50,000 ล้านบาท พัฒนา Bangkok Mall ขนาด 1.5 ล้านตารางเมตร ขณะที่เซ็นทรัลพัฒนาวางแผนลงทุน 110,000 ล้านบาทในช่วง 5 ปี พร้อมปั้นเมืองแห่งอนาคตบนพื้นที่ 750 ไร่ ย่านรังสิต ส่วนทุนยักษ์ใหญ่ระดับโลกอย่าง Eagle Hills เตรียมลงทุนกว่า 170,000 ล้านบาท พัฒนา TEN Bangkok มิกซ์ยูสระดับลักชัวรีใจกลางกรุงเทพฯ การลงทุนระลอกใหญ่นี้ไม่เพียงสะท้อนความเชื่อมั่นต่อศักยภาพระยะยาวของประเทศไทย แต่ยังเป็นการปรับเกมรับมืออีคอมเมิร์ซและพฤติกรรมผู้บริโภคที่เปลี่ยนไป โดยสมรภูมิใหม่ของค้าปลีกไทยกำลังเปลี่ยนจากการแข่งขันขายสินค้า สู่การแข่งขันสร้างปร - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiyAdBVV95cUxQTWZzTXFNWTNwZlRKZml0Q1lEelFJNmwyVTRlWVk5bGYzSEthR2JLbWdrYV9NS3ljMG1LUkZHY182RFBNUGJ2WF91NndpR3BOLUFOeWp3MEZ6MkhjME9qaUx6S0EtQ2VVT0RFNGxaZldyOVE2NVh0bi1SUHAtWkYtak9iTFVWLUc3Ukg4endab2dBbTY2cXltbjYtSm5nbldXRmFIeTEzS3BRUm9rbTBnUTBjTkRmMkJqcHpZUGFaN1I3T01QRW5STkFZdFJvNEN1d2FfbnBTSlVLYnEtQlI1QUVKYy00V09aZ1BKR055d3NJLTFBMlhIV2NLRnRqQUIzUHg0anh3dnJrQm5QbUtnTXgtNUdCd3dfdTltRHdBT1dDbElLcG8yU092YUtaU2ZvbnBIQWo3YnY0WE1Ec0RSUUFZMjBnMU9tWWdGVjd3TzNZa3pzS1NVQ3RZN1JzeHhCTTNDUjE0eHJ6SmVUUXRpU0g4SWl6OEJqVFVNZU9Wdk5SZHEzR0ZTczNCMkRDSzRsR1hWZFlwSnFtLXU4RVNURVN0elVWeWpaUE45dlZvRnZJY3ZBeWg0cjRCb2NPVFB1cnJadWZZSlZyZWJwai13RENxMXp2Ty1XVmp3R1VHR1Qyb3BpRzB2a0UyNm4yOHA4M0lmd3BFeG9yVDdkTkVmZDNwOTY5eVRpbWltT1B6VWs4RXphcTRreXYyNUtzem1JeGFfNnJ6Wm1zWFEtN2tHYmg4LU1sS0ZudDF6QnlnWU5ZR0hvWTRHYUJlYV9WSHRENXRsSmpKSjhKZTdscGNqZWliTzQ0bVdlclRwNGJGcEpoY29iUDhfQ1A1OVJkSHhpNUxLYmxCVlVfV0tIcEY2MHFWd0F1RVNOMkZoOXBXdGRPZEJORnVkaVZIRjBHYkhOWlhralVJeDJRVTZHclAwbkVwOE44SUNTYzE1dkh5bG8yTnhIUlFwQUdOVG1fYmo0WFE2cTV6WnU1djZiczVLb2xHTTVhelA2RTRBOFNvNG9kc2xhSUktM2h1dmNubVlQWmtTZG9kYTkxbnQ0VjRaMUJjLXBvTTl3NXVNa3ZubktpWU5vejJqbk1PT2VfTEVtX2dLMEJvam9laXFhV1JNS0lpQWJMODgzSVUzZjNjbGZ6cHFpV2V0d21mdDNGM2NZRDVpemc0dW1QWmZ0RjhNTzhTb2s4aVdHU3BKclIydWUtY183TjFmN1VLS0k0S3Y0QWI0b0hXLTM5WWZvRlRpbmtBVF9FRlFNcmpoUWxYWGJjc2JXMEZrNw?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Sat, 12 Dec 2026 07:01:05 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-10-mxkead98",
-      "title": "Major Beverage FMCG Pivots Toward Health-Centric and Solo Economy Demographics",
-      "summary": "Beverage conglomerate ThaiBev announced a 7.5 billion THB budget targeting non-alcoholic and wellness beverage lines as young demographic drinking habits shift. Concurrently, government agencies are urging SMEs to target the growing single-occupancy \"Solo Economy\" across dining and lifestyle services.",
-      "soWhat": "FMCG and hospitality operators must reformulate product portfolios around zero-sugar, wellness, and single-serve packaging formats to capture new lifestyle demands.",
-      "titleTh": "ยักษ์เครื่องดื่มทุ่มงบหมื่นล้านรุกตลาดไร้แอลกอฮอล์ ตอบรับกระแสสุขภาพและ Solo Economy",
-      "summaryTh": "ไทยเบฟกางแผนลงทุน 7,500 ล้านบาทลุยพอร์ตเครื่องดื่มไม่มีแอลกอฮอล์เพื่อรับมือพฤติกรรมคนรุ่นใหม่ที่ดื่มแอลกอฮอล์น้อยลง ขณะที่ภาครัฐชี้ช่อง SME เจาะตลาด Solo Economy หรือกลุ่มคนโสดที่กำลังเติบโต",
-      "soWhatTh": "ผู้ผลิต FMCG และธุรกิจร้านอาหารต้องเร่งพัฒนาสินค้ารูปแบบบริโภคคนเดียว สินค้าเพื่อสุขภาพ และเครื่องดื่มทางเลือกเพื่อตอบโจทย์พฤติกรรมประชากรยุคใหม่",
-      "category": "Consumer",
-      "impact": 3,
-      "confidence": 0.8,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "FMCG",
-        "Solo Economy",
-        "Wellness",
-        "Beverage"
-      ],
-      "sources": [
-        {
-          "title": "“ดีพร้อม” ชู Solo Economy เปิดโอกาส SME ไทย เจาะ 3 ตลาดเด่น อาหาร-ท่องเที่ยว-สัตว์เลี้ยง | ข่าวหุ้นธุรกิจ - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PM1R2UmF6aXpPN3dINHZfNkxjNXFXc1RTdW53WjJsYVNKc1VGZzFTdldiX2N4bVI2UUo2SXZRa3l1OHppVFhKTHFDU3laMDJCNFlhLTdB?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Fri, 11 Dec 2026 09:01:45 GMT"
         },
         {
           "title": "UPDATE: ไทยเบฟไม่หวั่นคนรุ่นใหม่ดื่มน้อยลง กางแผนปีงบ 70 ทุ่ม 7,500 ล้าน บุกเครื่องดื่มไร้ ท่ามกลางมรสุมเศรษฐกิจโลก ความตึงเครียดทางภูมิรัฐศาสตร์ และนโยบายการค้าที่ผันผวนตลอดปี 2569 ฐาปน สิริวัฒนภักดี ประธานเจ้าหน้าที่บริหาร บริษัท ไทยเบฟเวอเรจ จำกัด (มหาชน) สะท้อนถึงภาพรวมการดำเนินธุรกิจในงานแถลงข่าวใหญ่ประจำปีว่า แม้ปัจจัยภายนอกจะเต็มไปด้วยความท้าทาย แต่บริษัทฯ ยังคงรับมือและประคองตัวในตลาดต่างๆ ได้อย่างแข็งแกร่ง สะท้อนจากผลประกอบการประจำปีงบประมาณ 2569 (สิ้นสุด ณ วันที่ 30 กันยายน 2569) กลุ่มไทยเบฟมีรายได้จากการขายรวม 3.31 ล้านบาท ถือว่าทรงตัวเมื่อเทียบกับปีก่อน โดยแบ่งสัดส่วนรายได้หลักมาจากประเทศไทยกว่า 2 แสนล้านบาท ขณะที่กำไรสุทธิยังเติบโตเพิ่มขึ้น 1.5% แตะระดับ 3.16 หมื่นล้านบาท การเติบโตทั้งหมดมาจากความแข็งแกร่งของพอร์ตโฟลิโอธุรกิจที่หลากหลาย ครอบคลุมทั้งเครื่องดื่มแอลกอฮอล์ ตามด้วยเครื่องดื่มไม่มีแอลกอฮอล์ และธุรกิจร้านอาหาร ประกอบกับเครือข่ายกระจายสินค้าที่ครอบคลุมและสถานะทางการเงินที่มั่นคง 🔸 ทุ่มงบ 7,500 ล้าน เร่งเครื่องธุรกิจไม่มีแอลกอฮอล์ สำหรับทิศทางการขับเคลื่อนธุ - Facebook",
@@ -472,29 +346,140 @@
       ]
     },
     {
-      "id": "sig-11-mxkead98",
-      "title": "Commercial Banks Institutionalize Blockchain Infrastructure for 24/7 Cross-Border Payments",
-      "summary": "Kasikornbank has partnered with Ant International to deploy blockchain-based settlement technology for continuous 24/7 cross-border US dollar transactions. This marks a shift from experimental Web3 pilots toward core enterprise financial operations.",
-      "soWhat": "Regional trading companies and cross-border e-commerce platforms should adopt blockchain-clearing rails to eliminate bank-holiday transfer delays and optimize treasury liquidity.",
-      "titleTh": "แบงก์ไทยลุยใช้บล็อกเชนชำระเงินข้ามประเทศ 24 ชั่วโมง เสริมประสิทธิภาพการค้าโลก",
-      "summaryTh": "ธนาคารกสิกรไทยจับมือ Ant International นำเทคโนโลยีบล็อกเชนมาใช้ในการโอนเงินและชำระเงินข้ามประเทศได้ตลอด 24 ชั่วโมงโดยไม่ต้องรอเวลาทำการของธนาคาร ซึ่งเป็นการนำ Web3 มาใช้ในระบบการเงินกระแสหลักอย่างเป็นรูปธรรม",
-      "soWhatTh": "ธุรกิจนำเข้า-ส่งออกและอีคอมเมิร์ซข้ามพรมแดนควรปรับมาใช้ระบบการชำระเงินผ่านบล็อกเชนเพื่อลดต้นทุนธุรกรรมและเพิ่มความคล่องตัวในการบริหารสภาพคล่องเงินทุนหมุนเวียน",
+      "id": "sig-9-mxlibfrc",
+      "title": "Expansion of Super App Ecosystems into Telehealth Services",
+      "summary": "Major Thai tech platforms are aggressively expanding beyond their core delivery and super-app verticals into adjacent digital health and telemedicine services through strategic acquisitions. This trend reflects consolidation and diversification into high-margin recurring digital services.",
+      "soWhat": "Healthcare providers and local tech startups must form strategic alliances to compete with well-funded super apps integrating medical services into daily consumer habits.",
+      "titleTh": "ซูเปอร์แอปไทยรุกขยายบริการสู่สุขภาพดิจิทัลและ Telemedicine ผ่านการควบรวมกิจการ",
+      "summaryTh": "แพลตฟอร์มเทคโนโลยีชั้นนำของไทยเร่งเข้าซื้อกิจการผู้ให้บริการการแพทย์ทางไกลเพื่อผนวกรวมบริการปรึกษาแพทย์และสั่งยาเข้าไว้ในแอปเดียว ยกระดับการแข่งขันในตลาดสุขภาพดิจิทัล",
+      "soWhatTh": "โรงพยาบาลและผู้ให้บริการสุขภาพต้องเร่งพัฒนาช่องทางดิจิทัลของตนเองหรือหาพาร์ทเนอร์แพลตฟอร์มเพื่อไม่ให้สูญเสียส่วนแบ่งลูกค้ากลุ่มดิจิทัล",
       "category": "Business",
       "impact": 4,
-      "confidence": 0.8,
-      "timeHorizon": "Now",
+      "confidence": 0.9,
+      "timeHorizon": "3-6mo",
       "tags": [
-        "Fintech",
-        "Blockchain",
-        "Cross-Border Payments",
-        "Banking"
+        "SuperApp",
+        "Telehealth",
+        "M&A",
+        "DigitalHealth"
       ],
       "sources": [
         {
-          "title": "โอนเงินข้ามประเทศไม่ต้องรอธนาคารเปิด กสิกรไทยจับมือ Ant International ใช้บล็อกเชนโอนได้ 24 ชม.",
-          "url": "https://techsauce.co/news/kbank-ant-international-blockchain-24-hour-transfer",
+          "title": "LINE MAN Wongnai เข้าซื้อกิจการ ‘Health at Work’ เตรียมเปิด LINE MAN Health ปรึกษาหมอและสั่งยาส่งถึงบ้านในแอปเดียว",
+          "url": "https://techsauce.co/news/line-man-wongnai-acquires-health-at-work-line-man-health-telemedicine",
           "publisher": "Techsauce",
-          "publishedAt": "Fri, 11 Dec 2026 17:29:23 +0700"
+          "publishedAt": "Fri, 11 Dec 2026 16:37:36 +0700"
+        },
+        {
+          "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
+          "url": "https://www.blognone.com/node/152398",
+          "publisher": "Blognone",
+          "publishedAt": "Sat, 12 Dec 2026 09:55:50 +0000"
+        }
+      ]
+    },
+    {
+      "id": "sig-10-mxlibfrc",
+      "title": "Global Competition for Technology Capital and 'Made with Thailand' Positioning",
+      "summary": "Thailand is actively positioning itself on international stages like the OECD to attract a share of the massive global tech investment pool. Government agencies and stock exchanges are forging closer links to connect promoted tech ventures with capital markets.",
+      "soWhat": "Venture builders and tech startups should leverage government BOI incentives and capital market linkage programs to scale globally and attract foreign direct investment.",
+      "titleTh": "ไทยเร่งชูจุดยืนดึงดูดทุนเทคโนโลยีระดับโลกผ่านนโยบายส่งเสริมการลงทุน",
+      "summaryTh": "ภาครัฐและตลาดทุนไทยร่วมมือผลักดันยุทธศาสตร์ดึงดูดการลงทุนอุตสาหกรรมเทคโนโลยีบนเวทีโลก พร้อมเชื่อมโยงธุรกิจนวัตกรรมเข้าสู่แหล่งทุนเพื่อเพิ่มขีดความสามารถการแข่งขันระยะยาว",
+      "soWhatTh": "สตาร์ทอัพและบริษัทเทคโนโลยีควรใช้ประโยชน์จากสิทธิประโยชน์ BOI และช่องทางตลาดทุนในการระดมทุนขยายกิจการ",
+      "category": "Business",
+      "impact": 3,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "BOI",
+        "Investment",
+        "Startups",
+        "CapitalMarkets"
+      ],
+      "sources": [
+        {
+          "title": "บีโอไอชู “Made with Thailand” บนเวที OECD โลกเปิดศึกชิงทุนเทคโนโลยี 20 ล้านล้านบาท",
+          "url": "https://techsauce.co/news/boi-oecd-thailand-top-10-strategic-industry-investment",
+          "publisher": "Techsauce",
+          "publishedAt": "Fri, 11 Dec 2026 19:27:19 +0700"
+        },
+        {
+          "title": "SET ผนึก BOI และ KPMG เชื่อมธุรกิจที่ได้รับการส่งเสริมการลงทุนสู่ตลาดทุน - มิติหุ้น",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZWlVMQ2RfR3JpZjZBVGh6QkR2UHptbXNZa3BISU40ZG5YLTFIMUNTUmxFblV6UEFMNDJiSDlYMHZ2amtQQTNNR2I0OEhWZ2IxWXlUVzBB?oc=5",
+          "publisher": "มิติหุ้น",
+          "publishedAt": "Tue, 08 Dec 2026 07:10:52 GMT"
+        },
+        {
+          "title": "Thailand Brings 8 Digital Innovators to Slush 2026: From AI to Green Technology, Thai Startups Seek Global - ArcticStartup",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyONIBgwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyOA?oc=5",
+          "publisher": "ArcticStartup",
+          "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Thailand doubles its presence at Expand North Star 2026, showcasing innovation and global business potential - Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMTc5QWlWVC1XeDdacnJxV2JyY0xmWVczc2gwS3RrQzVMSW1oaXdfTExFeUtsUU5NenVoWnp0Y2E5b3YyRWFIQno1aTJ4VTF1SGllaFFwbVAtd0pNSWpjZ3NqSVFwOUVleXNWV3B5cTBWTmEzaHJsM1RsbklOcFltcE93WVE5OFdTOG9fTDFBWDJFLUt5enV0UjJvQVVHUE83ZU5vSkdwQ0ZCRXRITEdtY3E5WVhNMGJYZkJBRFJYdXZVeHdsQVF0ek1VZUdiMjQ1MjcyZXpyZXdLVzFaMlhUeHJFc3NLVllOS0Q3alZZeWZxUUJhM0Zz0gGKAkFVX3lxTE94a1l1cFg3a3NwdWpPS01wNlMwVWlwVWJ5VFpCVndDYndWNU9BTEpYcllHcVphWTh2Ymhpdmk5R2ZCLUI1U2dkZ0x1ZWNtdjVwcG5DXzZkUjNOT3NTWENEdE55N0VtLXV3cHg4QXhYLUx4a1Iyc1VQNk9RVHJCdi01cXR2eDRwUzJrXzBoSW9FODBTZThKbWYwaGhFbzhmR2lka2RFMWs4cnh2c2pkWElrblJuM2JQeGxwWmtPcXJITkZza2ExTGdTN2s4LXZQenJtd2MtSDhyQkY1UExGbElJQnFmcVB3N2hsd3VGYnFuYjNHRnVmaVNWRU0xTkVhLTlXQ3BJLVdJNDl3?oc=5",
+          "publisher": "Gulf News",
+          "publishedAt": "Tue, 08 Dec 2026 09:07:16 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-11-mxlibfrc",
+      "title": "Rising Enterprise Computing Costs and Hardware Constraints",
+      "summary": "Global hardware and PC markets are experiencing rising component costs and tight supply chains heading into 2027, driven heavily by AI integration and hardware refresh cycles. Enterprises face higher capital expenditure when upgrading workplace technology infrastructure.",
+      "soWhat": "IT strategy teams should factor rising hardware replacement costs and AI PC premiums into their multi-year capital budget forecasts.",
+      "titleTh": "ต้นทุนฮาร์ดแวร์และอุปกรณ์คอมพิวเตอร์องค์กรพุ่งสูงขึ้นรับยุค AI PC",
+      "summaryTh": "ตลาดฮาร์ดแวร์ไอทีเผชิญภาวะต้นทุนพุ่งและซัพพลายตึงตัวต่อเนื่องจากกระแสความต้องการ AI PC และอุปกรณ์ประมวลผลขั้นสูง ส่งผลให้ราคาอุปกรณ์ไอทีมีแนวโน้มขยับตัวสูงขึ้น",
+      "soWhatTh": "ฝ่ายไอทีองค์กรต้องวางแผนงบประมาณล่วงหน้าสำหรับการอัปเกรดอุปกรณ์คอมพิวเตอร์และประเมินความคุ้มค่าของการลงทุนด้านฮาร์ดแวร์ AI",
+      "category": "Business",
+      "impact": 3,
+      "confidence": 0.8,
+      "timeHorizon": "3-6mo",
+      "tags": [
+        "Hardware",
+        "AIPC",
+        "ITBudget",
+        "SupplyChain"
+      ],
+      "sources": [
+        {
+          "title": "Seagate ระบุยอดผลิตของปี 2027 ถูกจองหมดแล้ว เตรียมขึ้นราคา",
+          "url": "https://www.blognone.com/node/152401",
+          "publisher": "Blognone",
+          "publishedAt": "Sun, 13 Dec 2026 04:02:41 +0000"
+        },
+        {
+          "title": "ปีแห่งต้นทุนคอมพิวเตอร์พุ่ง แบรนด์ควรลดสเปกหรือขึ้นราคา ส่องแผนตั้งรับของ Lenovo ประเทศไทย เมื่อ AI + PC เป็นปัจจัยที่ 6 ที่เลี่ยงไม่ได้",
+          "url": "https://techsauce.co/tech-and-biz/lenovo-thailand-pc-market-2026-outlook-2027-ai-pc",
+          "publisher": "Techsauce",
+          "publishedAt": "Thu, 10 Dec 2026 11:11:22 +0700"
+        }
+      ]
+    },
+    {
+      "id": "sig-12-mxlibfrc",
+      "title": "Labor Market Dissatisfaction and Talent Retention Risks",
+      "summary": "Global workplace trends indicate a high volume of disengaged employees who are mentally prepared to transition roles, signaling a turbulent labor market for 2027. Skilled professionals in tech and digital sectors continue to seek better career alignment and compensation.",
+      "soWhat": "HR strategy teams must overhaul retention mechanisms, internal mobility, and employee experience programs to mitigate key talent flight risks.",
+      "titleTh": "ความตึงตัวในตลาดแรงงานและความเสี่ยงในการรักษาบุคลากรที่มีความสามารถ",
+      "summaryTh": "รายงานตลาดแรงงานชี้ว่าพนักงานจำนวนมากมีความพร้อมที่จะโยกย้ายงานหากพบโอกาสที่ดีกว่า สะท้อนถึงความท้าทายขององค์กรในการบริหารความผูกพันของพนักงานท่ามกลางการเปลี่ยนแปลง",
+      "soWhatTh": "ผู้บริหารฝ่ายทรัพยากรบุคคลต้องเร่งปรับปรุงโครงสร้างค่าตอบแทนและวัฒนธรรมองค์กรเพื่อป้องกันสมองไหลและรักษาบุคลากรสายเทคโนโลยี",
+      "category": "Business",
+      "impact": 3,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "LaborMarket",
+        "TalentRetention",
+        "HR",
+        "Workforce"
+      ],
+      "sources": [
+        {
+          "title": "ตลาดแรงงาน 2027 = ปีอัดอั้นคนพร้อมออก สรุปรายงาน Indeed ร่วมกับ Glassdoor",
+          "url": "https://techsauce.co/saucy-thoughts/2027-pent-up-quits-workplace-trend",
+          "publisher": "Techsauce",
+          "publishedAt": "Thu, 10 Dec 2026 15:22:24 +0700"
         }
       ]
     }
