@@ -1,46 +1,34 @@
 {
-  "generatedAt": "2026-12-16T20:29:45.856Z",
+  "generatedAt": "2026-12-17T03:39:08.834Z",
   "stats": {
     "feedsScanned": 10,
-    "feedsFailed": 0,
+    "feedsFailed": 1,
     "articlesFetched": 70,
-    "signalsProduced": 10,
-    "durationMs": 173469,
+    "signalsProduced": 8,
+    "durationMs": 243059,
     "model": "gemini-3.6-flash"
   },
   "signals": [
     {
-      "id": "sig-1-mxql3k73",
-      "title": "Thailand Pushes Aggressive Investment Targets Amid K-Shaped Economic Paradox",
-      "summary": "Thai authorities are targeting an investment boost to 30% of GDP and pushing quick-win industrial programs to revive economic momentum. However, high tech import reliance and structural bottlenecks create a K-shaped recovery where export gains fail to trickle down to domestic businesses.",
-      "soWhat": "Corporate strategists should align capital allocation with government-subsidized growth sectors while hedging against weak domestic private consumption.",
-      "titleTh": "รัฐดันเป้าลงทุนทะลุ 30% ของ GDP ท่ามกลางภาวะเศรษฐกิจ K-Shaped",
-      "summaryTh": "ภาครัฐและภาคเอกชนไทยเร่งผลักดันมาตรการ Quick Win เพื่อดันการลงทุนให้แตะ 30% ของ GDP และฟื้นฟูเศรษฐกิจปี 2570 อย่างไรก็ตาม การพึ่งพาการนำเข้าเทคโนโลยีสูงและการพึ่งพาปัจจัยภายนอก ส่งผลให้เกิดภาวะเศรษฐกิจโตไม่ทั่วถึง หรือ K-Shaped ที่เงินจากการส่งออกไม่ตกถึงธุรกิจในประเทศเท่าที่ควร",
-      "soWhatTh": "ทีมกลยุทธ์องค์กรควรปรับพอร์ตการลงทุนไปสู่กลุ่มอุตสาหกรรมเป้าหมายที่ได้รับแรงสนับสนุนจากมาตรการรัฐ พร้อมกระจายความเสี่ยงจากกำลังซื้อในประเทศที่ยังชะลอตัว",
+      "id": "sig-1-mxr0fr1d",
+      "title": "Thailand Navigates K-Shaped Recovery with Reinvent Thailand Plan",
+      "summary": "Thailand's economy faces severe structural imbalances as high-tech exports surge while local businesses and households suffer from sluggish real income growth. The government is pushing the Reinvent Thailand initiative targeting a 30% investment-to-GDP ratio to lift growth above 3%.",
+      "soWhat": "Corporate strategy teams must reallocate growth targets toward affluent segments and government-backed sectors while hedging against weak domestic mass-market purchasing power.",
+      "titleTh": "เศรษฐกิจไทยเผชิญภาวะ K-Shaped รัฐดันแผน Reinvent Thailand ฟื้นฟูโครงสร้างเศรษฐกิจ",
+      "summaryTh": "เศรษฐกิจไทยกำลังประสบปัญหาความเหลื่อมล้ำทางโครงสร้างอย่างหนัก แม้การส่งออกสินค้าเทคโนโลยีจะเติบโตสูง แต่ภาคธุรกิจท้องถิ่นและครัวเรือนยังคงเผชิญภาวะกำลังซื้อชะลอตัว ภาครัฐจึงเร่งผลักดันแนวคิด Reinvent Thailand ตั้งเป้าดันสัดส่วนการลงทุนแตะ 30% ของ GDP เพื่อผลักดันการเติบโตให้เกิน 3%",
+      "soWhatTh": "ทีมกลยุทธ์องค์กรควรมุ่งเน้นขยายฐานลูกค้าระดับบนและกลุ่มอุตสาหกรรมเป้าหมายที่ได้รับการสนับสนุนจากรัฐ พร้อมปรับลดความเสี่ยงจากตลาดมวลชน (Mass Market) ที่ยังคงซบเซา",
       "category": "Economic",
-      "impact": 4,
+      "impact": 5,
       "confidence": 0.95,
-      "timeHorizon": "1yr+",
+      "timeHorizon": "3-6mo",
       "tags": [
         "Macroeconomy",
-        "GDP Growth",
         "K-Shaped Recovery",
-        "Industrial Policy",
-        "Investment"
+        "Reinvent Thailand",
+        "Government Policy",
+        "GDP"
       ],
       "sources": [
-        {
-          "title": "หอการค้าไทยจี้รัฐดัน Quick Win 7 อุตสาหกรรม เร่งเครื่องเศรษฐกิจไทยปี70 - Thai PBS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aXdFVkVTSU1Ia1BMenV6SVZ1Z2NNcFdnbzNuUHZUZmtDTFJtNkRHNnRIMmhNRld2dXJ4eDRyUFFWbzJPa3BfRW1xZ1l1eHRqYmdFTm4wQnc?oc=5",
-          "publisher": "Thai PBS",
-          "publishedAt": "Fri, 11 Dec 2026 06:36:57 GMT"
-        },
-        {
-          "title": "จับตา 7 ประเด็นกำหนดอนาคตเศรษฐกิจไทย ปี 2570 \"ลงทุน-ส่งออกโต\" แต่เงินจะตกถึงธุรกิจไทยแค่ไหน? - Thairath.co.th",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5STFlhZW04Qnh1UDVQSXl5WV9BOS1oelBjU2xITkxrNXdHbWJqdVJSWE5YbDkxVEV0dHAxaGhsdlBPTkxSZjAwX0lCbWpoWV9lLTRJcEF6aG5FTWR4WnpQUkpQRG1tU3Q3ZElrNUM5Zm1IUk0?oc=5",
-          "publisher": "Thairath.co.th",
-          "publishedAt": "Tue, 15 Dec 2026 03:45:33 GMT"
-        },
         {
           "title": "THE STANDARD WEALTH. . เศรษฐกิจไทย 'เครื่องบินเอียง' บินต่ำ! ‘ผยง’ แนะทางรอดสู่ Second Take-off | Morning Wealth 15 ธ.ค. 69 . ทำไม ‘ผยง ศรีวณิช’ เปรียบเศรษฐกิจไทยเหมือน ‘เครื่องบินเอียง’ ทั้งบินต่ำและไร้สมดุล พร้อมเปิดวิธี Second Take Off ดัน GDP โตเกิน 3% รายละเอียดเป็นอย่างไร . \"Navigate the Turning Tide: ฝ่าคลื่น ท่ามกลางกระแสที่กำลังเปลี่ยนทิศ\" เจาะธีมเศรษฐกิจโลกและไทยในปี 2027 พูดคุยกับ ดร.ปิยศักดิ์ มานะสันต์ Head of Economic Research ทีมวิจัยเศรษฐกิจและฝ่ายกลยุทธ์การลงทุน บล. อินโนเวสท์ เอกซ์ (InnovestX) . #เศรษฐกิจไทย #ผยงศรีวณิช #SecondTakeOff #เศรษฐกิจโลก #NavigatetheTurningTide #การลงทุน #TheStandardWealth - Facebook",
           "url": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPWXN0eU1DYVRhcnRIbGRudjJCcUVPUUNzdkczUEpSQ0dSUTZ5bVJyaW9aSU1LVnl5dXRQd3RTX3E3eHFMbW4za0lucy1SanEzRC1VcUU3b3RGM2Rvb0xicnlYSlRua01RdXhqeGd5cFNBdU9BR1ZGZlFoaE1xclhuOXlhY01qUGU5U2ZSbXhuVUxySXdNQkd0OTlPOENaVDBmaUN5Wm1OYjRUdmltNmZHSHQ4Nng1dFhFMU94QTZWTXcyM29XeVZBR2RiUHA5eGxYUkkyNldCVzlpOTM0U1h1em16RFhpZjhXUVhfNGFQSkdxUVJzZWVpeGV0ODNscHhZSTVZUlQtUWlTMVg2V3FoOVRsakNiM09SaXBUTzF4d0Y4NEg4dHlLZFdTTWZlZWRWV0VTOE9fMUVtbHNRZHZmQW5GOWRSaGtmVklaakE1Q0czVU5pNWJCRFZ1cUJUYUpkQlRGbFF2QTdZWElsOEZHR2IyLTRXeHdDOUIzSzdkSFQ0VUlVajFPX01vUm9ZcGJJOVZ0Q1J0SkVqOUNHQjZNWUNiWkJNTHNlaEY2Nmx5WnVEdnlid1dXd3hzRFpWTFNrZmtJSThhX2Q3bjI2Mm1aVTFqbmY0ZnI1QmhjaDRlMzQwU3ZMWTB6NldWOV9EOHRpZk95bm1nRlV5S0pqZ2RsZk95NFBGdjVMOTRrNnF3QWpiMFlmT3BxZEoxRkk5NlAzTklVS0NSZjJpVzF1RXpsRmk0UzhYWGRnVS1ZMndscVBYc3NpVHRqUGg2bHRPYjlPSXZEVUpVX28wbmluODFaWmp3cjl3VTJVeWFVRW1nTDY5aEpBWVl5WHVmOTIwQzFob3M5Yk5QVzVjLUFrNmZnT2lLOHptUEZGdWRCbXhQbjY5SXFQWXN4WFdnVWNydFRGTHg4SkROMXljNVFRTFROVFp1bXRtV25oS01pYnhJUWJvWEdXNGFkRTR6Ql9fYjFtbHc?oc=5",
@@ -48,22 +36,22 @@
           "publishedAt": "Mon, 14 Dec 2026 23:59:59 GMT"
         },
         {
-          "title": "“อนุทิน” ถก กรอ. วันนี้ ชู 3 เป้าเศรษฐกิจไทย ดันลงทุนแตะ 30% ของ GDP - ข่าวหุ้นธุรกิจออนไลน์",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BeUVOWHV5bUN2ZVFrM09hR2ZVZ2c2WGthUVhPNVRJTV9kbGFTTnBwQ096aks4WTc2WHdid3VWU3VSQWZoa0h6YWYzZGZaVEZlRXdV?oc=5",
-          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
-          "publishedAt": "Mon, 14 Dec 2026 03:52:01 GMT"
+          "title": "ทำไมไทยต้องมีมากกว่าโรงงาน เพื่อเปลี่ยนการลงทุนเป็นมูลค่า สัมภาษณ์พิเศษ Kai Li อาจารย์ด้านการเงินจาก Tsinghua University - Techsauce",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1BKU2RSRDRJa3pGR2w4enN2aWkzRFR5YTJUcElUMHk1R196Y3RSREN1UDZPeF9uYWJKYl9kY25ORFZoVHZOZ3VORXlrUldhRUQxNDZsVGtwTTV3MUxCSVdZcFRldHJlVThpSVZBdEhNeXdKUXFBYmNzVTloMTdMcERLLVR6c0dvVnp6WmxB?oc=5",
+          "publisher": "Techsauce",
+          "publishedAt": "Wed, 16 Dec 2026 06:16:20 GMT"
         },
         {
-          "title": "เศรษฐกิจไทยรอไม่ได้ ส.อ.ท. ร่วมวง 3 รองนายกฯ หารือวันหยุด เร่ง Quick big Wins เสริม Big Wins - สภาอุตสาหกรรมแห่งประเทศไทย",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Db29wVS1yOGRJZm9yN1hQR3YtaTYtbGdFemNzU1RSdHFsRWRsN29JT1UyZDFPRmk2ckp6cE52LWg?oc=5",
-          "publisher": "สภาอุตสาหกรรมแห่งประเทศไทย",
-          "publishedAt": "Sat, 12 Dec 2026 09:17:48 GMT"
+          "title": "หอการค้าไทยจี้รัฐดัน Quick Win 7 อุตสาหกรรม เร่งเครื่องเศรษฐกิจไทยปี70 - Thai PBS",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aXdFVkVTSU1Ia1BMenV6SVZ1Z2NNcFdnbzNuUHZUZmtDTFJtNkRHNnRIMmhNRld2dXJ4eDRyUFFWbzJPa3BfRW1xZ1l1eHRqYmdFTm4wQnc?oc=5",
+          "publisher": "Thai PBS",
+          "publishedAt": "Fri, 11 Dec 2026 06:36:57 GMT"
         },
         {
-          "title": "‘นายกฯ อนุทิน’ เดินหน้าวางรากฐานเศรษฐกิจไทย ถกแผนการคลัง 4 ปี ชูรายได้รัฐเกินเป้า คุมขาดดุลตามกรอบ 3 สถาบันเครดิตเรตติ้งปรับมุมมองไทยเป็นมีเสถียรภาพ - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yZjYxVGFLSV8tbWZ4c3RlUW44NUtzSFhMR1VYWmtuT0t6VjlWc0Mzd0hydHNhOC1rTzlyRlhGMXZZZ0NXc0VRQl9KTQ?oc=5",
-          "publisher": "ภูมิใจ ไทย",
-          "publishedAt": "Mon, 14 Dec 2026 09:45:05 GMT"
+          "title": "ปี 2027 เศรษฐกิจโลกกำลังเข้าสู่โหมด ‘Slower but Steadier’ กับภาพใหญ่แบบ ‘ต้นร้าย ปลายดี’ ครึ่งปีแรกยังต้องฝ่าคลื่นความเสี่ยงจากดอกเบี้ยขาขึ้นและจุดเปราะบางทางการเงินในสหรัฐฯ รวมถึงสมการการเมืองโลก ก่อนจะเริ่มเห็นสัญญาณสมดุลมากขึ้นในครึ่งปีหลัง พร้อมแรงหนุนตลาดหุ้นไทยที่มีลุ้นเป้าหมาย 1,715 จุด เปิดมุมมองเจาะลึกและกลยุทธ์จัดพอร์ตลงทุนจาก ดร.ปิยศักดิ์ มานะสันต์ แห่ง InnovestX . ┌──────────────────┐ 📌 อ่านบทความเต็มได้ที่ลิงก์ในคอมเมนต์ └──────────────────┘ . ภาพ: Andrew Angelov / shutterstock #TheStandardWealth - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxPSm0wYTN6VFQ2Y05zOElwQndfbHN6RXhRQzVxNHBpMmZGaXgxdHhZMkJVYW8wUnZoWHZXV2w4aFpqc3dEWjltZUVDNnJVRHNmT2VLQTN4cWI2M2xwLWpWeU1aOUxVS3RkVXA2YldRTnUzOHBZSU5Rd2hLdExNZ0pWam8zd08yRm9ycVVFeUU1a1JEWmtTWDc5TklRcGxuRVBtVDl2aHpuWjVDaW9BM1FjZ2Z0MGdmVWRnTXdsamZ0VFo5UnBydVplZXFOMnFBUWR5NkhlZkhSbzY2UDVrdEdmeVl3bHUxN2Y3V0JKWVlsOHlmVkF4YTRMSzdPQThIeGcxby1vVkVCUWNJSGF5NzBscFVzOTRfbWloQ3lmYU1xRTZhZHZkRmFxREVlcHpDUHZmSS1GT3RtcGdFVWxxQnNEV01YTEltVGlLSjVCYlV5aVI3UGxQWW9hV3hOaTR1Q1JzS0NhLURoVzJlX3FEd0k1QkQ3eGotOTIwb0hSMzdZOEFtTHZqZUVIaGE3d3ZzcHBMWHRXTWtvV1hjSzg0VkhQckRiRjVNNVdlZldGbko3Nk9vRU1Vc25vS1lWYlZ0OW02Zk9zV2hyTFpjTVp3dDlZRGRoLWlXcFA1UURzYmp4SkJqSHJDUVlwSWxHT21tQmJubjJLNTd3THpJVFJ2NkxnVTZaeHlSeldKZWw1cTAwMTJ2VV9pRGNrNWpKbkJFbUV3czJDVE9uS2NSaVdhV25Wbks1SnhfTW5iUTNfN0NSQmhCMWJIUUpCSVdTWmVjbFlfeklZS01BQTdWUVFkMUdweUNqZ1F4Z1dLLWQ3dXJLNTlFSEdvR0JVR2NtTjJJNWx4alJ5UDEydGtGZF84VWZJY1dnay12LWh4Z21XaDN6OEtFNUExcmdaenBDalBCU1FjWE9QUGxuaGVXcENOc2I1NXlRSHJPaEt1S3NpWF9QR2ZGeUhmR1VaLVFGWTBGajU1R3czNXRCbTMxR3VHTVNmX1FLRkVuYWh3amRZSFc2dnk?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Tue, 15 Dec 2026 08:35:49 GMT"
         },
         {
           "title": "ไทยส่งออกเทคโต 49.3% แต่ไปไม่ถึงเศรษฐกิจไทย ฉายภาพ K-Shape รอบสองกับคุณผยง ศรีวณิช - Techsauce",
@@ -72,10 +60,16 @@
           "publishedAt": "Mon, 14 Dec 2026 04:18:12 GMT"
         },
         {
-          "title": "THE INVESTMENT CODE 2027 ถอดรหัสเศรษฐกิจโลก-ไทย เปิดเกมลงทุนแห่งอนาคต - TNN",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84dENXZzNneDJhZzRmTlVxNm43SUlhbkwxVlFoUVBxUzBudEJzVC16eFNQdFdNbm8tOWN0Mkp4MUlVMHRFOV81bUlGdGx2UTYyOTlqZ19YN0JIdw?oc=5",
-          "publisher": "TNN",
-          "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
+          "title": "‘นายกฯ อนุทิน’ เดินหน้าวางรากฐานเศรษฐกิจไทย ถกแผนการคลัง 4 ปี ชูรายได้รัฐเกินเป้า คุมขาดดุลตามกรอบ 3 สถาบันเครดิตเรตติ้งปรับมุมมองไทยเป็นมีเสถียรภาพ - พรรคภูมิใจไทย : พูดแล้วทำ - ภูมิใจ ไทย",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yZjYxVGFLSV8tbWZ4c3RlUW44NUtzSFhMR1VYWmtuT0t6VjlWc0Mzd0hydHNhOC1rTzlyRlhGMXZZZ0NXc0VRQl9KTQ?oc=5",
+          "publisher": "ภูมิใจ ไทย",
+          "publishedAt": "Mon, 14 Dec 2026 09:45:05 GMT"
+        },
+        {
+          "title": "จับตา 7 ประเด็นกำหนดอนาคตเศรษฐกิจไทย ปี 2570 \"ลงทุน-ส่งออกโต\" แต่เงินจะตกถึงธุรกิจไทยแค่ไหน? - Thairath.co.th",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5STFlhZW04Qnh1UDVQSXl5WV9BOS1oelBjU2xITkxrNXdHbWJqdVJSWE5YbDkxVEV0dHAxaGhsdlBPTkxSZjAwX0lCbWpoWV9lLTRJcEF6aG5FTWR4WnpQUkpQRG1tU3Q3ZElrNUM5Zm1IUk0?oc=5",
+          "publisher": "Thairath.co.th",
+          "publishedAt": "Tue, 15 Dec 2026 03:45:33 GMT"
         },
         {
           "title": "“อนุทิน” ดัน Reinvent Thailand ปั้นเศรษฐกิจไทยโตเกิน 3% - ททบ. 5",
@@ -84,10 +78,10 @@
           "publishedAt": "Mon, 14 Dec 2026 03:36:00 GMT"
         },
         {
-          "title": "“เอกนิติ” ชู 3 เป้าหมายเศรษฐกิจไทย ดัน GDP โตเกิน 3% เพิ่มลงทุนแตะ 30% ของ GDP | THE ROOM 44 CHANNEL - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YWGFIYUZBMXljWTRvanNNWk56Y0U3SWZNaTBRWlgxR1V4ZE93M2RTVnhRakgta3lSazVtQkxBMFhiSGVuSjRPR2ZjWEVLQXBKazByMnZn?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Mon, 14 Dec 2026 12:20:36 GMT"
+          "title": "“อนุทิน” ถก กรอ. วันนี้ ชู 3 เป้าเศรษฐกิจไทย ดันลงทุนแตะ 30% ของ GDP - ข่าวหุ้นธุรกิจออนไลน์",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BeUVOWHV5bUN2ZVFrM09hR2ZVZ2c2WGthUVhPNVRJTV9kbGFTTnBwQ096aks4WTc2WHdid3VWU3VSQWZoa0h6YWYzZGZaVEZlRXdV?oc=5",
+          "publisher": "ข่าวหุ้นธุรกิจออนไลน์",
+          "publishedAt": "Mon, 14 Dec 2026 03:52:01 GMT"
         },
         {
           "title": "เศรษฐกิจไทยติดโจทย์ ‘โต’..แต่ไม่ทั่วถึง! เมื่อแรงส่งจีดีพีกระจุกตัว/ถึงเวลาปรับโครงสร้างพลิกK-Shapedสู่Inclusive Growth - Thaipost.net",
@@ -96,22 +90,52 @@
           "publishedAt": "Sat, 12 Dec 2026 02:46:25 GMT"
         },
         {
-          "title": "ไทยขาดดุลจีน8.6 หมื่นล้านดอลลาร์ สะท้อนฐานผลิตไทยโต รับลงทุนดิจิทัล-อิเล็กทรอนิกส์ - Thai PBS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQRVFTbTVsYml5ajN2WnJXVjllOFIzekJkQW9ieVVQaXVzaWVrWUtKT08zend1M2Y5aGtJZ2VucDM2ejFGbXpULWk5QnFobTdZZkNYeDBnMDA?oc=5",
-          "publisher": "Thai PBS",
-          "publishedAt": "Thu, 10 Dec 2026 02:30:30 GMT"
+          "title": "'พิพัฒน์' ชงรัฐบาลบีบลงทุนใหม่จ้างงานคนไทย เร่งเพิ่มรายได้ในกระเป๋าประชาชน - ข่าวสด",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IOTNtSzhjeldJejhzWDFPNW9vOTJCeHA3VlpTTXlRdkhTVGhtdDFCSkF5QmZ1NkQ5a1pBTFdmWkNWbXAwOWFNckRwQXA5RXZKN0oyOU8xZWkxRVlTVWc?oc=5",
+          "publisher": "ข่าวสด",
+          "publishedAt": "Sun, 13 Dec 2026 07:04:00 GMT"
+        },
+        {
+          "title": "นายกฯชู “Re-invent Thailand”เคาะ ‘Quick Big Wins’ 7 อุตสาหกรรมเป้าหมาย-เพิ่มลงทุน 30% ดัน GDP โต 3% - ThaiPublica",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1M2ZTJhamR3eUkwX0w2U3RhU0Roek1CTEpHU3M2bm5IZjdvU0s3WDdlYWRCME1KemFaZjgxMG1QZ3hyaW55amFYVkYyYmVEeXlNM3Q0U2JOV1JIdTVxUGE1aWI4TmxVR183Wmk0TEM1ZjFUTlc1d2EwaDJGT0pYRGxpZHFLdzh1X3pPNGdYajJRZmxD?oc=5",
+          "publisher": "ThaiPublica",
+          "publishedAt": "Mon, 14 Dec 2026 07:38:54 GMT"
+        },
+        {
+          "title": "KTB เปิดแนวโน้มเศรษฐกิจไทย-โลก ปี 70 ชี้กระแส AI ยังหนุนการเติบโต ท่ามกลางแรงกดดันการคลังเพิ่มขึ้น - สำนักข่าวอินโฟเควสท์",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCVVlkVnllTDN5X2RHclNteXVMQV91SmF4b3pPem1sb3E3Z1ZpRnpVbzNjMDNxY3ZtdlhHSnhOeWtNY1JUN2dBZTZBSG9ETUcw?oc=5",
+          "publisher": "สำนักข่าวอินโฟเควสท์",
+          "publishedAt": "Mon, 14 Dec 2026 05:52:00 GMT"
+        },
+        {
+          "title": "เศรษฐกิจไทยโต แต่คนไม่รู้สึก แนะแผนรับมือฉบับ ‘ครัวเรือน-ธุรกิจ-นักลงทุน’ - เดลินิวส์",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TY2VzQUhITGZPdjA4SGZTb21RSm9IZm1NcFFUQXJNSUV3bVd2eTJSLUR5OUVSX3JGNFZJS2dMOGRmMHMxVlNlYmhzRFZGT3lwcmxz?oc=5",
+          "publisher": "เดลินิวส์",
+          "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "รมว.คลัง เดินหน้า 3 เป้าหมายเศรษฐกิจไทย เพิ่มศักยภาพโตทะลุ 3% - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TLXlRMFVHOG5zckV4SG1rVDlGSDVzMkpSbU5uX2gwSXktN3dpM2V1aGFhTEFaTFk2ODlFOFM4NkVhY1pLU013RTc0ZWNhTVFNcDlqQ3hSY2FVcXZOM2lV?oc=5",
+          "publisher": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+          "publishedAt": "Mon, 14 Dec 2026 13:39:00 GMT"
+        },
+        {
+          "title": "UPDATE: นายกฯ ถก กรอ. ดันลงทุนแตะ 30% ของจีดีพี ตั้งเป้าไทยติดท็อป 20 ด้านการแข่งขันโลกปี 2573 วันนี้ (14 ธันวาคม) เวลา 09.00 น. ที่ตึกภักดีบดินทร์ ทำเนียบรัฐบาล อนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย เป็นประธานการประชุมคณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ ครั้งที่ 3/2569 โดยมีพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม จุลพันธ์ อมรวิวัฒน์ รัฐมนตรีว่าการกระทรวงแรงงาน และวราวุธ ศิลปอาชา รัฐมนตรีว่าการกระทรวงอุตสาหกรรม เข้าร่วมประชุม นายกรัฐมนตรีกล่าวเปิดการประชุมว่า ขอบคุณทุกท่านที่มาร่วมประชุมในวันนี้ เพื่อหารือแนวทางขับเคลื่อนเศรษฐกิจของประเทศภายใต้แนวคิด Reinvent Thailand เพื่อปรับเปลี่ยนและยกระดับโครงสร้างเศรษฐกิจไทย โดยมีเป้าหมายให้เศรษฐกิจไทยเติบโตมากกว่าที่เป็นอยู่ในปัจจุบัน เพิ่มสัด - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxNX3g0OXpHTE9mUjVaOGpaMDdwd00wRXZmZGdXVEVfcTJrU2tDbnhrZV82ZU5admVNWXU2Z0RiYmxDZURGekhhem45dWdYdW9DMzNPWERRYWJZd0pOOG1IM2NhMWZGY0xOY0FZZllJOV9UTGpzWjZKc25mQ01wY0hHU19lQUdPdWFVeXZSSmtkaUsxaXlxVEZuVG1jMEgtSGNiYjNSeFV5R0I0cGxHMXMtOGxWbVpLTDZ4TUw0OEZqZjJwaXVLODkxdE1jb2NvbGF6WktNRjdWMEg0Q2dONlc0RXgzZmhIeFkzbTRqbWt0UW1lVTE5a0lzTXJtbV9nN1NjYWdWaTlWZ2xkYmFpV1FBN1lYY0tYNG9mSU5ValB5NG5Yc0ZuX0xPekdYTW1TcHFTdjVwNlQ0Q2hzbXpqZVdCd3Z4TlI1TWpfcEFJanRMbDFHMVVfYVVCSHpKQ0Q3cWdQa0pSdk1DLWxLU3R6ZEdGaUxFMkJUZ1lVRlhQcUQweDRSS2dpMVE1WGNubzlyVDNqQXlWZEJfWGRodUJydURZbUkwRXVsa2oxUmRQUFdsRHA4a0F0NjhpclRBbDNSck1ZZUFrVXRaUWI2d1lLeVlDVGxKVWxnU0x5Vm0zNWJKakV2Njg5VnpXTHJzYTJiOXZ5RXE3MnVVRmdkeWx1TDdOZXJRY3NXZFdpbmdZbGlCdlpKTWZwVXdDM3BlOFFORThtVXRqS3ltNzh1YkU2RG1VcjR1eTlJMVB4a0hPOUxPelgyTnl1dUFoanA0TWUzSUZSY2Y2OUZFdWhyZ09LVVIyN1NxNnNPdmRvSm1iekYtcUFMZFo0Ykw5UDM1cjJaaU04a0RSYWFJZ2FycHYtVlZiU0FZWWVocDg5WlBnWHMxQWc2WXRhdG1xQlZJUGRHdVhkTW1TbU92U1ExeFM3VFNpQVgyNkl0MjNIYW05emZDS0xXbjlReUp6THZ3SFJTVlRaUERQSUxTbmJWZTZvUThtU3V1QmRjbF94LTR0Rkpfc2UzSmkxYlFkNEhYODV4WW9POHVteWNuVm5UNVZHc0dTcm5ZVmVzZ1BOS3NibWJvQU9TajJMa1QyelBqU2pnVXN1dGFOb2drU0dxLVo3WUhLcWp0UDJOdnVreHY4Z1dUWkV3TlBSdHc?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Mon, 14 Dec 2026 06:58:40 GMT"
         }
       ]
     },
     {
-      "id": "sig-2-mxql3k73",
-      "title": "Thailand Mandates Fair Platform Governance as E-Commerce Revenue Surges",
-      "summary": "Foreign e-commerce giants generated over 245 billion THB in Thailand, sparking intense pushback from local merchants over high platform service fees. In response, digital regulators are drafting the Digital Platform Economy Act to enforce billing transparency and prevent excessive fee collection.",
-      "soWhat": "Consumer brands must build direct-to-consumer digital channels to reduce dependence on major marketplaces before platform regulatory reforms shake up commercial margins.",
-      "titleTh": "ดีอีเร่งออก พ.ร.บ. คุมแพลตฟอร์มดิจิทัล หลังรายได้ยักษ์อีคอมเมิร์ซพุ่งแตะ 2.45 แสนล้าน",
-      "summaryTh": "ยักษ์ใหญ่อีคอมเมิร์ซต่างชาติโกยรายได้ในไทยสูงถึง 2.45 แสนล้านบาท จนเกิดกระแสต่อต้านจากผู้ค้าออนไลน์เรื่องค่าธรรมเนียม GP ที่สูงเกินไป ทำให้กระทรวงดีอีและหน่วยงานที่เกี่ยวข้องเร่งดันร่าง พ.ร.บ. เศรษฐกิจแพลตฟอร์มดิจิทัล เพื่อสร้างกติกาการค้าที่สมดุลและเป็นธรรม",
-      "soWhatTh": "แบรนด์สินค้าผู้บริโภคต้องเร่งพัฒนาช่องทาง D2C ของตนเองเพื่อลดการพึ่งพาแพลตฟอร์มหลัก ก่อนที่โครงสร้างค่าธรรมเนียมและกฎระเบียบใหม่จะปรับเปลี่ยนภูมิทัศน์การค้าออนไลน์",
-      "category": "Business",
+      "id": "sig-2-mxr0fr1d",
+      "title": "Thailand Advances Platform Act to Regulate E-Commerce GP Fees",
+      "summary": "Thai regulatory authorities are pushing the Digital Platform Economy Act to address rising commission fees imposed by dominant foreign platforms. In response, platform operators and digital associations warn that rigid fee controls could suppress digital GDP growth and harm long-term ecosystem development.",
+      "soWhat": "Retailers and digital business operators should prepare for mandatory transparency in platform fee structures while restructuring their direct-to-consumer channel economics.",
+      "titleTh": "รัฐบาลเร่ง พ.ร.บ. เศรษฐกิจแพลตฟอร์มดิจิทัล คุมค่า GP อีคอมเมิร์ซต่างชาติ",
+      "summaryTh": "กระทรวงดีอีและหน่วยงานที่เกี่ยวข้องกำลังเร่งผลักดันร่าง พ.ร.บ. เศรษฐกิจแพลตฟอร์มดิจิทัล เพื่อกำกับดูแลค่าธรรมเนียม GP ของแพลตฟอร์มอีคอมเมิร์ซยักษ์ใหญ่ ขณะที่สมาคมแพลตฟอร์มดิจิทัลเตือนว่าการคุมราคาที่เข้มงวดเกินไปอาจกระทบต่อการเติบโตของ Digital GDP และโครงสร้างพื้นฐานดิจิทัลทั้งระบบ",
+      "soWhatTh": "ผู้ประกอบการค้าปลีกและแบรนด์ออนไลน์ต้องปรับโครงสร้างต้นทุนช่องทางจัดจำหน่าย และเร่งสร้างช่องทาง Direct-to-Consumer ของตนเองเพื่อลดความเสี่ยงจากการกำกับดูแลค่าธรรมเนียมแพลตฟอร์ม",
+      "category": "Industry",
       "impact": 4,
       "confidence": 0.95,
       "timeHorizon": "3-6mo",
@@ -120,7 +144,7 @@
         "Digital Platform Act",
         "GP Fees",
         "Regulation",
-        "Retail"
+        "Digital Economy"
       ],
       "sources": [
         {
@@ -130,16 +154,22 @@
           "publishedAt": "Mon, 14 Dec 2026 04:43:35 GMT"
         },
         {
-          "title": "อีคอมเมิร์ซไทยโต 4.3 หมื่นล้านดอลลาร์ TDPA ดันกติกาใหม่ สร้างสมดุลแพลตฟอร์ม- ผู้ค้า - bangkokbiznews",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45d1Q3aGQ2YUppTFdGUFBEZlFSdXo3aTZzcnZwbmQ2Zng3dWhlTkstQlZZZkVtT2NOeUk4LU00aUhnYzNyRk0tNkFIYUdoNDlzelF6WjdB?oc=5",
-          "publisher": "bangkokbiznews",
-          "publishedAt": "Tue, 15 Dec 2026 09:23:00 GMT"
+          "title": "TDPA ชู 3 เสาหลักขับเคลื่อนเศรษฐกิจแพลตฟอร์มไทยรับปี 2570 - BiztalkNEWS",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVNoZmViQ0dwSFBmS29zSEoxZ3NqQUFYRHBTMXVJUGdPVm9kMzhiR2ZrejVKbkJwUkxDUHVXVTNmM2Z4eklnZlFkS3Y5cnd3Q1U4MzNYZWFZSmo2M3FacHYtbkVWV0p0cnYycFJITFRhTVlYcDY3U0N6Nld2U0NXZC1DcktfTjRkTHc?oc=5",
+          "publisher": "BiztalkNEWS",
+          "publishedAt": "Wed, 16 Dec 2026 03:02:47 GMT"
         },
         {
           "title": "THE STANDARD WEALTH. . ค่า GP แพงจน SME อยู่ไม่ได้จริงหรือ? สมาคมการค้าแพลตฟอร์มดิจิทัลไทย ชี้แม้ผู้ค้ารายย่อยตั้งคำถามถึงภาระค่าธรรมเนียมบนแพลตฟอร์ม แต่ตลาดออนไลน์ยังเติบโต 20% มียอดซื้อขายรวม 1.41 ล้านล้านบาท จุดสมดุลระหว่างการช่วย SME กับการรักษากลไกตลาดอยู่ตรงไหน? #TheStandardWealth - Facebook",
           "url": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxPMG8wVVBPVVJmM3BDU3F1dVdLOUVDVnpXNThKSTZJQ2pLN3pYZkdQTzNnZ3YyVTFvWnd3RE90WGk4N1cyaXNtREEzekRWWnVVdVBTVWRWVWhrc2l0VlJnWkVia2hHU3ZIQ2JvdG95aFhGbVFXdExZNjdZVmREdXotNlZncnBvYmE1WWlTZVBiQVRhLS1KX3ZRX0oyUnRtOVhiYW56dWVrX3ZDdUltVWtEdnpKdUZfRW16enpKWGhHWFMxWWZzc2Ztc0NrX2NPV1c5cVhaYkxWYmdWZFBfRjJDZFlDc1pCZTE0UnAtMTZJUEtUbnk3Z3lTZmx1OS1NZWlQYmlhTFFVWTJlZ2lSUFpRNGh0TFVUU2xNaXZpdkhYNGhubnJGaXJEQ21nTWJyYWx0NFY4M21iRkVlejVWWWJFX01Idlo1Z3lrN1BnNEpqdWY4VFZtd2VRYzRXS3RubXN3RUV5UWRNRkZVaDlHM215VC1pOVF2NWY0NmpCbmVCTDBZaDFaX0JhZmJRZExHbzFiNENkWWdQU0lrMVBza1lwTmNSc2FiQXdobW95dXR2VUV4MFRDem5mTElJNUdrbXRuSW5KRlowMDdkSUlCOWh1ZTlkTTdZYjI0TkxIUTNleWxvT3Y2bm5nbVdJRmNjUnE5eENEUmVwRk5saDR2SE4yU25xak1wUGJLSnFHY25oSTlSR2hFZFM5a2wyOG9uQ0N6TXZVOUkweFZ6Y242UGZ5WW9jd1FhcUJWX1U4b2hZQTRRX2VLX2owYmVsQjZla0k2eXlsbFByMnY2cTg4ZUtvSlBYd05ES1d0V0FQSkktN3lOSkJhU1BoQkpacDlfTEJSUURxRjVHR21UZENFTWRkLXpWbXpzWEF1SmszdFM4VkxLMU5ZemE4TEJ3S19zV0k2R2E1Q1k1N1FKNXBHWkF5cjF2a2s4TFNJZkxSOE5QYjVaX3FHUzZjaDhIYWdXR2Y2bkdkUy0zZFNSY3VDTWFsbzdpSi1DanJzanRyR01NbDhXT2c3dHJQa09nNkRMQWtzWUloZDJKQ3N0MUxidWh2SU51LTlHaDkyLWFCa0RLSW5RYVhXdjJ6aklaa1ZFa3NBX0JWam5fOU93QlY4UG5xaEZFMkxKX0RKcXVsel9EbG44aFplTFROM1o4OENBcmhLcXpGcFgzeGdVUmVlOGI4Nkt5eF9PMFdfVkZYZVRWTmptNjBXUGw1bm43d0VoVll2MlVKOUlHTkg0SUMtRjBXT1hMUHNDVzg5RmNnT2g2Z2VuUQ?oc=5",
           "publisher": "Facebook",
           "publishedAt": "Tue, 15 Dec 2026 07:02:00 GMT"
+        },
+        {
+          "title": "อีคอมเมิร์ซไทยโต 4.3 หมื่นล้านดอลลาร์ TDPA ดันกติกาใหม่ สร้างสมดุลแพลตฟอร์ม- ผู้ค้า - bangkokbiznews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45d1Q3aGQ2YUppTFdGUFBEZlFSdXo3aTZzcnZwbmQ2Zng3dWhlTkstQlZZZkVtT2NOeUk4LU00aUhnYzNyRk0tNkFIYUdoNDlzelF6WjdB?oc=5",
+          "publisher": "bangkokbiznews",
+          "publishedAt": "Tue, 15 Dec 2026 09:23:00 GMT"
         },
         {
           "title": "TDPA เปิดผลงานปีแรก พร้อมประกาศวิสัยทัศน์ขับเคลื่อนดิจิทัลไทย 2570 - banmuang.co.th",
@@ -154,12 +184,6 @@
           "publishedAt": "Mon, 14 Dec 2026 07:07:00 GMT"
         },
         {
-          "title": "Thai E-Commerce Hits US$43bn as TDPA Pushes New Platform Rules and AI Growth - Nation Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XM0RMcG5tLTVqWjA0SUQ0Z2lJanRfWU9UMTZYTEwzNGw2ZGJvMDUxUEFaLXdObklpLXJuLUhkVndJbTdfZXhUeXdKbmxZMUJDUWRMTXgwYnk3VFF5YXF3bU4yN3p1NlU?oc=5",
-          "publisher": "Nation Thailand",
-          "publishedAt": "Wed, 16 Dec 2026 05:39:00 GMT"
-        },
-        {
           "title": "แพลตฟอร์มเตือนรัฐคุม GP ผิดทาง อาจซ้ำเติม SME จี้รื้อกฎ 6 ก่อนออก พ.ร.บ.เศรษฐกิจดิจิทัลปี 70 - spacebar.th",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSERGWDZvc3p5LU40T0xjMWFEX3VfSlNUbWxVVFY1bGdfSEthVWwzZ0hDQzhtaWkzM0YwUWVVM1dfLVNCaWRlTHAzNGphSEtpN1ZxT0JYMWpJcTBBQjI5QVJwc1pPODlRVXktVzd6VF9rOWk4dXdadnpSLWRwZUVZcHlmRWw0dWwx?oc=5",
           "publisher": "spacebar.th",
@@ -172,42 +196,136 @@
           "publishedAt": "Tue, 15 Dec 2026 02:09:04 GMT"
         },
         {
-          "title": "TDPA กางโรดแมปเศรษฐกิจแพลตฟอร์มไทย ชู 3 เสาหลัก “กติกาสมดุล-สร้างเชื่อมั่น-ดันดิจิทัลโต” รับปี 2570 - BiztalkNEWS",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0lqMnlqZGpiSjM4OFNxRXFGZVlvaUcxOXRTWk9CNzlMRldpSHZhLXQyaGVBdDJZYXAydEhsaE4wNzFYMnVWUTBxMXdGUThyUmI3T1NlVzlnbWZRdTFQZkJVYWJTakZTeF9ENFRKNWo2NEhuc1JjX3kyQ1g5MXFKMlFhQ2Q?oc=5",
-          "publisher": "BiztalkNEWS",
-          "publishedAt": "Tue, 15 Dec 2026 05:11:11 GMT"
+          "title": "TDPA สมาคมแพลตฟอร์มดิจิทัลไทย ขอแก้ร่างกติกาค่าบริการแอป ค้านขออนุญาตขึ้นราคาล่วงหน้า ชงแยกค่า GP จากค่าโฆษณา - Techsauce",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YMlZ2UG5HLWdIOHRpblNYNm00cExUUFN0TmpBLV9PNTVTQ1QyTHpubHh4YmpiekZmbDV0SmswREpiQTFraTBCU3V6YjdnYUFUZjQwcERzRnphdjQwSkRJOWdMNG4tU0ctT1YyV2R6cVFqVENzSHJFcldaYw?oc=5",
+          "publisher": "Techsauce",
+          "publishedAt": "Tue, 15 Dec 2026 15:08:32 GMT"
         },
         {
-          "title": "“ภาวุธ” แฉ 3 ยักษ์อีคอมเมิร์ซต่างชาติกวาดรายได้ 2.45 แสนล้าน จี้รัฐเลิกเกรงใจ รีดค่าธรรมเนียมเป็นธรรม เปิดทางแพลตฟอร์มไทยสู้ต่างชาติ | THE ROOM 44 CHANNEL - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNndpR1VDUWhzVWloMHJYcG5PcG9hWDI2LXdSWjhEVk1KMDQ2d01fQzhOLUFDbTVXVHEwUWtyNEN5UTVqblVmN0JiSU5HTkNmdWRnNnJR?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Tue, 15 Dec 2026 10:20:14 GMT"
+          "title": "คุม GP อีคอมเมิร์ซผิดจุด แนะอุ้มแพลตฟอร์มไทย สร้างสมดุลแข่งขันระยะยาว - ประชาชาติธุรกิจ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Bc1RyV0QwRnFOZnRpVTZZNE85RElxZF9nVGRZbUp4ekZ6S0JVcG1ONGVIN1ZoQ1ZIQXJpOFlkWmkwYTE3M3k1RWVNa3hyTUlVVWNzTWl3?oc=5",
+          "publisher": "ประชาชาติธุรกิจ",
+          "publishedAt": "Wed, 16 Dec 2026 00:35:00 GMT"
         },
         {
           "title": "สวนกระแสค่า GP แพง ! Digital GDP ไทยปี 69 พุ่งแตะ 5.6 ล้านล้านบาท TDPA ชง กขค. แยกบิลค่าบริการให้ชัด - BT beartai",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rLUgxUk80S0R0THVfVXhHRnlCS0RvRjVzaHNpQmNLcXJ5VkpIZDkxcG45RTRtZzQ5UkdjWkFKNW5MYXFrMlJzQko0b2QyZw?oc=5",
           "publisher": "BT beartai",
           "publishedAt": "Wed, 16 Dec 2026 11:39:27 GMT"
+        },
+        {
+          "title": "สมาคมแพลตฟอร์มฯ จี้รัฐออกกติกาสมดุล ย้ำไม่ใช่ธุรกิจผูกขาด หวั่นฉุดเศรษฐกิจดิจิทัลทั้งระบบ - เดลินิวส์",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KdVRtRGZ3Q3F1M0xlSUJsYjBaS0NVNTJRWWd2a3FiVEo2UXhYUVpkU3ZCUHdTX201NHlqQ2VyYmlMYkpLWHhMZldMdWppM2Jkc0Y0?oc=5",
+          "publisher": "เดลินิวส์",
+          "publishedAt": "Tue, 15 Dec 2026 07:51:25 GMT"
         }
       ]
     },
     {
-      "id": "sig-3-mxql3k73",
-      "title": "Thai Enterprise AI Gap Widens Between Employee Usage and Strategic Innovation",
-      "summary": "Over 80% of Thai digital workforce routinely uses AI tools to save over eight hours weekly, but only 1.5% of companies build proprietary AI innovations. Furthermore, fewer than 20% of employees understand their organization's formal AI strategic direction.",
-      "soWhat": "Enterprise leaders must establish formal governance and redefine workflow KPIs to transform AI-driven time savings into concrete business output.",
-      "titleTh": "พนักงานไทยใช้ AI พุ่ง 80% แต่ขาดทิศทางกลยุทธ์และการสร้างนวัตกรรมในองค์กร",
-      "summaryTh": "ผลสำรวจชี้พนักงานดิจิทัลไทยกว่า 81% ประยุกต์ใช้ AI ในการทำงานประจำจนประหยัดเวลาได้เฉลี่ย 8.1 ชั่วโมงต่อสัปดาห์ แต่องค์กรไทยกลับสร้างนวัตกรรม AI ของตัวเองได้เพียง 1.5% และมีพนักงานไม่ถึง 20% ที่เข้าใจกลยุทธ์ AI ขององค์กรอย่างชัดเจน",
-      "soWhatTh": "ผู้บริหารองค์กรต้องเร่งกำหนดทิศทางกลยุทธ์ AI และปรับโครงสร้าง KPI การทำงาน เพื่อเปลี่ยนเวลาที่ประหยัดได้ให้กลายเป็นผลผลิตเชิงธุรกิจที่วัดผลได้จริง",
-      "category": "Technology",
+      "id": "sig-3-mxr0fr1d",
+      "title": "Thai Consumer Sentiment Shifts Toward Value Realism and Solo Economy",
+      "summary": "Thai consumers are adopting highly practical spending habits, demanding proven cost-per-experience value across dining, travel, and retail. At the same time, demographic trends are accelerating market demand for single-person services, wellness, and pet technology.",
+      "soWhat": "Consumer brands must reframe their pricing strategies around clear value equations rather than relying on lifestyle premium surcharges or viral social media hype.",
+      "titleTh": "ผู้บริโภคไทยเน้นความคุ้มค่ารับภาวะค่าครองชีพ พร้อมดันกระแส Solo Economy โตต่อเนื่อง",
+      "summaryTh": "พฤติกรรมผู้บริโภคไทยในปี 2570 ปรับตัวสู่ความสมเหตุสมผลในการใช้จ่าย โดยให้ความสำคัญกับความคุ้มค่าเชิงประสบการณ์มากกว่าการตามกระแส ขณะเดียวกันการเปลี่ยนแปลงทางโครงสร้างประชากรได้เร่งให้เกิดการเติบโตในกลุ่ม Solo Economy ธุรกิจสุขภาพ และสินค้ากลุ่มสัตว์เลี้ยง",
+      "soWhatTh": "แบรนด์สินค้าอุปโภคบริโภคและบริการต้องปรับตำแหน่งผลิตภัณฑ์เพื่อส่งมอบ Return-on-Value ที่จับต้องได้ แทนการตั้งราคาสูงเกินจริงด้วยมาร์เก็ตติ้งแบบเดิม",
+      "category": "Consumer",
       "impact": 4,
       "confidence": 0.9,
       "timeHorizon": "Now",
       "tags": [
+        "Consumer Trends",
+        "Solo Economy",
+        "Value Realism",
+        "Retail",
+        "Wellness"
+      ],
+      "sources": [
+        {
+          "title": "ศูนย์วิจัยกสิกรไทย เปิดพฤติกรรมผู้บริโภคปี 2570 เน้นคุ้มค่า ลดซื้อของฟุ่มเฟือย - วารสารการเงินธนาคาร",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dnJsdnVlYXhTZkhQU3ItcWxfUm1uNGZaVmpKVE1uNDVUQTM2OGUxakVMWU5qQW5KTkJSc0pTRUE2UFowVVBwUC1ZX0QyZ0VBajJyZw?oc=5",
+          "publisher": "วารสารการเงินธนาคาร",
+          "publishedAt": "Tue, 15 Dec 2026 06:10:47 GMT"
+        },
+        {
+          "title": "เปิด 5 ธุรกิจรุ่ง-ร่วงปี 70 สุขภาพ-AI-สัตว์เลี้ยงมาแรง Fast Fashion เสี่ยงร่วง - Thai PBS",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rdk5GZHI1T0JyeDBfaENqZGl6eUR4RGdrN3pvdmlfcnhLLTJYNUZ6bXdmTS1PVFQ2Mlpnc3BQZkdnbkU0RWcxQTN0WExlRTR2TFdJWmZjNHM?oc=5",
+          "publisher": "Thai PBS",
+          "publishedAt": "Tue, 15 Dec 2026 09:54:03 GMT"
+        },
+        {
+          "title": "เคทีซีมองอีคอมเมิร์ซไทยเข้าสู่ยุคคุณภาพ ผู้บริโภคซื้อบ่อยขึ้น ดันใช้จ่ายออนไลน์โต - Positioningmag",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxd2NHSmdHeXBLNkNyZVplWHpyc2NjczNXZEtiODhSRE9kUmMxTENnVWJhbktiZ0JfWjNmYXEwVUxBVC1STncyNlZ1T2N0VlU0WHJj?oc=5",
+          "publisher": "Positioningmag",
+          "publishedAt": "Thu, 10 Dec 2026 08:58:13 GMT"
+        },
+        {
+          "title": "UPDATE: เปิดอินไซต์ผู้บริโภคยุคใหม่ ไม่กลัวแพง แต่กลัวไม่คุ้ม บทพิสูจน์ YUZU โอมากาเสะ คอร์ส 1.5-2 หมื่นบาท ยังขายดี คลื่นลูกใหญ่กำลังซัดเข้าใส่ธุรกิจร้านอาหารญี่ปุ่นในประเทศไทย เมื่อต้องเผชิญศึกหนักรอบด้าน ทั้งสภาวะเศรษฐกิจฝืดเคือง กำลังซื้อที่ชะลอตัว และตัวแปรอย่าง ‘ค่าเงินเยนอ่อนค่า’ ที่เปิดโอกาสให้คนไทยบินไปสัมผัสประสบการณ์ต้นตำรับถึงญี่ปุ่นได้ง่ายขึ้นในราคาที่สบายกระเป๋า ปัจจัยดังกล่าวส่งผลให้สูตรสำเร็จเดิมๆ ไม่ว่าจะเป็นรสชาติที่ดีหรือกระแสไวรัล เริ่มเสื่อมมนต์ขลังลง ทางรอดเดียวของผู้ประกอบการในวันนี้คือการ \"พลิกเกม\" สร้างเอกลักษณ์ที่เลียนแบบได้ยาก พร้อมยังต้องบริหารจัดการต้นทุนที่แม่นยำกว่าเดิม THE STANDARD WEALTH มีโอกาสร่วมวงสัมภาษณ์ ปรมินทร์ เปรื่องเมธางกูร ประธานเจ้าหน้าที่บริหาร บริษัท ส้มพาสุข จำกัด หรือ YUZU GROUP ถึงก้าวต่อไปหลังดำเนินธุรกิจครบ 8 ปี กับการรับมือกับปัจจัยลบต่างๆ ที่เกิดขึ้น 🟠 บทเรียนจากไฟไหม้ สู่การเติบโตแบบ ‘เร็วแต่ชัวร์’ ปรมินทร์ย้อนภาพจุดเปลี่ยนสำคัญในช่วงปลายปี 2567 ถึงต้นปี 2568 เมื่อบริษัทต้องเผชิญเหตุไม่คาดฝันจากไฟฟ้าลัดวงจรจนเกิดเพลิงไหม้ถึง 2 - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxObjJwTUc1djBKOGpLb2R5NEtyYzB1Q2xubHMxVktlNUNEOThaYktKZy02MFZ4ZzBYMDlxUkcxUmpfU0JTNXBlNl96X0FqbEZvMGlpM2cyQ25jNUV3XzVnZHhoclNsMlNlOWlJV2FkV2x4OEtBY3AxcEpMdHF5X3g1eVFCSjA0dEQwbi1MUTQwdkN3bl9MQmJCNWN5aTlPVjk4Y1l4SnkxSTNVWWJzRExkRGtCdm1CWHk0cEJSTGFKVERZLTFPVFMxNHVVRklhQXpST0VwalhOTVJWdlc1bEFIdkF2cWh1YUVPWkhSWWNfZDhFUUlLYmNTQXRwN0FoMU1HZFhIb3NvNzI4TnBSQzNuMGR2cWFqbXNYT2F6MWtHMFVSQnR0bEpNb0NwdUpta2w0czZKRm9vN2JoSjNBQTk4UktLRGRDZUtoZWozemg3NTZYbUYwM21MVkx3cS14NzNjanplZnFiY1Z4RlRGcUVRRU0wdV9jdmVseXZsSzQ3eXVOU2VwWlVmTy1yY3IyOHZJbHBUeTJJeXNIWnhhYlVBaXBDS0puLUlEM1N3UXN0TmVPRkJNdVprVWszOUZnTnlpUjRUR280RmpROTktTEx0emo3N2c2dHhWWmtWV2w2QnhsU0ZuT3VqZE1TdjAxZDlBeGI5NFNrT3N3RFF4OFo4ZUtFSWZxR2xCQmVaam92VS1VNHg5UVFqWmZsXzd5bVpIWTdRNXFvcFBrM2YxekZGQ1hRMXJJb2VnaW1VWnZHMnU3dHhKSTZTbkRSYUtta0xUektqRjRQMnBSeHA1b2tSd0U5c0hyYWdBenQtdHdGNnJyQ2ZyajQ3ZENRT3Ffd05EaWhONVlucUtITWhtaGw1LWRWdDFEZE1WZDQ5ZE5xSzhQemhHaG8teWxRUERYdGRJNE1Kei1hQnQ3aUxHcWJTTXVUY0tDR2xfTjlIV3hQbk5kenNiNFVIR0xOZ2Z4bW1jYXFVdm82Q3lURkROVVlDTVZpMVd6ZUU4NGZvV09xc29iYWFZdHE1dnJKUTNHSGF2Sk1WUGphb1RoaElZcVNIOEVvOXJmcWpteTRjSHV5emNxN1o2Nm9HbmN0MHU2dzhOM1pjVnpuR3NXY1VPTktTbDlDMG9LcUZMSHJlUl81SUdNc3Zsbm8tMmFaS1Yya3psVVgwdHB0VjYtSjhsT190M0NraE1aZlNZWWJN?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Mon, 14 Dec 2026 11:12:02 GMT"
+        },
+        {
+          "title": "แนวโน้มผู้บริโภคในปี 2570 ในภาวะที่เศรษฐกิจไม่ดี- โลกซับซ้อน - bangkokbiznews",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDNVpKNF95Q0dMdjZoUWhaVlR4TE1MaU9nb2R4cm5XT0JiVjV3VElUTksxUmlLWWdjV0tRcV9rZGpOSk85VkdhazNtdk0yMGhOU3E5Y2o3NzJVUQ?oc=5",
+          "publisher": "bangkokbiznews",
+          "publishedAt": "Sat, 12 Dec 2026 09:52:36 GMT"
+        },
+        {
+          "title": "ผลสำรวจ ชี้ ปี’70 คนกรุงฯ รายได้เพิ่มขึ้น 10 % แต่..กังวลเรื่องค่าครองชีพ จับจ่ายระวังขึ้น - springnews",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TU19faU9nS00xMFpXTnRYWTdQSjBGZDRPQy11WlB3WFgzYTh4NE1PRDNFblZ6QUlKMFJKd296Uno1LUtiUHd4NlR2cXhGYW9BVWlqeHFJQUh0QTdaU25Z?oc=5",
+          "publisher": "springnews",
+          "publishedAt": "Wed, 16 Dec 2026 09:02:55 GMT"
+        },
+        {
+          "title": "คนไทยช้อปปิ้งบ่อยขึ้น! ดันอีคอมเมิร์ซโต ‘เคทีซี’ จับมือพันธมิตร ดันใช้จ่ายผ่านบัตร - Thaipost.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vSXpHRGxWeVpoLUx1NDJNc1N4dHg3alVTWlQ0U3lwNlBWWG9CTS1QbGtkcms1RnhuUG5SMk93NlQzRDZCcE40S0lXWGxnb0djVXpiY25rWVJ0QQ?oc=5",
+          "publisher": "Thaipost.net",
+          "publishedAt": "Thu, 10 Dec 2026 06:35:41 GMT"
+        },
+        {
+          "title": "จับตา 5 เทรนด์อาหารและเครื่องดื่มของธุรกิจร้านอาหารในปี 2027 - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5INXJyMFNRcDNFOThZNzlVYzJ3Q3g3ZVUzNnFEcFR5cGs2SXZubThVb09XbkswTkhyc2hQRlU3WHUtdXRWeVQtVHlBNml4X1FoTWFhRTNTNTNkNmllNFhqODZR?oc=5",
+          "publisher": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+          "publishedAt": "Mon, 14 Dec 2026 16:14:00 GMT"
+        },
+        {
+          "title": "“วีซ่า” เปิด 6 เทรนด์ท่องเที่ยวปี 70 คนไทยเน้นความคุ้มค่า ชูประสบการณ์ใหม่ ใช้ AI วางแผน - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aY0ZLTG53aGVSRHR5MVRvTW1ycktLRjVqUkhrQWM0M09HaHJNZVJSU3g4SjFFbW9TZVpjeVo2emIyYnN0TXJuQ0lBcmNmeTZac0VwWm9R?oc=5",
+          "publisher": "LINE TODAY",
+          "publishedAt": "Wed, 16 Dec 2026 12:59:58 GMT"
+        },
+        {
+          "title": "“ดีพร้อม” ชู Solo Economy เปิดโอกาส SME ไทย เจาะ 3 ตลาดเด่น อาหาร-ท่องเที่ยว-สัตว์เลี้ยง | ข่าวหุ้นธุรกิจ - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PM1R2UmF6aXpPN3dINHZfNkxjNXFXc1RTdW53WjJsYVNKc1VGZzFTdldiX2N4bVI2UUo2SXZRa3l1OHppVFhKTHFDU3laMDJCNFlhLTdB?oc=5",
+          "publisher": "LINE TODAY",
+          "publishedAt": "Fri, 11 Dec 2026 09:01:45 GMT"
+        },
+        {
+          "title": "เปิด 5 แนวโน้มธุรกิจดาวรุ่ง ดาวร่วง ปี 2570 รับพฤติกรรมการใช้จ่ายผู้บริโภคเปลี่ยน - thansettakij",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NV0R3N2xvVzgxR01JWVFQZS1XWkU4SHpacVNLbXVQcG44RVlwcTcwS0JuTDlib3BqaHJwQlRHUlZxRTg4UEVyOWZySDdlUnlwZGR0Y0tjQQ?oc=5",
+          "publisher": "thansettakij",
+          "publishedAt": "Sat, 12 Dec 2026 03:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-4-mxr0fr1d",
+      "title": "Enterprise AI Gap Persists Between High Employee Usage and Low Innovation",
+      "summary": "Recent findings show over 80% of Thai digital employees use AI tools regularly, yet less than 2% of digital businesses create IP or systemic innovation with AI. Organizational leaders struggle to connect grassroots tool adoption with high-impact corporate strategy and governance.",
+      "soWhat": "Chief Digital and Technology Officers must shift investments from basic AI software licensing to enterprise-grade workflow redesign and governance models.",
+      "titleTh": "เปิดช่องว่าง AI ไทย พนักงานใช้อุปกรณ์สูง แต่ระดับองค์กรสร้างนวัตกรรมได้น้อย",
+      "summaryTh": "ผลสำรวจระบุว่าพนักงานและธุรกิจดิจิทัลในไทยมากกว่า 80% ใช้เครื่องมือ AI ในการทำงานเป็นประจำ แต่มีเพียง 1.5% เท่านั้นที่สามารถสร้างนวัตกรรมหรือ IP ของตนเองได้ สะท้อนถึงการขาดการเชื่อมโยงระหว่างการใช้งานระดับบุคคลกับการวางกลยุทธ์เชิงโครงสร้างขององค์กร",
+      "soWhatTh": "ผู้นำเทคโนโลยีขององค์กรต้องเปลี่ยนจุดโฟกัสจากการไล่ซื้อซอฟต์แวร์ AI มาเป็นการออกแบบกระบวนการทำงานร่วมกันระหว่างคนกับ AI (Workflow Integration) เพื่อสร้างมูลค่าทางธุรกิจที่แท้จริง",
+      "category": "Technology",
+      "impact": 4,
+      "confidence": 0.85,
+      "timeHorizon": "Now",
+      "tags": [
         "Artificial Intelligence",
-        "Workforce Productivity",
-        "Digital Transformation",
-        "Enterprise Strategy"
+        "Enterprise AI",
+        "Workforce Transformation",
+        "Digital Readiness"
       ],
       "sources": [
         {
@@ -223,154 +341,113 @@
           "publishedAt": "Wed, 16 Dec 2026 13:31:35 +0700"
         },
         {
-          "title": "คนไทยใช้ AI ทำงานประหยัดเวลา 8.1 ชั่วโมง/สัปดาห์ แต่ส่วนใหญ่ไม่รู้ว่าเวลาที่ได้คืนมาจะเอาไปทำอะไร - Thairath.co.th",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDh5NWxMVm5CcGEzRm0ta2IyTVZULTJ2Q3hyR293N3lTOG9vOGNZMFVpblBHSnlISE5zblZDdG5lVk9ZMUdmdkFKLXRZeGN5M3B4SG85WlR6aWhzaVhlUVpTZVcweXBadUlLWkw1WW1HdzF0ZkYtelpycDlVRV9EU1phTDNSZw?oc=5",
-          "publisher": "Thairath.co.th",
-          "publishedAt": "Thu, 10 Dec 2026 03:00:00 GMT"
-        },
-        {
           "title": "BCG เผยพนักงานไทย 81% ใช้ AI เป็นประจำ แต่มีเพียง 18% ที่เข้าใจชัดว่าองค์กรจะใช้ AI อย่างไร - Marketeer Online",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94blBpVUVFMlJQcm5CVUdNTlNCV3NwTno3cEg5dmFtOVBkVnlOTGZBM3NDZWZaa3FOVFJGVHpBNWthWkI5cGRhWl85U0pNemEwRGR3Tg?oc=5",
           "publisher": "Marketeer Online",
           "publishedAt": "Tue, 15 Dec 2026 07:31:15 GMT"
+        },
+        {
+          "title": "BCG AI at Work 2026 สรุป 9 Insight พนักงานไทยใช้ AI อย่างไร - การตลาดวันละตอน",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWE5NUhVTklTSTFRRWNDQTVhSEhVVnl1S3lLdG0tRjVWdGxkbnZNMEFneWN6OUsxZWdPaW5oSWRtRnRQQ2E5MTVESXp0QUI1VGhPTGZYMWU1bFJ2WEFOWUJFUU1ORzNKSjE2Q0p1X2p0LU56QXN1azdPWEs3OGc0cnEwZmlnVFBYZ1hLam1HV3d2TlpvUFJFVnRKWHdzYXM5VVE?oc=5",
+          "publisher": "การตลาดวันละตอน",
+          "publishedAt": "Fri, 11 Dec 2026 10:18:46 GMT"
         }
       ]
     },
     {
-      "id": "sig-4-mxql3k73",
-      "title": "Thai Consumers Prioritize Perceived Value and Driving Solo Economy Growth",
-      "summary": "Facing prolonged economic pressure and high living costs, Thai consumers are tightening household spending while demanding higher tangible value for premium purchases. Concurrently, demographic shifts are fueling growth in single-person categories across dining, pet care, and specialized travel.",
-      "soWhat": "Consumer-facing companies must restructure pricing architectures around high-perceived value while customizing product lines for the expanding solo-living demographic.",
-      "titleTh": "ผู้บริโภคไทยเน้นความคุ้มค่าสูงสุด พร้อมดันกระแส Solo Economy โตต่อเนื่อง",
-      "summaryTh": "ภาวะค่าครองชีพสูงและเศรษฐกิจซบเซากดดันให้ผู้บริโภคไทยระมัดระวังการใช้จ่าย โดยเลือกซื้อเฉพาะสินค้าที่คุ้มค่าจริงและตัดสินค้าฟุ่มเฟือยทั่วไป ในขณะเดียวกัน การเปลี่ยนแปลงทางประชากรศาสตร์ได้ดันกระแส Solo Economy ในกลุ่มอาหาร สัตว์เลี้ยง และการท่องเที่ยว ให้กลายเป็นโอกาสใหม่ของธุรกิจ",
-      "soWhatTh": "ธุรกิจ B2C ต้องเร่งปรับกลยุทธ์ราคาสินค้าให้สะท้อนความคุ้มค่าที่ชัดเจน พร้อมพัฒนาสินค้าและบริการที่ตอบโจทย์พฤติกรรมการใช้ชีวิตคนเดียว",
-      "category": "Consumer",
+      "id": "sig-5-mxr0fr1e",
+      "title": "Thai Enterprises Deploy Conversational Voice AI for Call Center Efficiency",
+      "summary": "Major state and commercial enterprises are integrating Voice AI agent technology into customer service operations to optimize response times. Early pilots demonstrate operational cost reductions of up to 35% alongside significant improvements in call resolution rates.",
+      "soWhat": "Customer service leaders should accelerate trials of natural-language Voice AI to reduce operational call center expenditure and capture identity-verification data.",
+      "titleTh": "องค์กรไทยเร่งปรับใช้ Voice AI ในคอลเซ็นเตอร์ เพื่อลดต้นทุนและยกระดับบริการ",
+      "summaryTh": "องค์กรขนาดใหญ่และรัฐวิสาหกิจไทยอย่างไปรษณีย์ไทยเริ่มนำเทคโนโลยี Voice AI มาใช้อย่างเต็มรูปแบบในงานบริการลูกค้าตลอด 24 ชั่วโมง โดยผลการทดสอบสามารถลดต้นทุนการดำเนินงานได้สูงสุดถึง 35% และลดปัญหาสายหลุดได้อย่างมีนัยสำคัญ",
+      "soWhatTh": "ผู้บริหารฝ่ายปฏิบัติการและบริการลูกค้าควรเร่งประเมินการใช้ Voice AI เข้ามาแทนที่ระบบตอบรับอัตโนมัติแบบเดิม เพื่อลดต้นทุนบุคลากรและสร้างระบบ Digital Trust สำหรับการทำธุรกรรม",
+      "category": "Technology",
       "impact": 3,
-      "confidence": 0.9,
-      "timeHorizon": "Now",
+      "confidence": 0.8,
+      "timeHorizon": "3-6mo",
       "tags": [
-        "Consumer Behavior",
-        "Solo Economy",
-        "Value Spending",
-        "Retail Trends"
+        "Voice AI",
+        "Conversational AI",
+        "Call Center",
+        "Cost Optimization",
+        "Digital Trust"
       ],
       "sources": [
         {
-          "title": "ศูนย์วิจัยกสิกรไทย เปิดพฤติกรรมผู้บริโภคปี 2570 เน้นคุ้มค่า ลดซื้อของฟุ่มเฟือย - วารสารการเงินธนาคาร",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dnJsdnVlYXhTZkhQU3ItcWxfUm1uNGZaVmpKVE1uNDVUQTM2OGUxakVMWU5qQW5KTkJSc0pTRUE2UFowVVBwUC1ZX0QyZ0VBajJyZw?oc=5",
-          "publisher": "วารสารการเงินธนาคาร",
-          "publishedAt": "Tue, 15 Dec 2026 06:10:47 GMT"
+          "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
+          "url": "https://www.blognone.com/node/152250",
+          "publisher": "Blognone",
+          "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
         },
         {
-          "title": "แนวโน้มผู้บริโภคในปี 2570 ในภาวะที่เศรษฐกิจไม่ดี- โลกซับซ้อน - bangkokbiznews",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDNVpKNF95Q0dMdjZoUWhaVlR4TE1MaU9nb2R4cm5XT0JiVjV3VElUTksxUmlLWWdjV0tRcV9rZGpOSk85VkdhazNtdk0yMGhOU3E5Y2o3NzJVUQ?oc=5",
-          "publisher": "bangkokbiznews",
-          "publishedAt": "Sat, 12 Dec 2026 09:52:36 GMT"
-        },
-        {
-          "title": "ผลสำรวจ ชี้ ปี’70 คนกรุงฯ รายได้เพิ่มขึ้น 10 % แต่..กังวลเรื่องค่าครองชีพ จับจ่ายระวังขึ้น - springnews",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TU19faU9nS00xMFpXTnRYWTdQSjBGZDRPQy11WlB3WFgzYTh4NE1PRDNFblZ6QUlKMFJKd296Uno1LUtiUHd4NlR2cXhGYW9BVWlqeHFJQUh0QTdaU25Z?oc=5",
-          "publisher": "springnews",
-          "publishedAt": "Wed, 16 Dec 2026 09:02:55 GMT"
-        },
-        {
-          "title": "UPDATE: เปิดอินไซต์ผู้บริโภคยุคใหม่ ไม่กลัวแพง แต่กลัวไม่คุ้ม บทพิสูจน์ YUZU โอมากาเสะ คอร์ส 1.5-2 หมื่นบาท ยังขายดี คลื่นลูกใหญ่กำลังซัดเข้าใส่ธุรกิจร้านอาหารญี่ปุ่นในประเทศไทย เมื่อต้องเผชิญศึกหนักรอบด้าน ทั้งสภาวะเศรษฐกิจฝืดเคือง กำลังซื้อที่ชะลอตัว และตัวแปรอย่าง ‘ค่าเงินเยนอ่อนค่า’ ที่เปิดโอกาสให้คนไทยบินไปสัมผัสประสบการณ์ต้นตำรับถึงญี่ปุ่นได้ง่ายขึ้นในราคาที่สบายกระเป๋า ปัจจัยดังกล่าวส่งผลให้สูตรสำเร็จเดิมๆ ไม่ว่าจะเป็นรสชาติที่ดีหรือกระแสไวรัล เริ่มเสื่อมมนต์ขลังลง ทางรอดเดียวของผู้ประกอบการในวันนี้คือการ \"พลิกเกม\" สร้างเอกลักษณ์ที่เลียนแบบได้ยาก พร้อมยังต้องบริหารจัดการต้นทุนที่แม่นยำกว่าเดิม THE STANDARD WEALTH มีโอกาสร่วมวงสัมภาษณ์ ปรมินทร์ เปรื่องเมธางกูร ประธานเจ้าหน้าที่บริหาร บริษัท ส้มพาสุข จำกัด หรือ YUZU GROUP ถึงก้าวต่อไปหลังดำเนินธุรกิจครบ 8 ปี กับการรับมือกับปัจจัยลบต่างๆ ที่เกิดขึ้น 🟠 บทเรียนจากไฟไหม้ สู่การเติบโตแบบ ‘เร็วแต่ชัวร์’ ปรมินทร์ย้อนภาพจุดเปลี่ยนสำคัญในช่วงปลายปี 2567 ถึงต้นปี 2568 เมื่อบริษัทต้องเผชิญเหตุไม่คาดฝันจากไฟฟ้าลัดวงจรจนเกิดเพลิงไหม้ถึง 2 - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxObjJwTUc1djBKOGpLb2R5NEtyYzB1Q2xubHMxVktlNUNEOThaYktKZy02MFZ4ZzBYMDlxUkcxUmpfU0JTNXBlNl96X0FqbEZvMGlpM2cyQ25jNUV3XzVnZHhoclNsMlNlOWlJV2FkV2x4OEtBY3AxcEpMdHF5X3g1eVFCSjA0dEQwbi1MUTQwdkN3bl9MQmJCNWN5aTlPVjk4Y1l4SnkxSTNVWWJzRExkRGtCdm1CWHk0cEJSTGFKVERZLTFPVFMxNHVVRklhQXpST0VwalhOTVJWdlc1bEFIdkF2cWh1YUVPWkhSWWNfZDhFUUlLYmNTQXRwN0FoMU1HZFhIb3NvNzI4TnBSQzNuMGR2cWFqbXNYT2F6MWtHMFVSQnR0bEpNb0NwdUpta2w0czZKRm9vN2JoSjNBQTk4UktLRGRDZUtoZWozemg3NTZYbUYwM21MVkx3cS14NzNjanplZnFiY1Z4RlRGcUVRRU0wdV9jdmVseXZsSzQ3eXVOU2VwWlVmTy1yY3IyOHZJbHBUeTJJeXNIWnhhYlVBaXBDS0puLUlEM1N3UXN0TmVPRkJNdVprVWszOUZnTnlpUjRUR280RmpROTktTEx0emo3N2c2dHhWWmtWV2w2QnhsU0ZuT3VqZE1TdjAxZDlBeGI5NFNrT3N3RFF4OFo4ZUtFSWZxR2xCQmVaam92VS1VNHg5UVFqWmZsXzd5bVpIWTdRNXFvcFBrM2YxekZGQ1hRMXJJb2VnaW1VWnZHMnU3dHhKSTZTbkRSYUtta0xUektqRjRQMnBSeHA1b2tSd0U5c0hyYWdBenQtdHdGNnJyQ2ZyajQ3ZENRT3Ffd05EaWhONVlucUtITWhtaGw1LWRWdDFEZE1WZDQ5ZE5xSzhQemhHaG8teWxRUERYdGRJNE1Kei1hQnQ3aUxHcWJTTXVUY0tDR2xfTjlIV3hQbk5kenNiNFVIR0xOZ2Z4bW1jYXFVdm82Q3lURkROVVlDTVZpMVd6ZUU4NGZvV09xc29iYWFZdHE1dnJKUTNHSGF2Sk1WUGphb1RoaElZcVNIOEVvOXJmcWpteTRjSHV5emNxN1o2Nm9HbmN0MHU2dzhOM1pjVnpuR3NXY1VPTktTbDlDMG9LcUZMSHJlUl81SUdNc3Zsbm8tMmFaS1Yya3psVVgwdHB0VjYtSjhsT190M0NraE1aZlNZWWJN?oc=5",
+          "title": "UPDATE: เอคโคนิกผนึกไปรษณีย์ไทย ดัน Voice AI อัจฉริยะ ลดต้นทุนองค์กรสูงสุดถึง 35% เบื้องต้นตั้งเป้าลดปัญหาสายหลุดเหลือต่ำกว่า 8% เตรียมเปิดใช้เต็มรูปแบบ Q1/2570 เอคโคนิก (ECHONIC) และไปรษณีย์ไทย ผนึกกำลังยกระดับงานบริการด้วย Voice AI Call Center ตลอด 24 ชั่วโมง ชูศักยภาพเทคโนโลยี AI เสียงพูดที่ช่วยองค์กรลดต้นทุนการดำเนินงานได้สูงสุดถึง 35% พร้อมปักหมุดโครงการนำร่องหั่นอัตราสายหลุดจากเดิม 30% เหลือต่ำกว่า 8% เตรียมเปิดใช้งานเต็มรูปแบบในไตรมาส 1 ปี 2570 ธวัชชัย อิงบุญมีสกุล ประธานเจ้าหน้าที่บริหาร บริษัท บอทแอนด์ไลฟ์ จำกัด ผู้เชี่ยวชาญด้านซอฟต์แวร์ AI ภายใต้แบรนด์ เอคโคนิก (ECHONIC) เปิดเผยว่า เทคโนโลยี Voice AI Agent กำลังเติบโตอย่างก้าวกระโดดในอัตราที่เร็วกว่าแชตบอตแบบข้อความเกือบเท่าตัว เนื่องจากเสียงพูดเป็นช่องทางการสื่อสารที่เป็นธรรมชาติและเข้าถึงผู้บริโภคได้ดีที่สุด โดยข้อมูลจาก Gartner และ Grand View Research ระบุว่า ตลาด Conversational AI ทั่วโลกมีแนวโน้มขยายตัวเฉลี่ยกว่า 23.7% ต่อปี และจะทะยานแตะมูลค่า 41,390 ล้านดอลลาร์สหรัฐ ภายใน 4 ปีข้างหน้า สำหรับภาคธุรกิจ การนำ Voice AI - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMivwZBVV95cUxQQ2lLeGhNbVo5QjF1cUJ3bVZuaGpESFpxVGNEcEtwVDJDY0owaXRucGhXcE9aQjBzclR1VDRaWmlZSzFYWFZXZDdkNVF4cHBBRWJ5UDRWb3pYYjZCYVlyMDlpRkNZYVRoamRLV0F0cXlZcEFnU0NKS24wZklmdzBzT3c5WXFCZ0s2ZWxoV3gyZUowaGxjTkVxVG9lcVkteWlKQ2pXcXBHMGhMaXIwMHZmZmxCLWhuTkJpb3JsYWd6MUtIZ1phR3Zfb1FiVThrWXI1cDBTeUNDSURaNUJuakhhOXZYR1B1dDR2X0JXdWFMVi1OSE5NZy1GRUlOUzFtUUJmZDc5a0Z2eEZEMVdfSWNaWWpXc2NYUjJkVUdBVkRjaUp6dTNnQzE2UmxBZjYtczdaQ3doMFlFb3JnMzR4S1czVDE2YTJfZWlON0JJMkt1amlGcnF2RU5sN1dOcy0wc1JEYTdib0dHMVBManRoYXhEVVRad2tPa1E1R0RnclBjdEpHVFVzMDJKTEtYSk1NT1ZTOFZ2Qy1pelFDVGx5RHNCS1JjVklUYzRRclUtV3JFdDMtRVMwcEN4eGtIR2xLSWk5VDR4VktfTUNTNmQzRm1IeGdnZVc3S0RBUHJGUFNXSzJTNGFxaldLSENTX3JlMWQtZ2ZfVG1KaW5rNU1yRU5LM1hiZmJCUzFrRmxTYS05UkpmczN1VC1HRnNGQnNZdWJOMWgwcjVzeE1WQ2hhTzJGa1l1RGNsR01qNkM3c09jaEN2d0Z1amJDVVI0T0RfckpuMjhmb3ExUlF1dS1yNUt4UURqRkdaR1FWdXlGRlBlOGQ2aHZETHV3OWVrckhSa3ROY2JtV1lEUHlJbHpoYnJIUndJcVlMX2F1dXBnQTdBckw1bWt2WnE0eVVlUGNucTFFa05iY0pBdURVNzI2OGs4ZGE3Rmswc3drQWJsV3JDQURyVFhadFlDSTVVa1dkUnpObmVKdFBTMFhiM3J4M0tPRHhWZlpEbWhpdjJCb2YwUDhiOTRHYUhmUmdvYWdVb0dqUXBHejdjakI2NXA0dm5wUTU1cVFiRm0td3luTVFmMlVTTWVZX25rWi1QRGxGdHM?oc=5",
           "publisher": "Facebook",
-          "publishedAt": "Mon, 14 Dec 2026 11:12:02 GMT"
-        },
-        {
-          "title": "เปิด 5 แนวโน้มธุรกิจดาวรุ่ง ดาวร่วง ปี 2570 รับพฤติกรรมการใช้จ่ายผู้บริโภคเปลี่ยน - thansettakij",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NV0R3N2xvVzgxR01JWVFQZS1XWkU4SHpacVNLbXVQcG44RVlwcTcwS0JuTDlib3BqaHJwQlRHUlZxRTg4UEVyOWZySDdlUnlwZGR0Y0tjQQ?oc=5",
-          "publisher": "thansettakij",
-          "publishedAt": "Sat, 12 Dec 2026 03:01:00 GMT"
-        },
-        {
-          "title": "“วีซ่า” เปิด 6 เทรนด์ท่องเที่ยวปี 70 คนไทยเน้นความคุ้มค่า ชูประสบการณ์ใหม่ ใช้ AI วางแผน - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aY0ZLTG53aGVSRHR5MVRvTW1ycktLRjVqUkhrQWM0M09HaHJNZVJSU3g4SjFFbW9TZVpjeVo2emIyYnN0TXJuQ0lBcmNmeTZac0VwWm9R?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Wed, 16 Dec 2026 12:59:58 GMT"
-        },
-        {
-          "title": "จับตา 5 เทรนด์อาหารและเครื่องดื่มของธุรกิจร้านอาหารในปี 2027 - กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5INXJyMFNRcDNFOThZNzlVYzJ3Q3g3ZVUzNnFEcFR5cGs2SXZubThVb09XbkswTkhyc2hQRlU3WHUtdXRWeVQtVHlBNml4X1FoTWFhRTNTNTNkNmllNFhqODZR?oc=5",
-          "publisher": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
-          "publishedAt": "Mon, 14 Dec 2026 16:14:00 GMT"
-        },
-        {
-          "title": "“ดีพร้อม” ชู Solo Economy เปิดโอกาส SME ไทย เจาะ 3 ตลาดเด่น อาหาร-ท่องเที่ยว-สัตว์เลี้ยง | ข่าวหุ้นธุรกิจ - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PM1R2UmF6aXpPN3dINHZfNkxjNXFXc1RTdW53WjJsYVNKc1VGZzFTdldiX2N4bVI2UUo2SXZRa3l1OHppVFhKTHFDU3laMDJCNFlhLTdB?oc=5",
-          "publisher": "LINE TODAY",
-          "publishedAt": "Fri, 11 Dec 2026 09:01:45 GMT"
+          "publishedAt": "Tue, 15 Dec 2026 10:07:17 GMT"
         }
       ]
     },
     {
-      "id": "sig-5-mxql3k73",
-      "title": "Data Center Expansion Accelerates as Regulators Monitor AI Debt Risks",
-      "summary": "Thailand and Malaysia are securing significant shares of regional AI server exports, backed by massive foreign direct investment in data center infrastructure. Simultaneously, economic monitoring agencies warn of financial stability risks and tech debt associated with potential AI market speculation.",
-      "soWhat": "Infrastructure developers and tech companies must accelerate site readiness while hedging capital allocation against potential macro tech valuation corrections.",
-      "titleTh": "ไทยรับอานิสงส์การลงทุน Data Center และ Server AI ท่ามกลางการเฝ้าระวังความเสี่ยงฟองสบู่",
-      "summaryTh": "ไทยและมาเลเซียกลายเป็นหมุดหมายสำคัญที่คว้าส่วนแบ่งการส่งออกเซิร์ฟเวอร์ AI จากสหรัฐฯ จากการแห่ลงทุน Data Center ของยักษ์ใหญ่เทคโนโลยี ขณะที่ สศช. เริ่มจับตาความเสี่ยงภาระหนี้ภาคเทคโนโลยีและภาวะฟองสบู่ AI ที่อาจกระทบความเสถียรภาพทางการเงิน",
-      "soWhatTh": "ผู้พัฒนาโครงสร้างพื้นฐานและพลังงานต้องเร่งเตรียมความพร้อมด้านระบบเพื่อรองรับการลงทุน Data Center พร้อมบริหารความเสี่ยงทางการเงินเผื่อกรณีการปรับฐานของตลาดเทคโนโลยี",
-      "category": "Technology",
+      "id": "sig-6-mxr0fr1e",
+      "title": "Regional Venture Networks Form SEA Health Innovation Hub for Clinical Trials",
+      "summary": "SeaX Ventures and RISE have established the Southeast Asia Health Innovation Hub, connecting over 50 hospitals and top universities to expand clinical trial capacity. The coalition aims to access a network of 100 million patients by 2028, positioning Thailand as a global healthtech research base.",
+      "soWhat": "Healthcare operators and deep-tech corporate venture funds should leverage this consolidated infrastructure to attract global medical technology licensing and R&D capital.",
+      "titleTh": "SeaX Ventures ผนึกเครือข่ายเปิด SEA HI Hub ปั้นไทยศูนย์กลางวิจัยนวัตกรรมสุขภาพระดับภูมิภาค",
+      "summaryTh": "SeaX Ventures ร่วมมือกับ RISE จัดตั้ง Southeast Asia Health Innovation Hub เชื่อมโยงโรงพยาบาลกว่า 50 แห่งและมหาวิทยาลัยชั้นนำ เพื่อเปิดรับการวิจัยทางคลินิกและเทคโนโลยีสุขภาพระดับโลก โดยตั้งเป้าครอบคลุมฐานผู้ป่วย 100 ล้านคนภายในปี 2571",
+      "soWhatTh": "เครือข่ายโรงพยาบาลเอกชนและกองทุน CVC สายสุขภาพควรเข้าร่วมพันธมิตรเชิงโครงสร้างนี้เพื่อดึงงบวิจัยและสิทธิประโยชน์ในการเป็นผู้ให้บริการเทคโนโลยีการแพทย์ขั้นสูงในภูมิภาค",
+      "category": "Business",
+      "impact": 4,
+      "confidence": 0.8,
+      "timeHorizon": "1yr+",
+      "tags": [
+        "HealthTech",
+        "Deep Tech",
+        "Clinical Trials",
+        "Venture Capital",
+        "Healthcare"
+      ],
+      "sources": [
+        {
+          "title": "UPDATE: SeaX Ventures ผนึก RISE ปั้น ‘SEA HI Hub’ เชื่อมกว่า 50 รพ.- 4 มหาวิทยาลัย ครอบคลุมฐานผู้ป่วย 30 ล้านคน ดึงเทคโนโลยีสุขภาพระดับโลกปักหมุดวิจัยในไทย พร้อมกาง 4 เทรนด์ลงทุน Deep Tech ปี 2570 SeaX Ventures กองทุน Venture Capital สาย Deep Tech ระดับโลก เปิดผลงานส่งท้ายปี 2569 ผ่านเครือข่าย Southeast Asia Health Innovation Hub (SEA HI Hub) ที่ร่วมก่อตั้งกับ RISE เชื่อมโยงโรงพยาบาลกว่า 50 แห่ง ครอบคลุมฐานผู้ป่วย 30 ล้านคน และตั้งเป้าดันฐานผู้ป่วยแตะ 100 ล้านคนในปี 2571 หวังดึงเทคโนโลยีสุขภาพทั่วโลกเข้ามาร่วมศึกษาทางคลินิกและพัฒนาตลาดในไทย พร้อมเปิด 4 ทิศทางลงทุน Deep Tech ปี 2570 🟠 เชื่อม 50 โรงพยาบาล ฐานผู้ป่วย 30 ล้านคน สู่ฮับนวัตกรรมสุขภาพ SeaX Ventures กองทุน Venture Capital ที่มุ่งลงทุนในสตาร์ทอัพสาย Deep Tech ระดับโลก เปิดเผยความสำเร็จส่งท้ายปี 2569 ผ่านการจัดตั้งเครือข่าย Southeast Asia Health Innovation Hub (SEA HI Hub) ซึ่งร่วมก่อตั้งกับ RISE เพื่อเชื่อมโยงโรงพยาบาลกว่า 50 แห่ง เข้ากับสถาบันการศึกษาและโรงเรียนแพทย์ชั้นนำของไทย ได้แก่ จุฬาลงกรณ์มหาวิทยาลัย, มหาวิทยาลัยมหิด - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxQXy1aOTc5Tlh6QjNXclQzTkQ1Mll5U3pual9WNmxWdkNVUUE0czJtSnRTcjAwM2ktcm02SnBrQkptQ3J0eWZmVlRsMWpzZWI5YnlpWjVBT0lyMWlkSldtQ2RkZ01LLVhGQURQbGV2N0xUS2NJWHV0TFF2a0I4WEhyY3VBWkhObWZOcktmazZRdlpEX2JoQnp2bFJlb3NnZHVxRms4bW41S084NTl6TFV4SlU1WkR2SGFSNDZTQnB2T2QwY1hXOGR5aWtJMUdEZHRpVFJYemNBeW00VmVwUU5kUXFqVTAySWpiSW0wQXZmQ2JsUDdVVFNKZDVydzY4Q3NNNjBMQmw1TTNRZlFQQVpJZmdjOXJoVTR6djd6Z2lOU2FQS1dPWkF1MkdsVl93d2FQMktxelJ0SFNzSDZsMU5LVUtGQ01lZGFCSko4TzN5azNUS3F0cDJBX3dWRGUwQnFBMU16cWtMMksxYi15TWNySFB4Rmd6VVg0QlhOZ1B1NVlhOTVlUVg4SVRHd1RJcms5bTROWmhuUllRMHlXYXFjUGs1enpZOS00eXlTUS1sU0hHZEtoSEF1a3ZmWnpCOFM5MG52TWNuWEE1UURyUGlBQUowR0dUSk5rRHdJNU1lRHdwYXFWXzZnUFdCWTZSd1lIa19pdkFJaGtoNFdvSm5UR3VDSXpxOHhTUGpQeDRIelcyZUN5bW8tRXJaUl82b1Qta0NCdzlBemtuLUxsZ01POVJrdThxSWxkNEU3UGJrekhndw?oc=5",
+          "publisher": "Facebook",
+          "publishedAt": "Mon, 14 Dec 2026 10:03:58 GMT"
+        },
+        {
+          "title": "SeaX Ventures ดันไทยสู่ศูนย์กลางนวัตกรรมสุขภาพโลก - วารสารการเงินธนาคาร",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sLUJJRlJ6aVNWQmNVSUpaUG1uVUpoaVdIZXowLTJDLWFHRGxFQkM0Y0RCbVJpR2pFLWtzcm4tVmpFRFNqM1dXd0xycmFiM3NISzY5SQ?oc=5",
+          "publisher": "วารสารการเงินธนาคาร",
+          "publishedAt": "Fri, 11 Dec 2026 19:14:36 GMT"
+        }
+      ]
+    },
+    {
+      "id": "sig-7-mxr0fr1e",
+      "title": "SET Pushes Dual-Class Shares and Lower Age Limits Amid IPO Downturn",
+      "summary": "The Stock Exchange of Thailand is proposing legislative changes for dual-class share structures and lowering trading account age limits to 18 to revive market liquidity. The policy move follows a severe IPO slump, which saw new listings drop to a 24-year low.",
+      "soWhat": "Founders and finance executives will gain greater leverage to retain voting control during equity rounds while unlocking access to younger retail investor capital.",
+      "titleTh": "ตลท. ชงแก้กฎหมาย Dual-Class Shares และขยายฐานผู้ลงทุน หวังฟื้นตลาดหุ้นซบเซา",
+      "summaryTh": "ตลาดหลักทรัพย์แห่งประเทศไทยเร่งเสนอปรับปรุงกฎหมายเพื่อรองรับหุ้นสองคลาส (Dual-Class Shares) ช่วยให้ผู้ก่อตั้งคงอำนาจบริหาร พร้อมเสนอปลดล็อกให้ผู้มีอายุ 18 ปีเปิดพอร์ตลงทุนได้ เพื่อแก้ปัญหาตลาด IPO ซบเซาหนักที่สุดในรอบ 24 ปี",
+      "soWhatTh": "สตาร์ทอัพขั้นเติบโตและเจ้าของธุรกิจครอบครัวควรเตรียมระดมทุนด้วยโครงสร้างหุ้นแบบใหม่ เพื่อรักษาอำนาจการควบคุมบริษัทขณะเข้าถึงแหล่งเงินทุนในตลาดหลักทรัพย์",
+      "category": "Business",
       "impact": 4,
       "confidence": 0.85,
       "timeHorizon": "3-6mo",
       "tags": [
-        "Data Center",
-        "Cloud Infrastructure",
-        "AI Bubble Risk",
-        "NESDC",
-        "Foreign Investment"
-      ],
-      "sources": [
-        {
-          "title": "NESDC monitors tech sector debt and AI bubble risks for 2027 - Nation Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xVDE2dkYwZkhQSVpxbThxRFU4UzVMbnZOMXhfUWx1V01zSGRxRXZJbFFoX3NtQ2RpRzQ2eUg2MUJOeFJNVENVc253U0xRaTJfTHc3ZXZFZTR0Zi05X0RVNTJTQ0xrSG8?oc=5",
-          "publisher": "Nation Thailand",
-          "publishedAt": "Sun, 13 Dec 2026 07:20:00 GMT"
-        },
-        {
-          "title": "Malaysia, Thailand Took 21.2% of a US Server Export Class - FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS0owLW5jTVZORHlDNzF5TVoxVWt0bUZTOUVJbW56am1NRTRZMEZJMDI5UmJkT3ZscG5fNlM0NnI5TU56NDJ5cjJyM0xyb1loUExoNEZKSTUzS0lWaHpXV0k2bk5nUzJKdFlVeF9jQnRGcEcycXFPWlNDalZmZ0Mxd29fY2k4NWo1cjRr?oc=5",
-          "publisher": "FourWeekMBA",
-          "publishedAt": "Wed, 16 Dec 2026 04:45:35 GMT"
-        },
-        {
-          "title": "เงินลงทุน AI มหาศาล ไทยจะเปลี่ยน Data Center ให้เป็นโอกาสได้อย่างไร - spacebar.th",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84RmRiV3dZR0pJNVFZbzhxblJ5d01TblpVNkYzVzRra0ptQXBxUUNmSnd4VklSNm1mMjNpQlNZVlA1Q19TM3p3ckdIUVJWLUZsbC1ZS2E0R0hPWEpYWFlPckpVRDJyOEtKZGtGWg?oc=5",
-          "publisher": "spacebar.th",
-          "publishedAt": "Mon, 14 Dec 2026 02:56:00 GMT"
-        },
-        {
-          "title": "เปิด 3 ปัจจัยชี้ชะตาเศรษฐกิจไทย! ลุ้น Data Center ดันเป้าลงทุนปีหน้า - bangkokbiznews",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMlhrVW9lU0Y3c3A2N19jczYyQkQzblNpV3hRN0VTckpTaWw1NzQ5bWFWaGRjdVNmWHhoRndnS20xd3FHWHJRWURma2hEZFUtSWdUaFVkTzljZVVj?oc=5",
-          "publisher": "bangkokbiznews",
-          "publishedAt": "Sat, 12 Dec 2026 00:31:16 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-6-mxql3k73",
-      "title": "Stock Exchange of Thailand Proposes Governance Reforms Amid Severe IPO Freeze",
-      "summary": "A severe slump reduced primary listings on the Stock Exchange of Thailand to a 24-year low of just five IPOs. Regulators are responding with legislative changes to enable dual-class share structures and lower retail investment entry age to 18 to unlock new market capital.",
-      "soWhat": "Chief Financial Officers and founders should evaluate dual-class voting structures to retain management control when planning future equity raises.",
-      "titleTh": "ตลท. เร่งแก้กฎหมาย Dual-Class Shares และขยายฐานผู้ลงทุน หวังฟื้นตลาด IPO ที่ซบเซาหนัก",
-      "summaryTh": "ตลาดหุ้นไทยเผชิญภาวะซบเซาหนักด้วยการมีหุ้น IPO เข้าใหม่เพียง 5 บริษัท ซึ่งต่ำที่สุดในรอบ 24 ปี ทำให้ ตลท. เร่งเสนอแก้กฎหมายเปิดทาง Dual-Class Shares ให้เจ้าของธุรกิจคุมอำนาจบริหารได้ พร้อมปลดล็อกให้คนอายุ 18 ปีเปิดพอร์ตหุ้นเพื่อดึงดูดสภาพคล่องใหม่",
-      "soWhatTh": "ผู้บริหารฝ่ายการเงินและเจ้าของกิจการควรศึกษาโครงสร้างหุ้น Dual-Class เพื่อเตรียมพร้อมสำหรับการระดมทุนในอนาคตโดยยังคงอำนาจในการบริหารจัดการ",
-      "category": "Business",
-      "impact": 3,
-      "confidence": 0.9,
-      "timeHorizon": "3-6mo",
-      "tags": [
         "Capital Markets",
         "SET",
+        "Dual-Class Shares",
         "IPO",
-        "Dual Class Shares",
-        "Financial Regulation"
+        "WealthTech"
       ],
       "sources": [
+        {
+          "title": "จาก 108 Startups สู่ 21 Exits \"กระทิง เรืองโรจน์\" ถอดบทเรียน 15 ปี วางรากฐานสตาร์ทอัพไทย Wave 2 - Brand Buffet",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXVuUmgyVWlMR0FyZFFRN1Nra2RCZnF5eDlvc2toREV4X0doWkFuNnI4dU1yZHpoWHhHdTRaMWs1Qjd2dXNEVHR1ZG11TVQ1dDAyNWtQal9heTNvMHp2dGRxbFZJN2ZjdWNSRUFaSFhScGpJcVhWV0JPbTRMd2VLSE1ZbGtUV1E?oc=5",
+          "publisher": "Brand Buffet",
+          "publishedAt": "Fri, 11 Dec 2026 01:38:37 GMT"
+        },
         {
           "title": "ตลท. เร่งแก้กฎหมาย Dual-Class Shares เปิดทางเจ้าของธุรกิจระดมทุนเพิ่ม-คุมอำนาจบริหาร ชงปลดล็อก 18 ปี เปิดพอร์ตหุ้น ปูทางคนรุ่นใหม่สู่ตลาดทุน - WEALTHY THAI",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qVEhIRVJjMUhFaDNFMVJkemhLMGl2OWxza2FQWDlfZm02UnhubFhfUlZFN1ZUcUhnM0F4bVI3SlJMWkgwSWc5ZnRLRWNYb2c1Z0N0TzV4RlRWaEFMdGkxMDlmTkZLekRyM3RTNDl3?oc=5",
@@ -404,161 +481,29 @@
       ]
     },
     {
-      "id": "sig-7-mxql3k73",
-      "title": "Thai Startup Ecosystem Advances to Wave Two via Global Alliances",
-      "summary": "Thailand's startup sector is pivoting toward maturity and international expansion, supported by government cross-border initiatives with Nordic innovation hubs. Industry leaders are focusing on repeatable tech exits and overseas scaling rather than solely domestic user growth.",
-      "soWhat": "Corporate venture funds should pivot investment strategies toward growth-stage startups with international commercial viability and proven exit paths.",
-      "titleTh": "สตาร์ทอัพไทยก้าวสู่ Wave 2 มุ่งสร้างความร่วมมือข้ามพรมแดนและดัน Exit จริง",
-      "summaryTh": "ระบบนิเวศสตาร์ทอัพไทยกำลังยกระดับเข้าสู่ Wave 2 โดยภาครัฐและกระทรวงดีอีจับมือกับกลุ่มประเทศนอร์ดิกและยุโรปเพื่อดันดีพเทคไทยสู่ตลาดโลก ขณะที่ผู้นำวงการเน้นถอดบทเรียนการ Exit เพื่อสร้างการเติบโตที่ยั่งยืนแทนการแข่งขันในประเทศ",
-      "soWhatTh": "กองทุน CVC ของบริษัทขนาดใหญ่ควรปรับกลยุทธ์การลงทุนโดยมุ่งเน้นสตาร์ทอัพที่มีศักยภาพขยายธุรกิจไปยังต่างประเทศและมีโมเดลการ Exit ที่ชัดเจน",
-      "category": "Business",
-      "impact": 3,
-      "confidence": 0.8,
-      "timeHorizon": "3-6mo",
-      "tags": [
-        "Startups",
-        "Venture Capital",
-        "Global Expansion",
-        "Nordic Ecosystem",
-        "Wave 2"
-      ],
-      "sources": [
-        {
-          "title": "ดีอี–ดีป้า เชื่อมโอกาสจากนอร์ดิกสู่เศรษฐกิจไทย ดันดิจิทัลสตาร์ทอัพสู่ตลาดโลก - Techsauce",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52cXJFSWpNLVhuYTAwZG8tNkZJMkFpbEVxOVB6T0R2T19SUnpSMkZ0dnpuN0hFZUU1d0gxeS1IU0tHNk5JVzBNbEt1alNvbHg1R252UFhiRGlTYWZSajAwWUtDYjBBWnkzRzVxMUVsZ1Rweno1MjVtbWlB?oc=5",
-          "publisher": "Techsauce",
-          "publishedAt": "Tue, 15 Dec 2026 09:31:24 GMT"
-        },
-        {
-          "title": "จาก 108 Startups สู่ 21 Exits \"กระทิง เรืองโรจน์\" ถอดบทเรียน 15 ปี วางรากฐานสตาร์ทอัพไทย Wave 2 - Brand Buffet",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXVuUmgyVWlMR0FyZFFRN1Nra2RCZnF5eDlvc2toREV4X0doWkFuNnI4dU1yZHpoWHhHdTRaMWs1Qjd2dXNEVHR1ZG11TVQ1dDAyNWtQal9heTNvMHp2dGRxbFZJN2ZjdWNSRUFaSFhScGpJcVhWV0JPbTRMd2VLSE1ZbGtUV1E?oc=5",
-          "publisher": "Brand Buffet",
-          "publishedAt": "Fri, 11 Dec 2026 01:38:37 GMT"
-        },
-        {
-          "title": "Thailand Brings 8 Digital Innovators to Slush 2026: From AI to Green Technology, Thai Startups Seek Global - ArcticStartup",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyONIBgwFBVV95cUxQaU54b1FPcjZxeWhzaEV1a1hwOXlWX0dNWEpFbEtpRjFmS1ZkSjhQekt2OE5mbUNjaEh2bHpYb3hSM3VfX24zT01PWGw4czlNLVBVWGdDWDVOOUVoUkhHNW9DdlZCaU0yYklQN1NhMnI3ck9lc1BzdWJXcjltclNCLXMyOA?oc=5",
-          "publisher": "ArcticStartup",
-          "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-8-mxql3k73",
-      "title": "Southeast Asia Health Hub Positions Thailand for Deep Tech Bio-Innovation",
-      "summary": "Venture firms and regional partners have launched the SEA HI Hub, connecting over 50 hospitals and 30 million patient records to anchor global health tech research in Thailand. This institutional network capitalizes on rising post-pandemic health spending and advances in automated bio-research.",
-      "soWhat": "Healthcare operators and private hospital groups should integrate clinical research infrastructure to monetize early-stage deep-tech global partnerships.",
-      "titleTh": "การเปิดตัว SEA HI Hub ดันไทยขึ้นแท่นศูนย์กลางวิจัย Deep Tech ด้านสุขภาพระดับภูมิภาค",
-      "summaryTh": "SeaX Ventures ผนึกกำลังกับ RISE จัดตั้ง SEA HI Hub เชื่อมโยงโรงพยาบาลกว่า 50 แห่งและฐานผู้ป่วย 30 ล้านคน เพื่อดึงนวัตกรรมสุขภาพระดับโลกเข้ามาทำวิจัยและทดสอบทางคลินิกในไทย ตอบรับเทรนด์การเติบโตของธุรกิจสุขภาพและ AI ทางการแพทย์",
-      "soWhatTh": "กลุ่มโรงพยาบาลเอกชนและผู้ให้บริการสุขภาพควรเร่งพัฒนาโครงสร้างพื้นฐานรองรับงานวิจัยเพื่อสร้างรายได้ใหม่จากการเป็นพันธมิตรกับเทคโนโลยีสุขภาพระดับโลก",
+      "id": "sig-8-mxr0fr1e",
+      "title": "Thailand Seeks High-Value Monetization of AI Data Center Inflows",
+      "summary": "As multi-billion dollar foreign investments enter Thailand's data center sector, policymakers are pivoting focus toward monetizing the broader digital ecosystem. Experts stress that domestic industries must build localized AI services to avoid becoming mere land and power hosts for foreign tech giants.",
+      "soWhat": "Technology and infrastructure strategists must build enterprise-focused cloud services and localized AI models on top of raw server hosting capacity.",
+      "titleTh": "ไทยเร่งต่อยอดเงินลงทุน Data Center ต่างชาติ มุ่งสร้างมูลค่าเพิ่มสู่เศรษฐกิจดิจิทัล",
+      "summaryTh": "จากเม็ดเงินลงทุนมหาศาลในธุรกิจ Data Center และโครงสร้างพื้นฐาน AI ที่หลั่งไหลเข้าสู่ประเทศไทย ภาคส่วนต่างๆ เริ่มตั้งคำถามถึงการเปลี่ยนการลงทุนให้เป็นมูลค่าทางเศรษฐกิจที่แท้จริง โดยแนะให้ไทยเร่งสร้างนวัตกรรมและบริการดิจิทัลของตนเองเพื่อไม่ให้เป็นเพียงผู้ให้บริการที่ดินและพลังงาน",
+      "soWhatTh": "ผู้ประกอบการไอทีและโทรคมนาคมต้องเร่งพัฒนาซอฟต์แวร์และแอปพลิเคชัน AI ระดับองค์กรที่ทำงานบน Data Center ในประเทศ เพื่อเก็บเกี่ยวส่วนแบ่งมูลค่าเพิ่มในห่วงโซ่อุปทาน",
       "category": "Technology",
-      "impact": 4,
-      "confidence": 0.85,
+      "impact": 3,
+      "confidence": 0.7,
       "timeHorizon": "1yr+",
       "tags": [
-        "Healthtech",
-        "Deep Tech",
-        "Clinical Trials",
-        "Venture Capital",
-        "Biotech"
+        "Data Center",
+        "AI Infrastructure",
+        "Foreign Direct Investment",
+        "Digital Economy"
       ],
       "sources": [
         {
-          "title": "เปิด 5 ธุรกิจรุ่ง-ร่วงปี 70 สุขภาพ-AI-สัตว์เลี้ยงมาแรง Fast Fashion เสี่ยงร่วง - Thai PBS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rdk5GZHI1T0JyeDBfaENqZGl6eUR4RGdrN3pvdmlfcnhLLTJYNUZ6bXdmTS1PVFQ2Mlpnc3BQZkdnbkU0RWcxQTN0WExlRTR2TFdJWmZjNHM?oc=5",
-          "publisher": "Thai PBS",
-          "publishedAt": "Tue, 15 Dec 2026 09:54:03 GMT"
-        },
-        {
-          "title": "ข่าวดี FDA อนุมัติชุดตรวจเลือดคัดกรองมะเร็งตัวแรกในโลก คิดค้นโดย Grail บริษัทสตาร์ทอัพสายสุขภาพจากแคลิฟอร์เนีย",
-          "url": "https://techsauce.co/healthtech/galleri-cancer-blood-test-fda-misses-two-thirds",
-          "publisher": "Techsauce",
-          "publishedAt": "Wed, 16 Dec 2026 17:04:05 +0700"
-        },
-        {
-          "title": "UPDATE: SeaX Ventures ผนึก RISE ปั้น ‘SEA HI Hub’ เชื่อมกว่า 50 รพ.- 4 มหาวิทยาลัย ครอบคลุมฐานผู้ป่วย 30 ล้านคน ดึงเทคโนโลยีสุขภาพระดับโลกปักหมุดวิจัยในไทย พร้อมกาง 4 เทรนด์ลงทุน Deep Tech ปี 2570 SeaX Ventures กองทุน Venture Capital สาย Deep Tech ระดับโลก เปิดผลงานส่งท้ายปี 2569 ผ่านเครือข่าย Southeast Asia Health Innovation Hub (SEA HI Hub) ที่ร่วมก่อตั้งกับ RISE เชื่อมโยงโรงพยาบาลกว่า 50 แห่ง ครอบคลุมฐานผู้ป่วย 30 ล้านคน และตั้งเป้าดันฐานผู้ป่วยแตะ 100 ล้านคนในปี 2571 หวังดึงเทคโนโลยีสุขภาพทั่วโลกเข้ามาร่วมศึกษาทางคลินิกและพัฒนาตลาดในไทย พร้อมเปิด 4 ทิศทางลงทุน Deep Tech ปี 2570 🟠 เชื่อม 50 โรงพยาบาล ฐานผู้ป่วย 30 ล้านคน สู่ฮับนวัตกรรมสุขภาพ SeaX Ventures กองทุน Venture Capital ที่มุ่งลงทุนในสตาร์ทอัพสาย Deep Tech ระดับโลก เปิดเผยความสำเร็จส่งท้ายปี 2569 ผ่านการจัดตั้งเครือข่าย Southeast Asia Health Innovation Hub (SEA HI Hub) ซึ่งร่วมก่อตั้งกับ RISE เพื่อเชื่อมโยงโรงพยาบาลกว่า 50 แห่ง เข้ากับสถาบันการศึกษาและโรงเรียนแพทย์ชั้นนำของไทย ได้แก่ จุฬาลงกรณ์มหาวิทยาลัย, มหาวิทยาลัยมหิด - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxQXy1aOTc5Tlh6QjNXclQzTkQ1Mll5U3pual9WNmxWdkNVUUE0czJtSnRTcjAwM2ktcm02SnBrQkptQ3J0eWZmVlRsMWpzZWI5YnlpWjVBT0lyMWlkSldtQ2RkZ01LLVhGQURQbGV2N0xUS2NJWHV0TFF2a0I4WEhyY3VBWkhObWZOcktmazZRdlpEX2JoQnp2bFJlb3NnZHVxRms4bW41S084NTl6TFV4SlU1WkR2SGFSNDZTQnB2T2QwY1hXOGR5aWtJMUdEZHRpVFJYemNBeW00VmVwUU5kUXFqVTAySWpiSW0wQXZmQ2JsUDdVVFNKZDVydzY4Q3NNNjBMQmw1TTNRZlFQQVpJZmdjOXJoVTR6djd6Z2lOU2FQS1dPWkF1MkdsVl93d2FQMktxelJ0SFNzSDZsMU5LVUtGQ01lZGFCSko4TzN5azNUS3F0cDJBX3dWRGUwQnFBMU16cWtMMksxYi15TWNySFB4Rmd6VVg0QlhOZ1B1NVlhOTVlUVg4SVRHd1RJcms5bTROWmhuUllRMHlXYXFjUGs1enpZOS00eXlTUS1sU0hHZEtoSEF1a3ZmWnpCOFM5MG52TWNuWEE1UURyUGlBQUowR0dUSk5rRHdJNU1lRHdwYXFWXzZnUFdCWTZSd1lIa19pdkFJaGtoNFdvSm5UR3VDSXpxOHhTUGpQeDRIelcyZUN5bW8tRXJaUl82b1Qta0NCdzlBemtuLUxsZ01POVJrdThxSWxkNEU3UGJrekhndw?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Mon, 14 Dec 2026 10:03:58 GMT"
-        },
-        {
-          "title": "a.s.ist Builds an Autonomous System for Nanoparticle Development - Thailand Business News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSEZqN3ptNGs2NFhxeXQ1NzV1cFZsU1pfSU1aZFM2ZG9QX0Y2eUNVXzByekdNa25wUXNydmxtTmlTRXFBeF9XR0tIdzFXcklVUV9GeVZvY05vQWQ3SlhiZnp3NEFJbFZPVFk0VUp0a3B6S25VTlprTEZYbXg1R3ozNnVFdjNMSHRzRnhoa2ZYWjg2Z0FxYVpyZW5oSkJwTFF3Smt2OE42WkV3UGpiTlVwbQ?oc=5",
-          "publisher": "Thailand Business News",
-          "publishedAt": "Wed, 16 Dec 2026 00:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-9-mxql3k73",
-      "title": "Enterprise Voice AI Adoption Accelerates Call Center Operational Savings",
-      "summary": "Thai state enterprises and major firms are replacing traditional call centers with conversational Voice AI systems, driving operating cost reductions up to 35%. Early pilots demonstrate significant reductions in dropped call rates, outperforming standard text-based chatbot engagement.",
-      "soWhat": "Operations directors should prioritize natural language Voice AI integration to reduce customer service overhead while raising first-contact resolution rates.",
-      "titleTh": "องค์กรไทยเร่งปรับใช้ Voice AI ใน Call Center เพื่อลดต้นทุนดำเนินงานสูงสุด 35%",
-      "summaryTh": "รัฐวิสาหกิจและองค์กรใหญ่ในไทยเริ่มปรับเปลี่ยนระบบบริการลูกค้าด้วยการประยุกต์ใช้ Voice AI Agent ตลอด 24 ชั่วโมง ช่วยลดต้นทุนดำเนินงานได้ถึง 35% และหั่นอัตราสายหลุดได้อย่างมีนัยสำคัญ เนื่องจากระบบเสียงให้ความรู้สึกเป็นธรรมชาติมากกว่าแชตบอตแบบข้อความ",
-      "soWhatTh": "ผู้บริหารฝ่ายปฏิบัติการและบริการลูกค้าควรเร่งนำ Voice AI มาประยุกต์ใช้ในช่องทาง Call Center เพื่อลดภาระค่าใช้จ่ายและเพิ่มประสิทธิภาพการให้บริการ",
-      "category": "Technology",
-      "impact": 3,
-      "confidence": 0.8,
-      "timeHorizon": "Now",
-      "tags": [
-        "Voice AI",
-        "Call Center Automation",
-        "Customer Experience",
-        "Cost Reduction"
-      ],
-      "sources": [
-        {
-          "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
-          "url": "https://www.blognone.com/node/152250",
-          "publisher": "Blognone",
-          "publishedAt": "Wed, 25 Nov 2026 10:00:00 +0000"
-        },
-        {
-          "title": "UPDATE: เอคโคนิกผนึกไปรษณีย์ไทย ดัน Voice AI อัจฉริยะ ลดต้นทุนองค์กรสูงสุดถึง 35% เบื้องต้นตั้งเป้าลดปัญหาสายหลุดเหลือต่ำกว่า 8% เตรียมเปิดใช้เต็มรูปแบบ Q1/2570 เอคโคนิก (ECHONIC) และไปรษณีย์ไทย ผนึกกำลังยกระดับงานบริการด้วย Voice AI Call Center ตลอด 24 ชั่วโมง ชูศักยภาพเทคโนโลยี AI เสียงพูดที่ช่วยองค์กรลดต้นทุนการดำเนินงานได้สูงสุดถึง 35% พร้อมปักหมุดโครงการนำร่องหั่นอัตราสายหลุดจากเดิม 30% เหลือต่ำกว่า 8% เตรียมเปิดใช้งานเต็มรูปแบบในไตรมาส 1 ปี 2570 ธวัชชัย อิงบุญมีสกุล ประธานเจ้าหน้าที่บริหาร บริษัท บอทแอนด์ไลฟ์ จำกัด ผู้เชี่ยวชาญด้านซอฟต์แวร์ AI ภายใต้แบรนด์ เอคโคนิก (ECHONIC) เปิดเผยว่า เทคโนโลยี Voice AI Agent กำลังเติบโตอย่างก้าวกระโดดในอัตราที่เร็วกว่าแชตบอตแบบข้อความเกือบเท่าตัว เนื่องจากเสียงพูดเป็นช่องทางการสื่อสารที่เป็นธรรมชาติและเข้าถึงผู้บริโภคได้ดีที่สุด โดยข้อมูลจาก Gartner และ Grand View Research ระบุว่า ตลาด Conversational AI ทั่วโลกมีแนวโน้มขยายตัวเฉลี่ยกว่า 23.7% ต่อปี และจะทะยานแตะมูลค่า 41,390 ล้านดอลลาร์สหรัฐ ภายใน 4 ปีข้างหน้า สำหรับภาคธุรกิจ การนำ Voice AI - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMivwZBVV95cUxQQ2lLeGhNbVo5QjF1cUJ3bVZuaGpESFpxVGNEcEtwVDJDY0owaXRucGhXcE9aQjBzclR1VDRaWmlZSzFYWFZXZDdkNVF4cHBBRWJ5UDRWb3pYYjZCYVlyMDlpRkNZYVRoamRLV0F0cXlZcEFnU0NKS24wZklmdzBzT3c5WXFCZ0s2ZWxoV3gyZUowaGxjTkVxVG9lcVkteWlKQ2pXcXBHMGhMaXIwMHZmZmxCLWhuTkJpb3JsYWd6MUtIZ1phR3Zfb1FiVThrWXI1cDBTeUNDSURaNUJuakhhOXZYR1B1dDR2X0JXdWFMVi1OSE5NZy1GRUlOUzFtUUJmZDc5a0Z2eEZEMVdfSWNaWWpXc2NYUjJkVUdBVkRjaUp6dTNnQzE2UmxBZjYtczdaQ3doMFlFb3JnMzR4S1czVDE2YTJfZWlON0JJMkt1amlGcnF2RU5sN1dOcy0wc1JEYTdib0dHMVBManRoYXhEVVRad2tPa1E1R0RnclBjdEpHVFVzMDJKTEtYSk1NT1ZTOFZ2Qy1pelFDVGx5RHNCS1JjVklUYzRRclUtV3JFdDMtRVMwcEN4eGtIR2xLSWk5VDR4VktfTUNTNmQzRm1IeGdnZVc3S0RBUHJGUFNXSzJTNGFxaldLSENTX3JlMWQtZ2ZfVG1KaW5rNU1yRU5LM1hiZmJCUzFrRmxTYS05UkpmczN1VC1HRnNGQnNZdWJOMWgwcjVzeE1WQ2hhTzJGa1l1RGNsR01qNkM3c09jaEN2d0Z1amJDVVI0T0RfckpuMjhmb3ExUlF1dS1yNUt4UURqRkdaR1FWdXlGRlBlOGQ2aHZETHV3OWVrckhSa3ROY2JtV1lEUHlJbHpoYnJIUndJcVlMX2F1dXBnQTdBckw1bWt2WnE0eVVlUGNucTFFa05iY0pBdURVNzI2OGs4ZGE3Rmswc3drQWJsV3JDQURyVFhadFlDSTVVa1dkUnpObmVKdFBTMFhiM3J4M0tPRHhWZlpEbWhpdjJCb2YwUDhiOTRHYUhmUmdvYWdVb0dqUXBHejdjakI2NXA0dm5wUTU1cVFiRm0td3luTVFmMlVTTWVZX25rWi1QRGxGdHM?oc=5",
-          "publisher": "Facebook",
-          "publishedAt": "Tue, 15 Dec 2026 10:07:17 GMT"
-        }
-      ]
-    },
-    {
-      "id": "sig-10-mxql3k73",
-      "title": "Generative AI Exploitation Elevates Cyber Fraud and Recruitment Vulnerabilities",
-      "summary": "Major AI providers have uncovered state-linked threat networks utilizing LLMs like ChatGPT and Claude to automate complex recruitment and job scams. These autonomous 8-step funnels demonstrate how generative AI lowers technical barriers for sophisticated social engineering.",
-      "soWhat": "Chief Risk Officers and HR leaders must deploy strict identity verification and anti-fraud protocols across remote recruitment pipelines to counter AI-generated scams.",
-      "titleTh": "การใช้ Generative AI ในขบวนการหลอกลวงงาน ยกระดับความเสี่ยงด้านไซเบอร์และการสรรหาบุคลากร",
-      "summaryTh": "ผู้พัฒนา AI รายใหญ่ตรวจพบการนำโมเดลภาษาขั้นสูงอย่าง Claude และ ChatGPT ไปใช้โดยมิชอบในขบวนการสร้างประกาศงานและการสัมภาษณ์ปลอมอัตโนมัติหลายขั้นตอน สะท้อนถึงอันตรายของการนำ AI มาใช้เป็นเครื่องมือหลอกลวงที่มีความแนบเนียนสูง",
-      "soWhatTh": "ฝ่ายบริหารความเสี่ยงและทรัพยากรบุคคลต้องยกระดับกระบวนการยืนยันตัวตนในการรับสมัครงานออนไลน์เพื่อป้องกันการแอบอ้างและการโจมตีทางไซเบอร์ที่ใช้ AI ดำเนินการ",
-      "category": "Technology",
-      "impact": 3,
-      "confidence": 0.85,
-      "timeHorizon": "Now",
-      "tags": [
-        "Generative AI",
-        "Cybersecurity",
-        "Recruitment Scams",
-        "AI Ethics",
-        "Fraud Prevention"
-      ],
-      "sources": [
-        {
-          "title": "สัมภาษณ์ผ่านแล้ว แต่ไม่มีงานจริง AI ทำให้ Job Scam แนบเนียนกว่าเดิม",
-          "url": "https://techsauce.co/saucy-thoughts/ai-job-scam-fake-interview-2027",
-          "publisher": "Techsauce",
-          "publishedAt": "Wed, 16 Dec 2026 15:59:39 +0700"
-        },
-        {
-          "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
-          "url": "https://www.blognone.com/node/152434",
-          "publisher": "Blognone",
-          "publishedAt": "Wed, 16 Dec 2026 06:03:52 +0000"
-        },
-        {
-          "title": "Anthropic-OpenAI-Meta แฉขบวนการใช้ Claude ‘หลอกคนไปรบ’",
-          "url": "https://techsauce.co/ai/anthropic-exposes-ai-military-recruitment-scam",
-          "publisher": "Techsauce",
-          "publishedAt": "Wed, 16 Dec 2026 10:50:02 +0700"
+          "title": "เงินลงทุน AI มหาศาล ไทยจะเปลี่ยน Data Center ให้เป็นโอกาสได้อย่างไร - spacebar.th",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84RmRiV3dZR0pJNVFZbzhxblJ5d01TblpVNkYzVzRra0ptQXBxUUNmSnd4VklSNm1mMjNpQlNZVlA1Q19TM3p3ckdIUVJWLUZsbC1ZS2E0R0hPWEpYWFlPckpVRDJyOEtKZGtGWg?oc=5",
+          "publisher": "spacebar.th",
+          "publishedAt": "Mon, 14 Dec 2026 02:56:00 GMT"
         }
       ]
     }
